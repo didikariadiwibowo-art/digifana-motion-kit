@@ -1,0 +1,61 @@
+[
+ {
+  "name": "p4-docs",
+  "url": "https://code.claude.com/docs/en/overview",
+  "w": 1280,
+  "h": 900,
+  "dpr": 3,
+  "scheme": "dark",
+  "marks": [
+   "Claude Code is an agentic coding tool that reads your codebase, edits files, runs commands, and integrates with your development tools.",
+   "Overview##2"
+  ]
+ },
+ {
+  "name": "p4-grill",
+  "url": "https://github.com/mattpocock/skills",
+  "w": 1280,
+  "h": 900,
+  "dpr": 3,
+  "scheme": "dark",
+  "scroll": "The Fix is to use:",
+  "off": 330,
+  "marks": [
+   "getting the agent to ask you detailed questions about what you're building",
+   "/grill-me - for non-code uses",
+   "/grill-with-docs - same as /grill-me, but adds more goodies (see below)"
+  ]
+ },
+ {
+  "name": "p4-grill2",
+  "url": "https://github.com/mattpocock/skills",
+  "w": 1280,
+  "h": 900,
+  "dpr": 3,
+  "scheme": "dark",
+  "scroll": "This is built into /grill-with-docs.",
+  "off": 300,
+  "marks": [
+   "This is built into /grill-with-docs.",
+   "document hard-to-explain decisions in ADR's"
+  ]
+ },
+ {
+  "name": "p4-fable",
+  "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2",
+  "w": 1280,
+  "h": 900,
+  "dpr": 3,
+  "scheme": "dark",
+  "scroll": "pays close attention to who owns the code it works on",
+  "off": 150,
+  "marks": [
+   "Say who owns the code##2",
+   "You are the owner and long-term maintainer of this codebase, and its design is up to you.",
+   "in under 10 percent of runs without the sentence",
+   "in about 75 percent of runs with it",
+   "output tokens rose by about 70 to 80 percent",
+   "the model made changes nobody had asked for"
+  ]
+ }
+]

@@ -1,0 +1,47 @@
+{
+ "url": "https://code.claude.com/docs/en/goal",
+ "title": "Keep Claude working toward a goal - Claude Code Docs",
+ "w": 672,
+ "h": 2600,
+ "dpr": 3,
+ "full": true,
+ "marks": {
+  "Set a completion condition with /goal and Claude keeps working until": [
+   [
+    115.2,
+    275,
+    514.3,
+    20
+   ]
+  ],
+  "adds a separate evaluator that checks your condition after every turn": [
+   [
+    177,
+    1553.2,
+    436.4,
+    20
+   ],
+   [
+    115.2,
+    1581.2,
+    77.9,
+    20
+   ]
+  ],
+  "completion is decided by a fresh model rather than the one doing the work": [
+   [
+    221.2,
+    1581.2,
+    409,
+    20
+   ],
+   [
+    115.2,
+    1609.2,
+    143.5,
+    20
+   ]
+  ]
+ },
+ "clipx": 248
+}

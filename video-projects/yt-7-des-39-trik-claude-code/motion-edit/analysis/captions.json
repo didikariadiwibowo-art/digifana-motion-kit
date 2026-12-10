@@ -1,0 +1,2987 @@
+[
+{
+"start": 0.52,
+"end": 2.25,
+"text": "Kamu udah pake Claude Code setiap hari"
+},
+{
+"start": 2.28,
+"end": 4.47,
+"text": "tapi hasilnya kadang bagus kadang ngaco bisa"
+},
+{
+"start": 4.5,
+"end": 6.41,
+"text": "jadi masalahnya itu bukan dari Claude Code kamu"
+},
+{
+"start": 6.44,
+"end": 8.03,
+"text": "banyak setup Claude Code itu masih"
+},
+{
+"start": 8.06,
+"end": 10.09,
+"text": "jalan pake saran yang lama yang ditulis"
+},
+{
+"start": 10.12,
+"end": 12.75,
+"text": "buat model AI versi sebelumnya padahal modelnya"
+},
+{
+"start": 12.78,
+"end": 15.05,
+"text": "itu udah ganti dan fiturnya udah nambah banyak"
+},
+{
+"start": 15.08,
+"end": 16.29,
+"text": "buat yang baru dengar, Claude Code"
+},
+{
+"start": 16.32,
+"end": 17.85,
+"text": "itu adalah Claude yang kerja langsung"
+},
+{
+"start": 17.88,
+"end": 20.63,
+"text": "di komputer kamu dia bisa baca folder, bikin"
+},
+{
+"start": 20.66,
+"end": 23.11,
+"text": "dan ngedit file sampai jalanin perintah sendiri"
+},
+{
+"start": 23.14,
+"end": 26.39,
+"text": "di video ini, gue bakal kasih 39 trik Claude Code"
+},
+{
+"start": 26.42,
+"end": 28.71,
+"text": "terbaru triknya gue bagi jadi 4 level"
+},
+{
+"start": 28.74,
+"end": 31.59,
+"text": "dan bisa kamu pakai hari ini juga ya level pertama"
+},
+{
+"start": 31.62,
+"end": 34.09,
+"text": "itu kita rapikan setup kamu terlebih dahulu"
+},
+{
+"start": 34.12,
+"end": 36.41,
+"text": "kemudian level kedua kita perbaiki cara"
+},
+{
+"start": 36.44,
+"end": 38.51,
+"text": "kamu ngomong ke Claude level ketiga kita"
+},
+{
+"start": 38.54,
+"end": 40.91,
+"text": "perlakukan Claude kayak karyawan baru level"
+},
+{
+"start": 40.94,
+"end": 44.21,
+"text": "keempat kita jalanin banyak Claude sekaligus"
+},
+{
+"start": 44.24,
+"end": 46.35,
+"text": "persis kayak cara kerja tim di Anthropic"
+},
+{
+"start": 46.38,
+"end": 48.45,
+"text": "perusahaan pembuat si Claude ini"
+},
+{
+"start": 48.48,
+"end": 49.63,
+"text": "kalau misalkan nanti ada trik"
+},
+{
+"start": 49.66,
+"end": 51.95,
+"text": "yang kedengarannya ribet di level kedua"
+},
+{
+"start": 51.98,
+"end": 54.99,
+"text": "gua bakal kasih cara paling gampang buat masangnya"
+},
+{
+"start": 55.02,
+"end": 57.07,
+"text": "nah, sebagian besar trik ini udah gua"
+},
+{
+"start": 57.1,
+"end": 59.73,
+"text": "pakai buat pekerjaan automation gua setiap hari"
+},
+{
+"start": 59.76,
+"end": 61.47,
+"text": "kita mulai dari level 1 terlebih dahulu"
+},
+{
+"start": 61.5,
+"end": 63.79,
+"text": "yaitu ngerapiin setupnya tiap trik"
+},
+{
+"start": 63.82,
+"end": 66.23,
+"text": "di level ini cuma butuh beberapa menit"
+},
+{
+"start": 66.26,
+"end": 68.01,
+"text": "buat dipasang trik pertama yaitu"
+},
+{
+"start": 68.04,
+"end": 70.65,
+"text": "adalah pakai auto mode dulu tiap Claude mau"
+},
+{
+"start": 70.68,
+"end": 73.17,
+"text": "jalan perintah dia minta izin dulu ke kamu"
+},
+{
+"start": 73.2,
+"end": 75.41,
+"text": "jadi kamu harus klik allow terus-terusan"
+},
+{
+"start": 75.44,
+"end": 78.75,
+"text": "di auto mode langkah ini jelas aman kayak baca file"
+},
+{
+"start": 78.78,
+"end": 81.03,
+"text": "kemudian langsung jalan langkah yang lain dicek"
+},
+{
+"start": 81.06,
+"end": 83.71,
+"text": "terlebih dahulu sama model AI kedua langkah"
+},
+{
+"start": 83.74,
+"end": 85.63,
+"text": "yang aman disetujui, sedangkan langkah"
+},
+{
+"start": 85.66,
+"end": 88.33,
+"text": "yang berisiko kita blokir di paket berbayar"
+},
+{
+"start": 88.36,
+"end": 90.57,
+"text": "auto mode sekarang udah jadi mode bawaan"
+},
+{
+"start": 90.6,
+"end": 92.47,
+"text": "kalau di Claude kamu belum aktif"
+},
+{
+"start": 92.5,
+"end": 94.75,
+"text": "tekan shift-nya beberapa kali sampai ketemu"
+},
+{
+"start": 94.78,
+"end": 96.93,
+"text": "auto mode menurut uji coba Anthropic sendiri"
+},
+{
+"start": 96.96,
+"end": 99.86,
+"text": "auto mode berhasil ngeblokir 89%"
+},
+{
+"start": 99.9,
+"end": 101.99,
+"text": "perintah berbahaya orang yang ngecek"
+},
+{
+"start": 102.02,
+"end": 104.83,
+"text": "manual cuma nangkep sekitar 14%"
+},
+{
+"start": 104.86,
+"end": 106.97,
+"text": "tapi artinya masih ada sekitar 1"
+},
+{
+"start": 107.0,
+"end": 110.07,
+"text": "dari 10 perintah berbahaya yang lolos nah"
+},
+{
+"start": 110.1,
+"end": 111.99,
+"text": "celah ini nanti kita tutup di level ketiga."
+},
+{
+"start": 112.02,
+"end": 114.41,
+"text": "Terus, kalau auto mode malah sering ngeblokir"
+},
+{
+"start": 114.44,
+"end": 117.25,
+"text": "kerjaan biasa, jalankan /auto-mode setup"
+},
+{
+"start": 117.28,
+"end": 119.63,
+"text": "biar dia belajar mana yang normal buat kamu."
+},
+{
+"start": 119.66,
+"end": 121.27,
+"text": "Trik yang kedua, atur effort."
+},
+{
+"start": 121.3,
+"end": 123.21,
+"text": "Effort itu pengaturan buat nentuin"
+},
+{
+"start": 123.24,
+"end": 124.79,
+"text": "seberapa keras Claude mikir."
+},
+{
+"start": 124.82,
+"end": 126.83,
+"text": "Mulai aja dari medium, terus naikin"
+},
+{
+"start": 126.86,
+"end": 129.13,
+"text": "atau turunin sesuai kebutuhan kamu aja."
+},
+{
+"start": 129.16,
+"end": 131.43,
+"text": "Level high ke atas jarang banget kamu butuhkan."
+},
+{
+"start": 131.46,
+"end": 134.39,
+"text": "Kecuali tugasnya memang benar-benar kompleks dan berat."
+},
+{
+"start": 134.42,
+"end": 137.13,
+"text": "Misalnya mengurai masalah di kode yang gede banget."
+},
+{
+"start": 137.16,
+"end": 139.15,
+"text": "Kalau cuma nulis email, ngerapiin file"
+},
+{
+"start": 139.18,
+"end": 141.35,
+"text": "atau bikin slide, medium itu udah cukup."
+},
+{
+"start": 141.38,
+"end": 143.01,
+"text": "Kemudian, effort yang kelewat tinggi"
+},
+{
+"start": 143.04,
+"end": 145.07,
+"text": "malah bisa bikin Claude mikir kebanyakan."
+},
+{
+"start": 145.1,
+"end": 146.45,
+"text": "Hasilnya nggak lebih bagus"
+},
+{
+"start": 146.48,
+"end": 148.63,
+"text": "tapi kuotamu malah lebih cepat abis."
+},
+{
+"start": 148.66,
+"end": 150.99,
+"text": "Jadi, sesuaikan saja effort sama tugasnya."
+},
+{
+"start": 151.02,
+"end": 152.27,
+"text": "Kemudian, trik yang ketiga"
+},
+{
+"start": 152.3,
+"end": 153.91,
+"text": "itu ada yang namanya context rot."
+},
+{
+"start": 153.94,
+"end": 155.93,
+"text": "Atau bahasa gampangnya itu ingatan Claude"
+},
+{
+"start": 155.96,
+"end": 159.15,
+"text": "yang makin kotor konteks itu semua isi"
+},
+{
+"start": 159.18,
+"end": 161.37,
+"text": "percakapan yang lagi diingat Claude"
+},
+{
+"start": 161.4,
+"end": 164.01,
+"text": "isi ini dihitung pakai token yaitu potongan kata"
+},
+{
+"start": 164.04,
+"end": 166.87,
+"text": "yang dipakai AI buat ngitung panjang teks"
+},
+{
+"start": 166.9,
+"end": 168.97,
+"text": "bulan September ada perusahaan riset AI"
+},
+{
+"start": 169.0,
+"end": 171.71,
+"text": "yang menguji model Opus 5 ini mereka memasukkan"
+},
+{
+"start": 171.74,
+"end": 175.37,
+"text": "teks banyak 250 ribu token ke percakapan"
+},
+{
+"start": 175.4,
+"end": 176.59,
+"text": "kalau teksnya nggak nyambung"
+},
+{
+"start": 176.62,
+"end": 178.75,
+"text": "sama tugasnya hasil kerjanya hampir"
+},
+{
+"start": 178.78,
+"end": 181.43,
+"text": "sama aja tapi kalau teksnya mirip sama tugas"
+},
+{
+"start": 181.46,
+"end": 183.89,
+"text": "yang lagi dikerjain tingkat keberhasilannya"
+},
+{
+"start": 183.92,
+"end": 185.67,
+"text": "turun sekitar 15 persen"
+},
+{
+"start": 185.7,
+"end": 188.17,
+"text": "artinya percakapan yang penuh hal mirip"
+},
+{
+"start": 188.2,
+"end": 189.75,
+"text": "tapi nggak kepake bikin Claude"
+},
+{
+"start": 189.78,
+"end": 192.03,
+"text": "lebih gampang salah fokus contoh"
+},
+{
+"start": 192.06,
+"end": 194.35,
+"text": "yang paling sering percobaan yang gagal tadi"
+},
+{
+"start": 194.38,
+"end": 195.89,
+"text": "jadi kalau kamu udah ngoreksi Claude"
+},
+{
+"start": 195.92,
+"end": 198.93,
+"text": "dua kali dan masih salah ketik /clear terus mulai"
+},
+{
+"start": 198.96,
+"end": 201.49,
+"text": "dari awal kamu juga bisa pakai /rewind"
+},
+{
+"start": 201.52,
+"end": 203.55,
+"text": "buat mundur ke titik sebelum dia salah"
+},
+{
+"start": 203.58,
+"end": 205.47,
+"text": "tapi sebelum percakapannya dihapus"
+},
+{
+"start": 205.5,
+"end": 207.57,
+"text": "masukin dulu pelajarannya ke instruksi"
+},
+{
+"start": 207.6,
+"end": 210.71,
+"text": "atau skill kamu skill itu adalah kumpulan instruksi"
+},
+{
+"start": 210.74,
+"end": 213.09,
+"text": "yang siap pakai buat satu jenis tugas"
+},
+{
+"start": 213.12,
+"end": 215.79,
+"text": "dengan begitu kesalahan yang sama nggak"
+},
+{
+"start": 215.82,
+"end": 217.99,
+"text": "akan terulang lagi trik keempat masih soal"
+},
+{
+"start": 218.02,
+"end": 219.87,
+"text": "ingatan Claude ini kalau percakapan udah"
+},
+{
+"start": 219.9,
+"end": 222.69,
+"text": "kepanjangan Claude otomatis meringkasnya"
+},
+{
+"start": 222.72,
+"end": 224.61,
+"text": "fitur ini namanya adalah auto compact"
+},
+{
+"start": 224.64,
+"end": 226.87,
+"text": "di versi lama ringkasan ini baru jalan"
+},
+{
+"start": 226.9,
+"end": 229.95,
+"text": "kalau percakapannya udah hampir 1 juta token itu kegedean"
+},
+{
+"start": 229.98,
+"end": 232.77,
+"text": "karena Claude keburu masuk ke zona ingatan kotor tadi"
+},
+{
+"start": 232.8,
+"end": 235.55,
+"text": "di versi terbaru batas bawaan udah diturunin"
+},
+{
+"start": 235.58,
+"end": 238.51,
+"text": "jadi sekitar 400 ribu token jadi update"
+},
+{
+"start": 238.54,
+"end": 240.27,
+"text": "dulu Claude Code kamu kemudian"
+},
+{
+"start": 240.3,
+"end": 243.15,
+"text": "kalau mau ngatur sendiri ketik /autocompact"
+},
+{
+"start": 243.18,
+"end": 245.05,
+"text": "terus tulis batas yang kamu mau batas"
+},
+{
+"start": 245.08,
+"end": 246.63,
+"text": "yang lebih rendah berguna banget"
+},
+{
+"start": 246.66,
+"end": 249.09,
+"text": "buat tugas panjang yang kamu tinggal semalaman"
+},
+{
+"start": 249.12,
+"end": 250.45,
+"text": "memang ada untuk ruginya"
+},
+{
+"start": 250.48,
+"end": 252.41,
+"text": "karena makin sering diringkas makin"
+},
+{
+"start": 252.44,
+"end": 254.31,
+"text": "banyak detail yang ikut kebuang"
+},
+{
+"start": 254.34,
+"end": 256.31,
+"text": "jadi coba dulu terus lihat mana"
+},
+{
+"start": 256.34,
+"end": 257.87,
+"text": "yang cocok buat kerjaan kamu"
+},
+{
+"start": 257.9,
+"end": 260.27,
+"text": "trik kelima ini adalah cara nulis larangannya"
+},
+{
+"start": 260.3,
+"end": 262.13,
+"text": "atau yang nggak boleh dilakukan ya"
+},
+{
+"start": 262.16,
+"end": 263.85,
+"text": "banyak orang nulis larangan di instruksi"
+},
+{
+"start": 263.88,
+"end": 266.29,
+"text": "pakai huruf kapital semua misalnya never"
+},
+{
+"start": 266.32,
+"end": 268.51,
+"text": "atau important menurut Anthropic"
+},
+{
+"start": 268.54,
+"end": 271.11,
+"text": "model terbaru menganggap kata never sebagai"
+},
+{
+"start": 271.14,
+"end": 274.37,
+"text": "aturan mutlak terus kata important itu yang ditulis"
+},
+{
+"start": 274.4,
+"end": 277.53,
+"text": "kapital bikin Claude nerapin aturan kebablasan"
+},
+{
+"start": 277.56,
+"end": 279.87,
+"text": "jadi kasih alasan di tiap aturannya"
+},
+{
+"start": 279.9,
+"end": 281.93,
+"text": "kalau tulis apa yang harus dilakukan"
+},
+{
+"start": 281.96,
+"end": 284.45,
+"text": "misalnya, jangan tulis jangan pernah hapus file"
+},
+{
+"start": 284.48,
+"end": 287.39,
+"text": "tulis aja tanya dulu sebelum kamu hapus file"
+},
+{
+"start": 287.42,
+"end": 289.11,
+"text": "kalau ada yang beneran nggak boleh terjadi"
+},
+{
+"start": 289.14,
+"end": 291.97,
+"text": "sama sekali, taruh aturannya di pengaturan izin"
+},
+{
+"start": 292.0,
+"end": 293.33,
+"text": "bukan di instruksi persoalan ini"
+},
+{
+"start": 293.36,
+"end": 295.43,
+"text": "nanti kita akan bahas ke level ketiga"
+},
+{
+"start": 295.46,
+"end": 297.15,
+"text": "trik 6, cuma satu kalimat"
+},
+{
+"start": 297.18,
+"end": 298.93,
+"text": "tapi efeknya besar bulan Oktober"
+},
+{
+"start": 298.96,
+"end": 300.65,
+"text": "ada penelitian yang nguji agent coding"
+},
+{
+"start": 300.68,
+"end": 302.51,
+"text": "termasuk Claude Code dan Codex"
+},
+{
+"start": 302.54,
+"end": 305.47,
+"text": "di 40 project Codex itu agent coding buatan OpenAI"
+},
+{
+"start": 305.5,
+"end": 307.49,
+"text": "di tiap project, file instruksinya sengaja"
+},
+{
+"start": 307.52,
+"end": 309.21,
+"text": "dibikin bertentangan sama kodenya"
+},
+{
+"start": 309.24,
+"end": 312.09,
+"text": "di Claude Code, file instruksi ini namanya CLAUDE.md"
+},
+{
+"start": 312.12,
+"end": 314.91,
+"text": "yaitu file yang dibaca Claude tiap kali mulai kerja"
+},
+{
+"start": 314.94,
+"end": 316.71,
+"text": "hasilnya Claude Code sadar ada"
+},
+{
+"start": 316.74,
+"end": 320.27,
+"text": "yang nggak cocok di 79 dari 80 percobaan"
+},
+{
+"start": 320.3,
+"end": 322.83,
+"text": "tapi kebanyakan pilihannya tetap mengikuti"
+},
+{
+"start": 322.86,
+"end": 325.01,
+"text": "file instruksi yang udah basi dan solusinya"
+},
+{
+"start": 325.04,
+"end": 327.79,
+"text": "adalah tambahkan kalimat ini ke CLAUDE.md"
+},
+{
+"start": 327.82,
+"end": 329.35,
+"text": "global kamu kalau dokumentasinya"
+},
+{
+"start": 329.38,
+"end": 331.097,
+"text": "dan kode yang ada bertentangan"
+},
+{
+"start": 331.127,
+"end": 333.09,
+"text": "ikuti kebiasaan di kode yang ada"
+},
+{
+"start": 333.12,
+"end": 335.23,
+"text": "terus sebutin tiap perbedaan yang kamu temuin"
+},
+{
+"start": 335.26,
+"end": 338.13,
+"text": "di jawaban akhir nah dengan kalimat itu sekitar"
+},
+{
+"start": 338.16,
+"end": 341.53,
+"text": "91% pilihan agennya itu mengikuti kodenya"
+},
+{
+"start": 341.56,
+"end": 343.458,
+"text": "kamu juga jadi tahu bagian mana"
+},
+{
+"start": 343.488,
+"end": 345.15,
+"text": "dari instruksi kamu yang udah basi"
+},
+{
+"start": 345.18,
+"end": 347.53,
+"text": "ketujuh adalah buat menemukan instruksi basi"
+},
+{
+"start": 347.56,
+"end": 350.03,
+"text": "yang lain ketik /doctor prompt-audit fitur"
+},
+{
+"start": 350.06,
+"end": 352.55,
+"text": "ini ngecek CLAUDE.md skill dan agen kamu"
+},
+{
+"start": 352.58,
+"end": 354.83,
+"text": "terus nyari kebiasaan yang ditulis buat model"
+},
+{
+"start": 354.86,
+"end": 357.19,
+"text": "lama habis itu dia kasih tahu bagian mana"
+},
+{
+"start": 357.22,
+"end": 359.01,
+"text": "yang sebaiknya dibuang salah satu orang"
+},
+{
+"start": 359.04,
+"end": 361.05,
+"text": "tim Anthropic pernah nyoba audit prompt"
+},
+{
+"start": 361.08,
+"end": 362.85,
+"text": "yang mirip ke prompt pelayanan pelanggan"
+},
+{
+"start": 362.88,
+"end": 365.41,
+"text": "hasilnya, biayanya turun sekitar 9%"
+},
+{
+"start": 365.44,
+"end": 368.19,
+"text": "dan akurasinya itu malah naik sedikit trik ke delapan"
+},
+{
+"start": 368.22,
+"end": 370.33,
+"text": "isi CLAUDE.md cuma sama hal yang nggak"
+},
+{
+"start": 370.36,
+"end": 372.89,
+"text": "bisa dilihat oleh Claude Claude bisa baca kode"
+},
+{
+"start": 372.92,
+"end": 375.33,
+"text": "dan folder kamu sendiri jadi, kamu nggak perlu"
+},
+{
+"start": 375.36,
+"end": 377.79,
+"text": "menjelaskan isi folder atau teknologi yang kamu"
+},
+{
+"start": 377.82,
+"end": 380.01,
+"text": "pakai penjelasan kayak gitu cuma ngabisin tempat."
+},
+{
+"start": 380.04,
+"end": 382.59,
+"text": "Isi yang paling berguna justru semacam peta arah."
+},
+{
+"start": 382.62,
+"end": 385.31,
+"text": "Misalkan, catatan bisnis kamu ada di folder mana."
+},
+{
+"start": 385.34,
+"end": 387.15,
+"text": "Aset brand kamu itu ada di mana."
+},
+{
+"start": 387.18,
+"end": 389.61,
+"text": "Dan transkrip video kamu itu disimpan di mana."
+},
+{
+"start": 389.64,
+"end": 390.81,
+"text": "Jadi, Claude itu tahu harus nyari"
+},
+{
+"start": 390.84,
+"end": 393.07,
+"text": "ke mana tiap kali ngebutuhin sesuatu."
+},
+{
+"start": 393.1,
+"end": 395.91,
+"text": "Jadi, Claude tahu harus... nyari atau ambil"
+},
+{
+"start": 395.94,
+"end": 397.95,
+"text": "source bahannya itu dari folder yang mana"
+},
+{
+"start": 397.98,
+"end": 399.45,
+"text": "kemudian trik yang ke sembilan kasih"
+},
+{
+"start": 399.48,
+"end": 400.79,
+"text": "Claude sumber data yang bagus"
+},
+{
+"start": 400.82,
+"end": 402.37,
+"text": "kalau kamu nyuruh Claude nyari data lewat"
+},
+{
+"start": 402.4,
+"end": 404.53,
+"text": "pencarian web, cara itu memang bisa jalan"
+},
+{
+"start": 404.56,
+"end": 407.05,
+"text": "tapi prosesnya lama dan datanya sering tipis"
+},
+{
+"start": 407.08,
+"end": 409.07,
+"text": "lebih bagus kalau Claude disambungin langsung"
+},
+{
+"start": 409.1,
+"end": 411.61,
+"text": "ke sumber datanya misalkan ke google drive"
+},
+{
+"start": 411.64,
+"end": 413.61,
+"text": "spreadsheet atau database kamu semuanya"
+},
+{
+"start": 413.64,
+"end": 415.57,
+"text": "lewat konektor yaitu jembatan yang bikin"
+},
+{
+"start": 415.6,
+"end": 417.91,
+"text": "Claude bisa baca dan nulis di aplikasi lain"
+},
+{
+"start": 417.94,
+"end": 419.23,
+"text": "makin bagus data yang masuk"
+},
+{
+"start": 419.26,
+"end": 421.23,
+"text": "makin bagus juga hasil yang keluar"
+},
+{
+"start": 421.26,
+"end": 424.39,
+"text": "trik ke-10 ganti satu pengaturan bawaan menghapus"
+},
+{
+"start": 424.42,
+"end": 426.81,
+"text": "riwayat percakapan kamu setelah 30 hari"
+},
+{
+"start": 426.84,
+"end": 430.89,
+"text": "kalau mau disimpan lebih lama ubah pengaturan ke jumlah"
+},
+{
+"start": 430.92,
+"end": 432.49,
+"text": "hari yang kamu mau terus suruh Claude"
+},
+{
+"start": 432.52,
+"end": 434.47,
+"text": "baca semua percakapan kamu sebulan"
+},
+{
+"start": 434.5,
+"end": 436.47,
+"text": "terakhir minta dia nyari hal apa aja"
+},
+{
+"start": 436.5,
+"end": 438.13,
+"text": "yang terus-terusan kamu jelasin ulang"
+},
+{
+"start": 438.16,
+"end": 440.27,
+"text": "misalnya ternyata kamu udah berkali-kali"
+},
+{
+"start": 440.3,
+"end": 442.51,
+"text": "bilang jangan timpa kerjaan sesi yang lain"
+},
+{
+"start": 442.54,
+"end": 444.41,
+"text": "nah dari situ kamu bisa bikin skill"
+},
+{
+"start": 444.44,
+"end": 446.93,
+"text": "atau aturan buat hal-hal yang kamu ulang"
+},
+{
+"start": 446.96,
+"end": 449.51,
+"text": "kalau setup kamu udah rapi yang paling berikutnya"
+},
+{
+"start": 449.54,
+"end": 451.53,
+"text": "adalah cara kamu ngomong ke Claude ini"
+},
+{
+"start": 451.56,
+"end": 453.91,
+"text": "yang level kedua trik 11 belajar Claude langsung"
+},
+{
+"start": 453.94,
+"end": 456.11,
+"text": "dari Claude cara paling gampang buat ngerti Claude"
+},
+{
+"start": 456.14,
+"end": 458.29,
+"text": "adalah ngasih dokumentasinya ke Claude"
+},
+{
+"start": 458.32,
+"end": 460.59,
+"text": "terus minta dia jelasin ke kamu dokumentasi"
+},
+{
+"start": 460.62,
+"end": 463.07,
+"text": "itu buku panduan resmi dari pembuat Claude"
+},
+{
+"start": 463.1,
+"end": 466.25,
+"text": "jadi kalau ada trik di video ini yang kedengarannya berguna"
+},
+{
+"start": 466.28,
+"end": 468.23,
+"text": "tapi kamu belum ngerti minta aja Claude"
+},
+{
+"start": 468.26,
+"end": 469.69,
+"text": "yang masangin buat kamu"
+},
+{
+"start": 469.72,
+"end": 472.35,
+"text": "trik 12 itu adalah satu kalimat yang perlu"
+},
+{
+"start": 472.38,
+"end": 474.51,
+"text": "kamu taruh di akhir semua prompt kalimatnya"
+},
+{
+"start": 474.54,
+"end": 478.37,
+"text": "itu begini tanya gua terus sampai kamu 95%"
+},
+{
+"start": 478.4,
+"end": 481.45,
+"text": "yakin dan paham dengan konteks yang gua maksudkan"
+},
+{
+"start": 481.48,
+"end": 483.53,
+"text": "dengan kalimat ini, Claude nemuin bagian"
+},
+{
+"start": 483.56,
+"end": 485.25,
+"text": "yang belum kamu pikirkan"
+},
+{
+"start": 485.28,
+"end": 487.33,
+"text": "sebelum dia memulai bikin apa pun"
+},
+{
+"start": 487.36,
+"end": 489.55,
+"text": "buat project yang lebih gede, ada skill namanya"
+},
+{
+"start": 489.58,
+"end": 492.51,
+"text": "Grill Me skill ini nanya kamu satu per satu"
+},
+{
+"start": 492.54,
+"end": 495.35,
+"text": "sampai semuanya detailnya itu jelas ada juga versi"
+},
+{
+"start": 495.38,
+"end": 497.53,
+"text": "yang nyimpen keputusan kamu di file catatan"
+},
+{
+"start": 497.56,
+"end": 499.71,
+"text": "namanya adalah Grill With Docs kemudian trik"
+},
+{
+"start": 499.74,
+"end": 502.71,
+"text": "ke 13, minta beberapa rencana sekaligus"
+},
+{
+"start": 502.74,
+"end": 505.31,
+"text": "suruh Claude bikin satu rencana awal terus bikin"
+},
+{
+"start": 505.34,
+"end": 507.59,
+"text": "rencana lain dari sudut pandang yang berbeda"
+},
+{
+"start": 507.62,
+"end": 509.79,
+"text": "habis itu, tanya dia rencana mana"
+},
+{
+"start": 509.82,
+"end": 511.07,
+"text": "yang paling mungkin berhasil"
+},
+{
+"start": 511.1,
+"end": 513.41,
+"text": "dan kenapa kamu juga bisa nyuruh tiap"
+},
+{
+"start": 513.44,
+"end": 516.03,
+"text": "rencana ngambil sudut pandang orang tertentu"
+},
+{
+"start": 516.06,
+"end": 517.83,
+"text": "misalnya pemilik bisnis, pelanggan"
+},
+{
+"start": 517.86,
+"end": 519.85,
+"text": "ataupun investor ini trik ke-14"
+},
+{
+"start": 519.88,
+"end": 521.99,
+"text": "cuma 2 kata yaitu be ambitious"
+},
+{
+"start": 522.02,
+"end": 524.05,
+"text": "artinya kamu minta Claude kerja lebih"
+},
+{
+"start": 524.08,
+"end": 526.57,
+"text": "ambisius soalnya Claude sendiri bikin versi"
+},
+{
+"start": 526.6,
+"end": 529.01,
+"text": "paling sederhana yang penting itu jalan"
+},
+{
+"start": 529.04,
+"end": 531.07,
+"text": "jadi kalau kamu nyuruh bikinin halaman"
+},
+{
+"start": 531.1,
+"end": 533.95,
+"text": "pengaturan tambahin kalimat be ambitious"
+},
+{
+"start": 533.98,
+"end": 536.23,
+"text": "terus jelasin hasil lengkapnya seperti apa"
+},
+{
+"start": 536.26,
+"end": 538.05,
+"text": "misalnya, tampilan waktu datanya"
+},
+{
+"start": 538.08,
+"end": 540.21,
+"text": "masih kosong, pesan waktu ada error"
+},
+{
+"start": 540.24,
+"end": 542.31,
+"text": "dan tombol simpan yang beneran nyimpan"
+},
+{
+"start": 542.34,
+"end": 544.81,
+"text": "trik ini sebenarnya bukan cuma soal cara ngomong"
+},
+{
+"start": 544.84,
+"end": 547.35,
+"text": "trik ini soal kerjaan apa aja yang kamu serahkan"
+},
+{
+"start": 547.38,
+"end": 550.37,
+"text": "ke AI mulai biasain nyerahin lebih banyak kerjaan"
+},
+{
+"start": 550.4,
+"end": 554.29,
+"text": "ke AI asal kamu jelasin hasil yang bagus itu seperti apa"
+},
+{
+"start": 554.32,
+"end": 556.51,
+"text": "kemudian, trik ke lima belas satu kalimat"
+},
+{
+"start": 556.54,
+"end": 558.43,
+"text": "dari panduan prompt resmi Anthropic kalimatnya"
+},
+{
+"start": 558.46,
+"end": 560.65,
+"text": "itu seperti ini you are the owner and long"
+},
+{
+"start": 560.68,
+"end": 563.91,
+"text": "term maintainer of this code base and its"
+},
+{
+"start": 563.94,
+"end": 566.59,
+"text": "design is up to you artinya, kamu pemilik"
+},
+{
+"start": 566.62,
+"end": 569.23,
+"text": "dan penanggung jawab jangka panjang kode ini"
+},
+{
+"start": 569.26,
+"end": 571.17,
+"text": "dan desainnya kamu yang nentuin"
+},
+{
+"start": 571.2,
+"end": 573.21,
+"text": "di uji coba Anthropic, kalimat ini bikin"
+},
+{
+"start": 573.24,
+"end": 575.79,
+"text": "model Fable jauh lebih rajin ngerapiin kode"
+},
+{
+"start": 575.82,
+"end": 577.57,
+"text": "yang double tadinya cuma di bawah"
+},
+{
+"start": 577.6,
+"end": 581.53,
+"text": "10% percobaan, naik jadi sekitar 75%"
+},
+{
+"start": 581.56,
+"end": 584.72,
+"text": "tapi token yang kepakai naik sekitar 70-80%."
+},
+{
+"start": 585.52,
+"end": 588.55,
+"text": "Dan dia bisa ngubah hal yang nggak kamu minta."
+},
+{
+"start": 588.58,
+"end": 591.57,
+"text": "Jadi, jangan pakai kalimat ini buat perbaikan kecil."
+},
+{
+"start": 591.6,
+"end": 593.55,
+"text": "Intinya adalah kalimat ini bikin AI"
+},
+{
+"start": 593.58,
+"end": 595.85,
+"text": "merasa kerjaan itu miliknya sendiri."
+},
+{
+"start": 595.88,
+"end": 597.35,
+"text": "Kita masuk ke trik 16."
+},
+{
+"start": 597.38,
+"end": 599.03,
+"text": "Buat waktu Claude ngelewatin"
+},
+{
+"start": 599.06,
+"end": 601.61,
+"text": "sesuatu yang harusnya dia bisa temuin sendiri."
+},
+{
+"start": 601.64,
+"end": 603.23,
+"text": "Tanya aja seperti ini, kenapa kamu"
+},
+{
+"start": 603.26,
+"end": 605.33,
+"text": "nggak bisa nemuin itu tanpa saya?"
+},
+{
+"start": 605.36,
+"end": 607.29,
+"text": "Claude bakal nelusurin ulang langkahnya"
+},
+{
+"start": 607.32,
+"end": 609.53,
+"text": "terus ngasih tau di mana dia salah jalan."
+},
+{
+"start": 609.56,
+"end": 612.03,
+"text": "Nah, kemudian habis itu bilang, oke update"
+},
+{
+"start": 612.06,
+"end": 614.47,
+"text": "instruksi kamu biar ini nggak kejadian lagi."
+},
+{
+"start": 614.5,
+"end": 617.49,
+"text": "Simpan pelajarannya di satu bagian khusus di CLAUDE.md."
+},
+{
+"start": 617.52,
+"end": 619.57,
+"text": "Satu baris pendek buat tiap pelajaran."
+},
+{
+"start": 619.6,
+"end": 622.05,
+"text": "Jadi, satu kesalahan cukup terjadi sekali"
+},
+{
+"start": 622.08,
+"end": 623.67,
+"text": "terus langsung jadi aturan."
+},
+{
+"start": 623.7,
+"end": 626.33,
+"text": "Kita masuk ke trik 17 suruh Claude ngerjain"
+},
+{
+"start": 626.36,
+"end": 628.17,
+"text": "tugasnya sendiri sering banget Claude"
+},
+{
+"start": 628.2,
+"end": 631.19,
+"text": "itu ngasih kamu daftar lengkap misalnya install ini dulu"
+},
+{
+"start": 631.22,
+"end": 633.61,
+"text": "atau buka pengaturan itu padahal banyak langkah"
+},
+{
+"start": 633.64,
+"end": 636.21,
+"text": "yang bisa dia kerjakan sendiri jadi tanya balik"
+},
+{
+"start": 636.24,
+"end": 637.47,
+"text": "bisa kamu ngerjain sendiri nggak?"
+},
+{
+"start": 637.5,
+"end": 639.13,
+"text": "Misalkan seperti itu ya dan seringnya"
+},
+{
+"start": 639.16,
+"end": 640.85,
+"text": "pasti akan dia jawab seperti ini iya benar"
+},
+{
+"start": 640.88,
+"end": 642.19,
+"text": "saya bisa ngerjain itu sendiri"
+},
+{
+"start": 642.22,
+"end": 644.43,
+"text": "biasain nolak dulu lihat sejauh mana dia"
+},
+{
+"start": 644.46,
+"end": 647.07,
+"text": "bisa jalan sebelum kamu harus turun tangan"
+},
+{
+"start": 647.1,
+"end": 649.71,
+"text": "trik ke 18 itu adalah pakai artifact temen-temen"
+},
+{
+"start": 649.74,
+"end": 651.89,
+"text": "ya biasanya hasil kerja Claude kamu salin"
+},
+{
+"start": 651.92,
+"end": 653.91,
+"text": "ke Google Docs atau file-nya kamu kirim"
+},
+{
+"start": 653.94,
+"end": 656.33,
+"text": "bolak-balik ke grup WhatsApp tiap ada revisi"
+},
+{
+"start": 656.36,
+"end": 659.19,
+"text": "sekarang kamu tinggal minta Claude nerbitin hasilnya"
+},
+{
+"start": 659.22,
+"end": 661.83,
+"text": "sampai ke Artifact Artifact itu adalah halaman"
+},
+{
+"start": 661.86,
+"end": 663.69,
+"text": "yang bisa dibuka lewat link pribadi"
+},
+{
+"start": 663.72,
+"end": 665.99,
+"text": "di claude.ai isinya bisa dashboard slide"
+},
+{
+"start": 666.02,
+"end": 668.05,
+"text": "presentasi tracker atau apa pun tiap kali"
+},
+{
+"start": 668.08,
+"end": 669.99,
+"text": "ada update isi linknya itu ikut berubah"
+},
+{
+"start": 670.02,
+"end": 671.77,
+"text": "jadi tim kamu itu tinggal klik link"
+},
+{
+"start": 671.8,
+"end": 674.49,
+"text": "yang sama dan semuanya udah versi yang terbaru."
+},
+{
+"start": 674.52,
+"end": 676.55,
+"text": "Sekarang kita masuk ke level yang ketiga."
+},
+{
+"start": 676.58,
+"end": 678.75,
+"text": "Nah semua trik tadi bikin Claude kerja"
+},
+{
+"start": 678.78,
+"end": 680.65,
+"text": "lebih bagus selama kamu awasin."
+},
+{
+"start": 680.68,
+"end": 683.27,
+"text": "Level ketiga bikin kamu bisa berhenti untuk mengawasi."
+},
+{
+"start": 683.3,
+"end": 685.89,
+"text": "Kuncinya perlakukan Claude kayak karyawan baru kamu."
+},
+{
+"start": 685.92,
+"end": 687.75,
+"text": "Nah kemudian trik ke-19"
+},
+{
+"start": 687.78,
+"end": 689.53,
+"text": "kasih brief kayak ke karyawan baru."
+},
+{
+"start": 689.56,
+"end": 691.41,
+"text": "Selalu kasih tahu tujuan kamu"
+},
+{
+"start": 691.44,
+"end": 693.79,
+"text": "jelasin hasil yang bagus itu seperti apa."
+},
+{
+"start": 693.82,
+"end": 695.65,
+"text": "Kemudian kasih contohnya termasuk contoh"
+},
+{
+"start": 695.68,
+"end": 698.23,
+"text": "yang jelek misalnya kamu mau nulis caption"
+},
+{
+"start": 698.26,
+"end": 700.93,
+"text": "gaya kamu gitu ya kasih 10 caption terbaik kamu"
+},
+{
+"start": 700.96,
+"end": 703.67,
+"text": "terus beberapa caption yang sepi respon misalkan ya"
+},
+{
+"start": 703.7,
+"end": 706.33,
+"text": "kemudian suruh dia bikin panduan gaya nulis dari situ"
+},
+{
+"start": 706.36,
+"end": 708.59,
+"text": "nah jadi tiap kali kamu butuh tulisannya"
+},
+{
+"start": 708.62,
+"end": 710.19,
+"text": "kedengeran itu seperti kamu"
+},
+{
+"start": 710.22,
+"end": 713.41,
+"text": "kita masuk ke trik 20 suruh dia buktiin hasil kerjanya"
+},
+{
+"start": 713.44,
+"end": 716.61,
+"text": "hasil pertama dari AI itu biasanya baru 60%"
+},
+{
+"start": 716.64,
+"end": 719.43,
+"text": "sampai 70% itu jadi nah kemudian habis itu kamu"
+},
+{
+"start": 719.46,
+"end": 721.29,
+"text": "yang harus ngecek dan ngasih masukan"
+},
+{
+"start": 721.32,
+"end": 724.55,
+"text": "dan nyuruh ulang sampai hasilnya 90% itu jadi"
+},
+{
+"start": 724.58,
+"end": 726.67,
+"text": "jadi tanya ke diri kamu sendiri gimana cara"
+},
+{
+"start": 726.7,
+"end": 728.75,
+"text": "gue ngecek kerjaan ini secara manual?"
+},
+{
+"start": 728.78,
+"end": 730.47,
+"text": "Standar apa yang akan gue pakai?"
+},
+{
+"start": 730.5,
+"end": 732.05,
+"text": "Kasih tau semua itu Claude."
+},
+{
+"start": 732.08,
+"end": 734.11,
+"text": "Terus suruh dia ngecek kerjaannya sendiri"
+},
+{
+"start": 734.14,
+"end": 736.83,
+"text": "dan ulang sampai hasilnya lolos standar kamu."
+},
+{
+"start": 736.86,
+"end": 738.69,
+"text": "Trik ke-21 yaitu kasih Claude cara"
+},
+{
+"start": 738.72,
+"end": 740.71,
+"text": "ngecek hal yang nggak bisa dia baca."
+},
+{
+"start": 740.74,
+"end": 741.93,
+"text": "Misalnya, Claude itu nggak bisa"
+},
+{
+"start": 741.96,
+"end": 743.63,
+"text": "nonton video secara langsung"
+},
+{
+"start": 743.66,
+"end": 745.61,
+"text": "tapi dia bisa baca transkripnya."
+},
+{
+"start": 745.64,
+"end": 748.15,
+"text": "Lihat kumpulan potongan gambar dari video itu."
+},
+{
+"start": 748.18,
+"end": 750.15,
+"text": "Dengan cara ini, kamu juga bisa nyambungin"
+},
+{
+"start": 750.18,
+"end": 751.93,
+"text": "ke model lain yang bisa nonton video"
+},
+{
+"start": 751.96,
+"end": 753.01,
+"text": "misalnya seperti Gemini."
+},
+{
+"start": 753.04,
+"end": 755.89,
+"text": "Dengan cara ini, Claude bisa nonton ulang hasil editan video"
+},
+{
+"start": 755.92,
+"end": 758.33,
+"text": "nyari bagian yang aneh, terus benerin sendiri."
+},
+{
+"start": 758.36,
+"end": 761.67,
+"text": "Kita masuk ke trik 22, pakai /code-review."
+},
+{
+"start": 761.7,
+"end": 763.43,
+"text": "Nah, perintah ini tuh ngecek perubahan"
+},
+{
+"start": 763.46,
+"end": 765.65,
+"text": "kode kamu pakai agent baru yang nggak"
+},
+{
+"start": 765.68,
+"end": 768.31,
+"text": "ikut lihat percakapan kamu sebelumnya."
+},
+{
+"start": 768.34,
+"end": 770.81,
+"text": "Jadi penilainya itu nggak kepengaruh obrolan yang tadi."
+},
+{
+"start": 770.84,
+"end": 773.13,
+"text": "Kalau misalkan mau dengan pendapat model"
+},
+{
+"start": 773.16,
+"end": 774.99,
+"text": "yang berbeda, bisa kamu pakai Codex"
+},
+{
+"start": 775.02,
+"end": 776.79,
+"text": "untuk ngecek kode reviewnya ya"
+},
+{
+"start": 776.82,
+"end": 779.54,
+"text": "jadi berbeda agent untuk mereview kode"
+},
+{
+"start": 779.66,
+"end": 782.89,
+"text": "AI satu sama lainnya plugin itu tambahan fitur"
+},
+{
+"start": 782.92,
+"end": 784.23,
+"text": "yang bisa kamu pasang juga ya"
+},
+{
+"start": 784.26,
+"end": 787.19,
+"text": "dengan perintah /codex:review misalkan contoh"
+},
+{
+"start": 787.22,
+"end": 788.67,
+"text": "di sini gue pakai Codex ya teman-teman"
+},
+{
+"start": 788.7,
+"end": 790.59,
+"text": "buat mereview hasil kerjaan Claude begitu pun"
+},
+{
+"start": 790.62,
+"end": 793.23,
+"text": "sebaliknya kadang Claude suruh mereview"
+},
+{
+"start": 793.26,
+"end": 795.21,
+"text": "hasil kerjaannya si Codex kita contohkan"
+},
+{
+"start": 795.24,
+"end": 797.85,
+"text": "dari yang Codex dulu ya dengan perintah /codex:review"
+},
+{
+"start": 797.88,
+"end": 799.67,
+"text": "Codex hampir selalu nemu sesuatu"
+},
+{
+"start": 799.7,
+"end": 801.31,
+"text": "yang kelewat sama model Claude itu nah"
+},
+{
+"start": 801.34,
+"end": 803.01,
+"text": "itu contohnya seperti itu ya teman-teman ya"
+},
+{
+"start": 803.04,
+"end": 806.23,
+"text": "trik ke 23, pakai /ship nah, fitur ini baru"
+},
+{
+"start": 806.26,
+"end": 808.45,
+"text": "dirilis Anthropic di bulan November ya"
+},
+{
+"start": 808.48,
+"end": 809.97,
+"text": "kalau perubahan kamu udah beres"
+},
+{
+"start": 810.0,
+"end": 812.47,
+"text": "ketik /ship Claude bakal nyimpan perubahannya"
+},
+{
+"start": 812.5,
+"end": 815.37,
+"text": "ngirim ke GitHub, terus bikin pull request nah"
+},
+{
+"start": 815.4,
+"end": 817.23,
+"text": "pull request itu usulan perubahan"
+},
+{
+"start": 817.26,
+"end": 819.87,
+"text": "yang dicek dulu sebelum digabung ke kode utama"
+},
+{
+"start": 819.9,
+"end": 822.19,
+"text": "nah, setelah itu, Claude nge-review usulan"
+},
+{
+"start": 822.22,
+"end": 825.53,
+"text": "itu dan terus memantau dia benerin pengecekan yang gagal"
+},
+{
+"start": 825.56,
+"end": 828.07,
+"text": "terus jawab komentar review sampai semuanya siap"
+},
+{
+"start": 828.1,
+"end": 829.81,
+"text": "satu hal yang tidak dia lakukan sendiri"
+},
+{
+"start": 829.84,
+"end": 831.75,
+"text": "adalah menggabungkan kodenya."
+},
+{
+"start": 831.78,
+"end": 833.97,
+"text": "Langkah itu tetap menunggu keputusan kamu kecuali"
+},
+{
+"start": 834.0,
+"end": 836.57,
+"text": "kamu menyalakan penggabungan otomatis di GitHub."
+},
+{
+"start": 836.6,
+"end": 839.45,
+"text": "Kemudian kita masuk ke trik 24."
+},
+{
+"start": 839.48,
+"end": 842.25,
+"text": "Bikin panel penilai bikin beberapa sub agent"
+},
+{
+"start": 842.28,
+"end": 843.49,
+"text": "dengan peran yang berbeda."
+},
+{
+"start": 843.52,
+"end": 845.15,
+"text": "Sub agent itu adalah Claude tambahan"
+},
+{
+"start": 845.18,
+"end": 846.87,
+"text": "yang dikasih satu tugas khusus."
+},
+{
+"start": 846.9,
+"end": 849.53,
+"text": "Satu sub agent itu jadi pelanggan ideal kamu."
+},
+{
+"start": 849.56,
+"end": 851.25,
+"text": "Satu jadi orang yang skeptis."
+},
+{
+"start": 851.28,
+"end": 853.61,
+"text": "Satu jadi pesaing dan satu lagi jadi orang"
+},
+{
+"start": 853.64,
+"end": 855.21,
+"text": "yang sama sekali bukan pelanggan kamu"
+},
+{
+"start": 855.24,
+"end": 856.47,
+"text": "dan yang terakhir ini penting"
+},
+{
+"start": 856.5,
+"end": 858.51,
+"text": "karena dia bisa nangkep hal yang kelewat"
+},
+{
+"start": 858.54,
+"end": 861.13,
+"text": "sama orang di lingkaran kamu trik ke 25"
+},
+{
+"start": 861.16,
+"end": 863.77,
+"text": "buat aplikasi yang kamu bikin cepat-cepat pakai AI"
+},
+{
+"start": 863.8,
+"end": 866.29,
+"text": "jangan tanya Claude ini udah aman apa belum"
+},
+{
+"start": 866.32,
+"end": 868.55,
+"text": "tapi suruh dia coba ngebobol aplikasinya"
+},
+{
+"start": 868.58,
+"end": 871.04,
+"text": "bikin 3 sub agent yang login sebagai user"
+},
+{
+"start": 871.07,
+"end": 873.23,
+"text": "a, user B, dan admin terus suruh"
+},
+{
+"start": 873.26,
+"end": 875.22,
+"text": "mereka nyoba hal kayak baca data user"
+},
+{
+"start": 875.25,
+"end": 876.41,
+"text": "b pakai akun user"
+},
+{
+"start": 876.44,
+"end": 878.79,
+"text": "a, minta bukti buat tiap celah yang ketemu"
+},
+{
+"start": 878.82,
+"end": 881.99,
+"text": "terus benerin semuanya sekaligus trik ke 26 satu prompt"
+},
+{
+"start": 882.02,
+"end": 884.45,
+"text": "yang lagi rame dibagiin para developer prompt-nya"
+},
+{
+"start": 884.48,
+"end": 886.19,
+"text": "itu begini cari semua state machine"
+},
+{
+"start": 886.22,
+"end": 888.25,
+"text": "tersembunyi di aplikasi gua terus perbaiki"
+},
+{
+"start": 888.28,
+"end": 890.51,
+"text": "buat pengguna developer dan agent AI"
+},
+{
+"start": 890.54,
+"end": 892.59,
+"text": "tanpa merusak apa pun state machine"
+},
+{
+"start": 892.62,
+"end": 895.67,
+"text": "itu adalah semua kondisi yang bisa dialami"
+},
+{
+"start": 895.7,
+"end": 898.71,
+"text": "di aplikasi kamu misalnya aplikasi lagi loading"
+},
+{
+"start": 898.74,
+"end": 900.61,
+"text": "atau pembeliannya lagi setengah jalan"
+},
+{
+"start": 900.64,
+"end": 902.07,
+"text": "di halaman pembayaran"
+},
+{
+"start": 902.1,
+"end": 904.79,
+"text": "banyak bug atau kesalahan di aplikasi muncul"
+},
+{
+"start": 904.82,
+"end": 906.51,
+"text": "di kondisi yang nggak pernah kita"
+},
+{
+"start": 906.54,
+"end": 908.67,
+"text": "rencanakan prompt ini bantu menemukan"
+},
+{
+"start": 908.7,
+"end": 911.56,
+"text": "masalah-masalah seperti itu trik ke-27"
+},
+{
+"start": 911.7,
+"end": 912.87,
+"text": "untuk nutup celah"
+},
+{
+"start": 912.9,
+"end": 915.81,
+"text": "satu dari 10 di auto-mode tadi prinsipnya"
+},
+{
+"start": 915.84,
+"end": 917.91,
+"text": "seperti ini teman-teman kalau AI bisa"
+},
+{
+"start": 917.94,
+"end": 920.29,
+"text": "nyentuh sesuatu anggap aja suatu saat"
+},
+{
+"start": 920.32,
+"end": 921.87,
+"text": "dia bakal nyentuh lah ya kamu nggak"
+},
+{
+"start": 921.9,
+"end": 924.05,
+"text": "bakal ngasih tahu kartu kredit beneran"
+},
+{
+"start": 924.08,
+"end": 926.73,
+"text": "ke karyawan kamu terus bilang ini kartu beneran"
+},
+{
+"start": 926.76,
+"end": 928.19,
+"text": "tapi jangan dipakai ya"
+},
+{
+"start": 928.22,
+"end": 930.37,
+"text": "nah kan konyol ya seperti itu ya kamu"
+},
+{
+"start": 930.4,
+"end": 932.03,
+"text": "pasti nggak ngasih kartunya sama sekali"
+},
+{
+"start": 932.06,
+"end": 933.95,
+"text": "Claude juga harus diperlakukan seperti itu"
+},
+{
+"start": 933.98,
+"end": 937.07,
+"text": "pakai deny rules di pengaturan yaitu daftar perintah"
+},
+{
+"start": 937.1,
+"end": 938.99,
+"text": "yang dilarang kamu juga bisa pakai"
+},
+{
+"start": 939.02,
+"end": 941.51,
+"text": "API key yang aksesnya dibatasi"
+},
+{
+"start": 941.54,
+"end": 943.29,
+"text": "API key itu adalah kunci akses Claude"
+},
+{
+"start": 943.32,
+"end": 944.97,
+"text": "ke aplikasi lain misalnya kuncinya"
+},
+{
+"start": 945.0,
+"end": 947.31,
+"text": "cuma bikin draft email tapi nggak ngirim"
+},
+{
+"start": 947.34,
+"end": 950.77,
+"text": "atau suruh Claude ngarsip file bukan menghapus"
+},
+{
+"start": 950.8,
+"end": 952.25,
+"text": "oke teman-teman, kita masuk"
+},
+{
+"start": 952.28,
+"end": 955.45,
+"text": "ke trik 28 soal skill nah, skill itu sebenarnya"
+},
+{
+"start": 955.48,
+"end": 957.01,
+"text": "cuma prompt ya teman-teman ya sebelum"
+},
+{
+"start": 957.04,
+"end": 959.31,
+"text": "kamu install skill sembarangan dari internet"
+},
+{
+"start": 959.34,
+"end": 961.59,
+"text": "atau dari GitHub suruh Claude baca dulu"
+},
+{
+"start": 961.62,
+"end": 964.25,
+"text": "isinya minta dia nandain instruksi tersembunyi"
+},
+{
+"start": 964.28,
+"end": 966.47,
+"text": "atau link ke alamat lain yang mencurigakan"
+},
+{
+"start": 966.5,
+"end": 969.35,
+"text": "kalau perlu, suruh dia bikin ulang versi yang lebih bersih"
+},
+{
+"start": 969.38,
+"end": 971.83,
+"text": "skill terbaik justru datang dari kerjaan nyata"
+},
+{
+"start": 971.86,
+"end": 974.61,
+"text": "kamu sendiri kerjain satu tugas sampai berhasil"
+},
+{
+"start": 974.64,
+"end": 976.31,
+"text": "terus bilang jadikan ini skill"
+},
+{
+"start": 976.34,
+"end": 978.89,
+"text": "terus kita masuk trik ke 29 ya."
+},
+{
+"start": 978.92,
+"end": 981.43,
+"text": "Audit setup kamu 3 bulan sekali."
+},
+{
+"start": 981.46,
+"end": 984.21,
+"text": "Salin dulu seluruh setup kamu ke tempat yang aman."
+},
+{
+"start": 984.24,
+"end": 985.97,
+"text": "Terus suruh Claude baca dokumentasi"
+},
+{
+"start": 986.0,
+"end": 988.05,
+"text": "Claude Code dan semua isi folder kamu."
+},
+{
+"start": 988.08,
+"end": 989.79,
+"text": "Lalu minta laporan auditnya."
+},
+{
+"start": 989.82,
+"end": 990.75,
+"text": "Kalau kamu punya Codex"
+},
+{
+"start": 990.78,
+"end": 992.43,
+"text": "suruh dia melakukan hal yang sama."
+},
+{
+"start": 992.46,
+"end": 995.31,
+"text": "Alasannya, model dan fitur Claude Code terus berubah."
+},
+{
+"start": 995.34,
+"end": 998.63,
+"text": "3 bulan sekali, pastikan semua aturan kamu itu masih perlu"
+},
+{
+"start": 998.66,
+"end": 1000.79,
+"text": "dan nggak ada yang ngebuang-buang token."
+},
+{
+"start": 1000.82,
+"end": 1001.61,
+"text": "Nah sekarang kita masuk"
+},
+{
+"start": 1001.64,
+"end": 1003.23,
+"text": "ke level terakhir yaitu level keempat."
+},
+{
+"start": 1003.26,
+"end": 1005.43,
+"text": "Kalau Claude udah bisa ngebuktikan"
+},
+{
+"start": 1005.46,
+"end": 1006.87,
+"text": "cara kerjanya sendiri"
+},
+{
+"start": 1006.9,
+"end": 1008.89,
+"text": "kamu bisa jalanin banyak Claude sekaligus"
+},
+{
+"start": 1008.92,
+"end": 1010.93,
+"text": "begini cara kerja engineer di Anthropic"
+},
+{
+"start": 1010.96,
+"end": 1013.01,
+"text": "sekarang kerjaan mereka itu lebih mirip manajer"
+},
+{
+"start": 1013.04,
+"end": 1015.47,
+"text": "yang ngatur banyak sesi Claude sekaligus sesi"
+},
+{
+"start": 1015.5,
+"end": 1017.55,
+"text": "itu adalah jendela percakapan sama Claude"
+},
+{
+"start": 1017.58,
+"end": 1020.05,
+"text": "Anthropic cerita, perubahan kode yang mereka"
+},
+{
+"start": 1020.08,
+"end": 1023.42,
+"text": "gabungin tiap hari naik dari sekitar 2.500"
+},
+{
+"start": 1023.46,
+"end": 1026.11,
+"text": "di bulan Mei jadi lebih dari 30.000"
+},
+{
+"start": 1026.14,
+"end": 1029.71,
+"text": "di bulan September trik 30, bikin satu folder induk"
+},
+{
+"start": 1029.74,
+"end": 1031.99,
+"text": "untuk semuanya skill, pengaturan"
+},
+{
+"start": 1032.02,
+"end": 1034.41,
+"text": "catatan bisnis, dan semua project kamu taruh"
+},
+{
+"start": 1034.44,
+"end": 1036.47,
+"text": "di dalam satu folder Claude selalu"
+},
+{
+"start": 1036.5,
+"end": 1038.83,
+"text": "bisa akses semua itu dari satu tempat"
+},
+{
+"start": 1038.86,
+"end": 1041.19,
+"text": "dan kamu bisa cukup nyimpan satu folder"
+},
+{
+"start": 1041.22,
+"end": 1043.83,
+"text": "itu ke GitHub GitHub itu adalah tempat nyimpan"
+},
+{
+"start": 1043.86,
+"end": 1045.87,
+"text": "kode secara online ya teman-teman ya lengkap"
+},
+{
+"start": 1045.9,
+"end": 1048.39,
+"text": "sama riwayat perubahannya pengecualiannya"
+},
+{
+"start": 1048.42,
+"end": 1050.45,
+"text": "project klien project klien sebaiknya"
+},
+{
+"start": 1050.48,
+"end": 1052.95,
+"text": "dipisah biar tetap rapi dan rahasia"
+},
+{
+"start": 1052.98,
+"end": 1055.17,
+"text": "trik ke 31 adalah soal prompt cache ya"
+},
+{
+"start": 1055.2,
+"end": 1056.77,
+"text": "teman-teman tiap kamu kirim pesan"
+},
+{
+"start": 1056.8,
+"end": 1058.45,
+"text": "Claude sebenarnya ngebaca ulang seluruh"
+},
+{
+"start": 1058.48,
+"end": 1060.71,
+"text": "percakapan yang bikin proses ini murah"
+},
+{
+"start": 1060.74,
+"end": 1062.95,
+"text": "adalah cache-nya yaitu ingatan sementara"
+},
+{
+"start": 1062.98,
+"end": 1065.43,
+"text": "biar percakapannya nggak diproses dari nol"
+},
+{
+"start": 1065.46,
+"end": 1067.87,
+"text": "kalau kamu pakai paket langganan cache ini"
+},
+{
+"start": 1067.9,
+"end": 1069.97,
+"text": "bertahan sekitar satu jam selama pemakaian kamu"
+},
+{
+"start": 1070.0,
+"end": 1072.49,
+"text": "itu masih dalam kuota paket lewat dari itu pesan"
+},
+{
+"start": 1072.52,
+"end": 1075.13,
+"text": "berikutnya bikin seluruh percakapan diproses ulang"
+},
+{
+"start": 1075.16,
+"end": 1076.97,
+"text": "di percakapan yang panjang selisih"
+},
+{
+"start": 1077.0,
+"end": 1078.65,
+"text": "biayanya itu bisa jauh banget"
+},
+{
+"start": 1078.68,
+"end": 1080.07,
+"text": "contohnya nih kalau dihitung"
+},
+{
+"start": 1080.1,
+"end": 1082.13,
+"text": "pakai harga bayar per pemakaian satu"
+},
+{
+"start": 1082.16,
+"end": 1085.03,
+"text": "percakapan panjang bisa kena sekitar 3,5 dolar"
+},
+{
+"start": 1085.06,
+"end": 1087.68,
+"text": "kalau diproses ulang dari 0 nah kalau cache-nya"
+},
+{
+"start": 1087.71,
+"end": 1090.53,
+"text": "masih ada biayanya cuma sekitar 8 sen"
+},
+{
+"start": 1090.56,
+"end": 1092.33,
+"text": "jadi jangan biarin percakapan"
+},
+{
+"start": 1092.36,
+"end": 1094.27,
+"text": "penting kamu kelamaan nganggur"
+},
+{
+"start": 1094.3,
+"end": 1097.77,
+"text": "trik ke 32 adalah pakai mod mod itu tambahan"
+},
+{
+"start": 1097.8,
+"end": 1099.57,
+"text": "yang mengubah tampilan dan perilaku"
+},
+{
+"start": 1099.6,
+"end": 1101.73,
+"text": "Claude Code kamu bisa meminta Claude bikin mod"
+},
+{
+"start": 1101.76,
+"end": 1104.57,
+"text": "buat kamu dan mod-nya bisa ngapain aja"
+},
+{
+"start": 1104.6,
+"end": 1107.33,
+"text": "misalnya nih mod yang menjaga cache pemakaian"
+},
+{
+"start": 1107.36,
+"end": 1109.75,
+"text": "panjang kamu itu biar gak hilang sekaligus"
+},
+{
+"start": 1109.78,
+"end": 1111.51,
+"text": "buat nunjukin sisa waktu cache-nya"
+},
+{
+"start": 1111.54,
+"end": 1114.71,
+"text": "kamu ya nah trik ke 33 serah terima sesi"
+},
+{
+"start": 1114.74,
+"end": 1116.87,
+"text": "kalau percakapan udah mulai panjang suruh"
+},
+{
+"start": 1116.9,
+"end": 1119.41,
+"text": "Claude nulis catatan serah terima isinya apa"
+},
+{
+"start": 1119.44,
+"end": 1121.69,
+"text": "yang udah dikerjakan apa yang udah diputuskan"
+},
+{
+"start": 1121.72,
+"end": 1123.35,
+"text": "dan apa langkah berikutnya"
+},
+{
+"start": 1123.38,
+"end": 1125.39,
+"text": "terus buka sesi baru dan kirim catatan"
+},
+{
+"start": 1125.42,
+"end": 1127.85,
+"text": "itu sebagai pesan pertama nah sesi baru ini"
+},
+{
+"start": 1127.88,
+"end": 1129.31,
+"text": "cuma dapat kesimpulannya"
+},
+{
+"start": 1129.34,
+"end": 1131.45,
+"text": "tanpa semua percobaan yang gagal"
+},
+{
+"start": 1131.48,
+"end": 1133.87,
+"text": "jadi dia langsung tahu harus lanjut dari mana"
+},
+{
+"start": 1133.9,
+"end": 1135.57,
+"text": "mungkin kamu nanya, kenapa kok harus serah"
+},
+{
+"start": 1135.6,
+"end": 1138.05,
+"text": "terima padahal tadi batas auto-compact udah"
+},
+{
+"start": 1138.08,
+"end": 1140.65,
+"text": "diturunin bedanya ada di cara kerja kamu"
+},
+{
+"start": 1140.68,
+"end": 1141.97,
+"text": "auto-compact itu cocok"
+},
+{
+"start": 1142.0,
+"end": 1144.09,
+"text": "buat tugas panjang yang kamu tinggal"
+},
+{
+"start": 1144.12,
+"end": 1146.19,
+"text": "nah, serah terima itu cocok buat waktu"
+},
+{
+"start": 1146.22,
+"end": 1148.67,
+"text": "kamu sendiri yang nyetir tiap prompt nah"
+},
+{
+"start": 1148.7,
+"end": 1151.17,
+"text": "sekarang kita masuk trik ke 34 jalanin sesi"
+},
+{
+"start": 1151.2,
+"end": 1153.73,
+"text": "di latar belakang perintah /background bikin"
+},
+{
+"start": 1153.76,
+"end": 1156.05,
+"text": "sesi tetap kerja sementara terminal kamu"
+},
+{
+"start": 1156.08,
+"end": 1158.49,
+"text": "bisa dipakai buat hal yang lain terminal"
+},
+{
+"start": 1158.52,
+"end": 1160.53,
+"text": "itu adalah jendela tempat kamu ngetik perintah"
+},
+{
+"start": 1160.56,
+"end": 1163.33,
+"text": "terus ada tampilan agent view yang dibuka"
+},
+{
+"start": 1163.36,
+"end": 1165.61,
+"text": "pakai perintah Claude agents tampilan"
+},
+{
+"start": 1165.64,
+"end": 1167.99,
+"text": "ini nunjukin semua sesi yang lagi jalan"
+},
+{
+"start": 1168.02,
+"end": 1170.45,
+"text": "yang lagi nunggu kamu dan yang udah selesai"
+},
+{
+"start": 1170.48,
+"end": 1173.01,
+"text": "ada juga /fork yang bikin cabang percakapan"
+},
+{
+"start": 1173.04,
+"end": 1175.09,
+"text": "dengan salinan kodenya sendiri jadi dua"
+},
+{
+"start": 1175.12,
+"end": 1177.17,
+"text": "sesi nggak saling numpuk kerjaan sekarang"
+},
+{
+"start": 1177.2,
+"end": 1179.89,
+"text": "sesi-sesi ini juga bisa saling kirim pesan"
+},
+{
+"start": 1179.92,
+"end": 1181.39,
+"text": "kalau satu sesi ngubah sesuatu"
+},
+{
+"start": 1181.42,
+"end": 1184.13,
+"text": "yang dibutuhkan sesi lain, nah trik ke 35"
+},
+{
+"start": 1184.16,
+"end": 1187.57,
+"text": "adalah pakai /goal kamu tentuin garis finishnya"
+},
+{
+"start": 1187.6,
+"end": 1189.99,
+"text": "misalkan semua tes lolos dan buildnya"
+},
+{
+"start": 1190.02,
+"end": 1191.77,
+"text": "bersih Claude bakal terus kerja"
+},
+{
+"start": 1191.8,
+"end": 1194.01,
+"text": "sampai syarat itu terpenuhi, tiap putaran"
+},
+{
+"start": 1194.04,
+"end": 1196.01,
+"text": "dan model terpisah yang ngecek syaratnya"
+},
+{
+"start": 1196.04,
+"end": 1198.33,
+"text": "udah kecapai atau belum, trik ke 36"
+},
+{
+"start": 1198.36,
+"end": 1202.041,
+"text": "adalah pecah kerjaan besar atau tulis kata"
+},
+{
+"start": 1202.071,
+"end": 1205.07,
+"text": "ultracode di prompt kamu atau minta Claude"
+},
+{
+"start": 1205.1,
+"end": 1207.49,
+"text": "pakai workflow Claude bakal jalanin puluhan"
+},
+{
+"start": 1207.52,
+"end": 1209.31,
+"text": "sampai ratusan agent di latar belakang"
+},
+{
+"start": 1209.34,
+"end": 1211.17,
+"text": "misalnya kamu mau bikin motion graphic"
+},
+{
+"start": 1211.2,
+"end": 1213.89,
+"text": "buat video 20 menit pecah videonya jadi potongan"
+},
+{
+"start": 1213.92,
+"end": 1216.49,
+"text": "satu menit terus jalanin 20 agent sekaligus"
+},
+{
+"start": 1216.52,
+"end": 1218.25,
+"text": "cara ini bikin kerjaan lebih cepat"
+},
+{
+"start": 1218.28,
+"end": 1220.23,
+"text": "dan kualitasnya juga lebih bagus"
+},
+{
+"start": 1220.26,
+"end": 1224.37,
+"text": "trik ke 37 adalah pakai /advisor kerjaan sehari-hari"
+},
+{
+"start": 1224.4,
+"end": 1228.49,
+"text": "tetap pakai model biasa kamu terus ketik /advisor Fable."
+},
+{
+"start": 1228.52,
+"end": 1231.25,
+"text": "Fable itu adalah model Claude yang paling pintar sekarang."
+},
+{
+"start": 1231.28,
+"end": 1233.93,
+"text": "Claude bakal minta pendapat Fable di momen penting."
+},
+{
+"start": 1233.96,
+"end": 1235.87,
+"text": "Misalnya sebelum milih rencana"
+},
+{
+"start": 1235.9,
+"end": 1237.91,
+"text": "waktu error yang sama terus muncul"
+},
+{
+"start": 1237.94,
+"end": 1240.37,
+"text": "dan sebelum dia bilang kerjaan selesai."
+},
+{
+"start": 1240.4,
+"end": 1243.29,
+"text": "Claude sendiri itu yang mutusin kapan perlu nanya."
+},
+{
+"start": 1243.32,
+"end": 1245.01,
+"text": "Kamu dapat penilaian model terbaik"
+},
+{
+"start": 1245.04,
+"end": 1247.93,
+"text": "tanpa harus bayar model itu di tiap pesan."
+},
+{
+"start": 1247.96,
+"end": 1249.49,
+"text": "Fitur ini jujur masih eksperimen"
+},
+{
+"start": 1249.52,
+"end": 1251.79,
+"text": "ya belum tentu ada di semua akun"
+},
+{
+"start": 1251.82,
+"end": 1254.75,
+"text": "dan mungkin bisa nambah biaya ya trik ke 38"
+},
+{
+"start": 1254.78,
+"end": 1256.73,
+"text": "kebalikan dari trik tadi ini prompt"
+},
+{
+"start": 1256.76,
+"end": 1259.01,
+"text": "yang bisa kamu pakai bareng Fable"
+},
+{
+"start": 1259.04,
+"end": 1261.21,
+"text": "jadi ini contoh promptnya ya kamu manajer proyek"
+},
+{
+"start": 1261.24,
+"end": 1264.01,
+"text": "ini jangan bikin, jangan nulis code, jangan riset"
+},
+{
+"start": 1264.04,
+"end": 1266.81,
+"text": "dan jangan ngerjain apa pun sendiri tugas kamu"
+},
+{
+"start": 1266.84,
+"end": 1268.97,
+"text": "itu cuma ngatur kamu bikin rencana"
+},
+{
+"start": 1269.0,
+"end": 1271.43,
+"text": "jalanin sub agent, nentuin strategi"
+},
+{
+"start": 1271.46,
+"end": 1273.11,
+"text": "terus baca hasil kerja mereka"
+},
+{
+"start": 1273.14,
+"end": 1274.67,
+"text": "dan bantu nge-check tracknya nah"
+},
+{
+"start": 1274.7,
+"end": 1276.67,
+"text": "dengan begini tiap sub agent dapat"
+},
+{
+"start": 1276.7,
+"end": 1279.15,
+"text": "tugasnya masing-masing sub agent nya bisa"
+},
+{
+"start": 1279.18,
+"end": 1281.03,
+"text": "pakai model yang lebih murah dari Fable"
+},
+{
+"start": 1281.06,
+"end": 1284.01,
+"text": "misalnya Sonnet ataupun Opus nah percakapan"
+},
+{
+"start": 1284.04,
+"end": 1287.11,
+"text": "utamanya tetap bersih kamu dapat kepintaran Fable"
+},
+{
+"start": 1287.14,
+"end": 1289.65,
+"text": "tapi kuota Fable kamu hampir enggak terpakai"
+},
+{
+"start": 1289.68,
+"end": 1292.11,
+"text": "kita masuk ke trik 39 ya"
+},
+{
+"start": 1292.14,
+"end": 1294.73,
+"text": "pakai Claude Code Projects fitur ini versi resmi"
+},
+{
+"start": 1294.76,
+"end": 1297.93,
+"text": "dari cara kerja manajer tadi statusnya masih beta"
+},
+{
+"start": 1297.96,
+"end": 1300.93,
+"text": "di Pro, Max, Ultra, dan Team dan satu lagi"
+},
+{
+"start": 1300.96,
+"end": 1303.35,
+"text": "itu yang Enterprise nah, buat paket pribadi"
+},
+{
+"start": 1303.38,
+"end": 1305.47,
+"text": "aksesnya masih dibuka bertahap kamu"
+},
+{
+"start": 1305.5,
+"end": 1307.71,
+"text": "cukup mengobrol di satu percakapan utama"
+},
+{
+"start": 1307.74,
+"end": 1309.81,
+"text": "terus Claude mecah kerjaannya"
+},
+{
+"start": 1309.84,
+"end": 1311.23,
+"text": "jadi beberapa thread thread"
+},
+{
+"start": 1311.26,
+"end": 1313.43,
+"text": "itu cabang percakapan yang ngerjain"
+},
+{
+"start": 1313.46,
+"end": 1314.51,
+"text": "satu bagian tugas"
+},
+{
+"start": 1314.54,
+"end": 1316.58,
+"text": "kalau kamu buka di claude.ai/code"
+},
+{
+"start": 1316.62,
+"end": 1319.29,
+"text": "atau di aplikasi desktop Claude kamu bisa lihat thread"
+},
+{
+"start": 1319.32,
+"end": 1321.97,
+"text": "itu kebuka di bawah percakapan utama"
+},
+{
+"start": 1322.0,
+"end": 1324.39,
+"text": "jadi kalau kamu pusing ngurus 20 versi sesi"
+},
+{
+"start": 1324.42,
+"end": 1326.55,
+"text": "sekaligus mungkin kamu cukup jalanin 2"
+},
+{
+"start": 1326.58,
+"end": 1329.43,
+"text": "atau 3 sesi biar sesi-sesi itu yang ngebagi"
+},
+{
+"start": 1329.46,
+"end": 1331.55,
+"text": "kerjaannya ke thread di bawahnya"
+},
+{
+"start": 1331.58,
+"end": 1333.95,
+"text": "oke teman-teman jadi itu tadi 39 trik"
+},
+{
+"start": 1333.98,
+"end": 1336.76,
+"text": "Claude Code dari level 1 sampai level 4."
+},
+{
+"start": 1336.79,
+"end": 1339.19,
+"text": "Pertama, kamu rapikan setup kamu kedua"
+},
+{
+"start": 1339.22,
+"end": 1341.81,
+"text": "perbaiki cara kamu ngomong ke Claude kemudian ketiga"
+},
+{
+"start": 1341.84,
+"end": 1343.85,
+"text": "perlakukan Claude kayak karyawan baru"
+},
+{
+"start": 1343.88,
+"end": 1346.83,
+"text": "terus keempat, jalanin banyak Claude sekaligus"
+},
+{
+"start": 1346.86,
+"end": 1348.23,
+"text": "kamu nggak perlu pasang semuanya"
+},
+{
+"start": 1348.26,
+"end": 1351.19,
+"text": "hari ini mulai aja dari 3 trik di level 1 bisa"
+},
+{
+"start": 1351.22,
+"end": 1352.93,
+"text": "kalau ada trik yang bikin kamu bingung"
+},
+{
+"start": 1352.96,
+"end": 1356.69,
+"text": "ingat trik ke-11 suruh Claude yang jelasin dan pasangin"
+},
+{
+"start": 1356.72,
+"end": 1358.33,
+"text": "terus tulis di kolom komentar"
+},
+{
+"start": 1358.36,
+"end": 1360.07,
+"text": "trik nomor berapa yang paling kepakai"
+},
+{
+"start": 1360.1,
+"end": 1362.37,
+"text": "buat kerjaan kamu kalau video ini bermanfaat"
+},
+{
+"start": 1362.4,
+"end": 1364.73,
+"text": "kasih like dan subscribe biar video berikutnya"
+},
+{
+"start": 1364.76,
+"end": 1367.34,
+"text": "sampai ke kamu sampai jumpa di video berikutnya"
+}
+]

@@ -1,0 +1,20 @@
+"""Agen 7: intro level 4 (sesudah lv4) + trik 30–34. Kartu lv4, k30..k34 punya koordinator (tl_p0)."""
+S = [
+    ('a7-manajer', 'A', 'Begini cara kerja', 1008),
+    ('w7-gabung', 'G', 'Anthropic cerita', 1017),
+    ('g7-folder', 'G', 'Skill, pengaturan', 1030),
+    ('a7-github', 'A', 'Dan kamu bisa cukup', 1038),
+    ('g7-ulang', 'G', 'tiap kamu kirim pesan', 1055),
+    ('w7-ttl', 'G', 'kalau kamu pakai paket', 1065),
+    ('a7-jauh', 'A', 'di percakapan yang panjang', 1075),
+    ('g7-biaya', 'G', 'contohnya nih', 1078),
+    ('a7-nganggur', 'A', 'jadi jangan biarin', 1090),
+    ('w7-mod', 'G', 'itu tambahan', 1096.9),
+    ('g7-modcache', 'G', 'misalnya nih mood', 1104),
+    ('g7-serah', 'G', 'kalau percakapan udah mulai panjang', 1114),
+    ('a7-nanya', 'A', 'Mungkin kamu nanya', 1133),
+    ('g7-banding', 'G', 'Auto-compact itu cocok', 1140),
+    ('g7-bg', 'G', 'Perintah slash background', 1152),
+    ('w7-agentview', 'G', 'Terus ada tampilan', 1160),
+    ('g7-fork', 'G', 'Ada juga slash fork', 1170),
+]

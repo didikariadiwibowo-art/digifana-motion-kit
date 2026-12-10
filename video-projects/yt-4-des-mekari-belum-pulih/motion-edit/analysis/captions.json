@@ -1,0 +1,932 @@
+[
+{
+"start": 0.0,
+"end": 2.53,
+"text": "Bayangin kamu adalah admin HR di sebuah perusahaan."
+},
+{
+"start": 2.56,
+"end": 4.71,
+"text": "Hari ini adalah tepat tanggal gajian."
+},
+{
+"start": 4.74,
+"end": 7.03,
+"text": "Kamu buka aplikasi penggajian kayak biasanya"
+},
+{
+"start": 7.06,
+"end": 9.23,
+"text": "terus kamu klik tombol buat nyairin gaji karyawan."
+},
+{
+"start": 9.26,
+"end": 10.53,
+"text": "Dan hasilnya gagal total."
+},
+{
+"start": 10.56,
+"end": 12.71,
+"text": "Di hari yang sama, di kantor lain, admin CS"
+},
+{
+"start": 12.74,
+"end": 15.05,
+"text": "buat toko online buka aplikasi chat pelanggannya."
+},
+{
+"start": 15.08,
+"end": 16.41,
+"text": "Pesan pelanggan udah numpuk"
+},
+{
+"start": 16.44,
+"end": 18.63,
+"text": "tapi nggak ada yang bisa dibalas satu pun."
+},
+{
+"start": 18.66,
+"end": 21.67,
+"text": "Yang muncul di layar itu cuma satu kata, yaitu maintenance."
+},
+{
+"start": 21.7,
+"end": 23.31,
+"text": "Dua admin ini pakai aplikasi"
+},
+{
+"start": 23.34,
+"end": 25.23,
+"text": "dari perusahaan yang sama, yaitu Mekari."
+},
+{
+"start": 25.26,
+"end": 26.65,
+"text": "Mungkin teman-teman sudah tahu case ini ya."
+},
+{
+"start": 26.68,
+"end": 27.99,
+"text": "Mekari itu adalah perusahaan Indonesia"
+},
+{
+"start": 28.02,
+"end": 30.21,
+"text": "yang bikin software buat ngurusin bisnis."
+},
+{
+"start": 30.24,
+"end": 32.19,
+"text": "Gaji karyawan itu diurus lewat Talenta"
+},
+{
+"start": 32.22,
+"end": 34.03,
+"text": "kemudian chat pelanggannya itu lewat Qontak."
+},
+{
+"start": 34.06,
+"end": 35.19,
+"text": "Pembukuan lewat Jurnal"
+},
+{
+"start": 35.22,
+"end": 37.23,
+"text": "dan masih ada beberapa aplikasi lainnya."
+},
+{
+"start": 37.26,
+"end": 39.33,
+"text": "Ternyata, tulisan maintenance tadi"
+},
+{
+"start": 39.36,
+"end": 41.33,
+"text": "bukan perawatan sistem biasa."
+},
+{
+"start": 41.36,
+"end": 43.31,
+"text": "Itu adalah awal dari serangan siber."
+},
+{
+"start": 43.34,
+"end": 45.083,
+"text": "Dan sampai tanggal 3 Desember sore ini"
+},
+{
+"start": 45.113,
+"end": 46.57,
+"text": "belum ada satu layanan Mekari"
+},
+{
+"start": 46.6,
+"end": 48.53,
+"text": "yang statusnya kembali normal."
+},
+{
+"start": 48.56,
+"end": 50.35,
+"text": "Ceritanya itu dimulai di hari Selasa"
+},
+{
+"start": 50.38,
+"end": 51.846,
+"text": "tanggal 24 November kemarin."
+},
+{
+"start": 51.876,
+"end": 53.83,
+"text": "Hari itu, Mekari ingin mengirim email"
+},
+{
+"start": 53.86,
+"end": 55.33,
+"text": "ke pengguna Talenta dan Flex."
+},
+{
+"start": 55.36,
+"end": 58.29,
+"text": "Isinya adalah pemeliharaan darurat di fitur pencairan gaji"
+},
+{
+"start": 58.32,
+"end": 61.401,
+"text": "mulai malam itu sampai jam 9 pagi besok harinya."
+},
+{
+"start": 61.431,
+"end": 63.303,
+"text": "Tapi masalahnya kemudian muncul."
+},
+{
+"start": 63.333,
+"end": 65.77,
+"text": "Besoknya tanggal 25, dan itu adalah tanggal"
+},
+{
+"start": 65.8,
+"end": 67.87,
+"text": "gajian buat banyak perusahaan."
+},
+{
+"start": 67.9,
+"end": 69.41,
+"text": "Gaji yang jadwal cairnya jatuh"
+},
+{
+"start": 69.44,
+"end": 72.09,
+"text": "di jam pemeliharaan bisa berstatus gagal."
+},
+{
+"start": 72.12,
+"end": 75.77,
+"text": "Mekari bilang, gaji yang gagal bakal diproses ulang otomatis."
+},
+{
+"start": 75.8,
+"end": 77.77,
+"text": "Jadi, waktu itu banyak orang yang mikir"
+},
+{
+"start": 77.8,
+"end": 79.43,
+"text": "ini cuma gangguan teknis biasa."
+},
+{
+"start": 79.46,
+"end": 81.99,
+"text": "Kemudian di Rabu pagi, jam 9 lewat"
+},
+{
+"start": 82.02,
+"end": 83.53,
+"text": "layanan belum juga balik."
+},
+{
+"start": 83.56,
+"end": 85.17,
+"text": "Keluhan mulai rame di X dan Threads."
+},
+{
+"start": 85.2,
+"end": 88.67,
+"text": "Karyawan nanya gajinya ke HR, terus HR nanya ke Mekari."
+},
+{
+"start": 88.7,
+"end": 90.437,
+"text": "Kemudian Rabu siang, CEO Mekari"
+},
+{
+"start": 90.467,
+"end": 92.93,
+"text": "Suwandi Soh, mengirim surat ke pengguna."
+},
+{
+"start": 92.96,
+"end": 95.59,
+"text": "Dan surat itu, dia bilang timnya nemu aktivitas"
+},
+{
+"start": 95.62,
+"end": 97.57,
+"text": "yang gak biasa di dalam sistem"
+},
+{
+"start": 97.6,
+"end": 99.29,
+"text": "termasuk di sistem pihak ketiga"
+},
+{
+"start": 99.32,
+"end": 101.33,
+"text": "yang terhubung ke layanan Mekari."
+},
+{
+"start": 101.36,
+"end": 103.25,
+"text": "Nah, pihak ketiga itu maksudnya sistem pemilik"
+},
+{
+"start": 103.28,
+"end": 105.19,
+"text": "perusahaan lain yang nyambung ke Mekari."
+},
+{
+"start": 105.22,
+"end": 106.05,
+"text": "Dan sampai sekarang"
+},
+{
+"start": 106.08,
+"end": 108.35,
+"text": "nama perusahaannya itu belum diumumkan."
+},
+{
+"start": 108.38,
+"end": 110.21,
+"text": "Dan hari itu juga, lewat Instagram"
+},
+{
+"start": 110.24,
+"end": 112.43,
+"text": "Mekari mengaku aktivitas tadi ternyata"
+},
+{
+"start": 112.46,
+"end": 114.75,
+"text": "serangan siber dari pihak luar."
+},
+{
+"start": 114.78,
+"end": 116.45,
+"text": "Lima aplikasi langsung ditutup sementara"
+},
+{
+"start": 116.48,
+"end": 119.71,
+"text": "yaitu Qontak, Talenta, Jurnal, Sign, dan Flex."
+},
+{
+"start": 119.74,
+"end": 121.01,
+"text": "CEO-nya juga udah minta maaf"
+},
+{
+"start": 121.04,
+"end": 122.89,
+"text": "karena keputusan ini langsung ganggu"
+},
+{
+"start": 122.92,
+"end": 124.79,
+"text": "operasional bisnis pelanggannya."
+},
+{
+"start": 124.82,
+"end": 127.25,
+"text": "Dan di titik ini, ceritanya berubah total."
+},
+{
+"start": 127.28,
+"end": 129.01,
+"text": "Yang awalnya disebut pemeliharaan"
+},
+{
+"start": 129.04,
+"end": 131.09,
+"text": "ternyata adalah serangan siber."
+},
+{
+"start": 131.12,
+"end": 133.81,
+"text": "Terus, di Kamis pagi, Mekari itu ngasih kabar baru."
+},
+{
+"start": 133.84,
+"end": 135.73,
+"text": "Sumber serangannya itu adalah malware"
+},
+{
+"start": 135.76,
+"end": 139.15,
+"text": "yaitu program jahat yang disusupkan ke dalam sistem."
+},
+{
+"start": 139.18,
+"end": 141.77,
+"text": "Mekari juga bilang, sejak insidennya ketahuan"
+},
+{
+"start": 141.8,
+"end": 145.13,
+"text": "sistemnya dimatiin buat mencegah adanya pergerakan data."
+},
+{
+"start": 145.16,
+"end": 146.51,
+"text": "Terus, Mekari mengambil keputusan"
+},
+{
+"start": 146.54,
+"end": 148.23,
+"text": "yang menurutnya paling penting."
+},
+{
+"start": 148.26,
+"end": 150.53,
+"text": "Mereka nggak nyalain lagi di server yang lama."
+},
+{
+"start": 150.56,
+"end": 152.45,
+"text": "Mereka bangun infrastruktur"
+},
+{
+"start": 152.48,
+"end": 154.91,
+"text": "baru yang terpisah total dari sistem yang kena."
+},
+{
+"start": 154.94,
+"end": 156.31,
+"text": "Gampangnya tuh begini, teman-teman."
+},
+{
+"start": 156.34,
+"end": 158.03,
+"text": "Bayangin rumah kamu itu kemasukan maling"
+},
+{
+"start": 158.06,
+"end": 159.31,
+"text": "dan kamu nggak tahu malingnya masih"
+},
+{
+"start": 159.34,
+"end": 161.21,
+"text": "ngumpet di dalam atau udah pergi."
+},
+{
+"start": 161.24,
+"end": 162.99,
+"text": "Terus, kalau kamu cuma ganti gembok"
+},
+{
+"start": 163.02,
+"end": 164.69,
+"text": "dia bisa balik lagi kapan aja."
+},
+{
+"start": 164.72,
+"end": 167.79,
+"text": "Jadi, cara paling aman adalah pindah rumah baru"
+},
+{
+"start": 167.82,
+"end": 170.65,
+"text": "terus tiap barang dicek dulu sebelum dibawa masuk."
+},
+{
+"start": 170.68,
+"end": 172.73,
+"text": "Cara ini aman, tapi memang lambat."
+},
+{
+"start": 172.76,
+"end": 175.77,
+"text": "Jumat, tanggal 27, Mekari itu lapor resmi lewat email"
+},
+{
+"start": 175.8,
+"end": 178.57,
+"text": "ke BSSN, yaitu Badan Siber dan Sandi Negara."
+},
+{
+"start": 178.6,
+"end": 181.39,
+"text": "Senin, tanggal 30, Talenta, Jurnal, Qontak"
+},
+{
+"start": 181.42,
+"end": 185.35,
+"text": "dan Sign mulai bisa dibuka lagi, tapi masih terbatas."
+},
+{
+"start": 185.38,
+"end": 187.37,
+"text": "Sekarang, kita lompat ke hari ini."
+},
+{
+"start": 187.4,
+"end": 190.09,
+"text": "Per tanggal 3 Desember, jam setengah 5 sore"
+},
+{
+"start": 190.12,
+"end": 192.723,
+"text": "status Talenta, Jurnal, Qontak, Sign"
+},
+{
+"start": 192.753,
+"end": 195.03,
+"text": "sampai Flex masih operasinya terbatas."
+},
+{
+"start": 195.06,
+"end": 196.95,
+"text": "Klikpajak, aplikasi buat ngurus pajak"
+},
+{
+"start": 196.98,
+"end": 198.71,
+"text": "malah masih dalam tahap pemulihan."
+},
+{
+"start": 198.74,
+"end": 199.81,
+"text": "Kalau kamu pakai Qontak"
+},
+{
+"start": 199.84,
+"end": 201.65,
+"text": "fitur utamanya udah bisa dipakai lagi"
+},
+{
+"start": 201.68,
+"end": 204.09,
+"text": "yaitu chat pelanggan, chatbot, dan broadcast."
+},
+{
+"start": 204.12,
+"end": 206.87,
+"text": "Tapi, sebagian fitur lain itu masih dipulihkan."
+},
+{
+"start": 206.9,
+"end": 208.47,
+"text": "Terus, kenapa kok ini lama banget?"
+},
+{
+"start": 208.5,
+"end": 209.81,
+"text": "Dari semua data yang saya kumpulkan"
+},
+{
+"start": 209.84,
+"end": 211.025,
+"text": "ada 3 alasannya, teman-teman."
+},
+{
+"start": 211.055,
+"end": 213.11,
+"text": "Pertama, Mekari gak benerin sistem lama"
+},
+{
+"start": 213.14,
+"end": 215.35,
+"text": "tapi bangun ulang dari nol."
+},
+{
+"start": 215.38,
+"end": 216.41,
+"text": "Gila kan?"
+},
+{
+"start": 216.44,
+"end": 219.83,
+"text": "Tapi layanan baru dinyalain setelah lolos evaluasi keamanan"
+},
+{
+"start": 219.86,
+"end": 221.89,
+"text": "bareng ahli keamanan siber independen."
+},
+{
+"start": 221.92,
+"end": 224.97,
+"text": "Kemudian yang kedua, produk Mekari saling nyambung"
+},
+{
+"start": 225.0,
+"end": 227.71,
+"text": "dan nyambung juga ke sistem di luar Mekari"
+},
+{
+"start": 227.74,
+"end": 230.85,
+"text": "misalnya Direktorat Jenderal Pajak, DJP"
+},
+{
+"start": 230.88,
+"end": 232.67,
+"text": "WhatsApp, sampai ke marketplace."
+},
+{
+"start": 232.7,
+"end": 234.51,
+"text": "Setiap sambungan itu harus dipasang ulang"
+},
+{
+"start": 234.54,
+"end": 236.13,
+"text": "dan dicek satu per satu."
+},
+{
+"start": 236.16,
+"end": 238.83,
+"text": "Ketiga, investigasi forensiknya itu belum selesai."
+},
+{
+"start": 238.86,
+"end": 241.97,
+"text": "Jadi forensik digital itu kerjaannya itu seperti detektif"
+},
+{
+"start": 242.0,
+"end": 243.67,
+"text": "tapi di dunia digital, ya teman-teman."
+},
+{
+"start": 243.7,
+"end": 245.79,
+"text": "Tujuannya itu nyari tahu penyerangan masuk"
+},
+{
+"start": 245.82,
+"end": 247.53,
+"text": "dari mana, dan ngapain aja."
+},
+{
+"start": 247.56,
+"end": 249.11,
+"text": "Dan data apa aja yang sempat disentuh."
+},
+{
+"start": 249.14,
+"end": 251.57,
+"text": "Kalau selama itu belum jelas, Mekari membuka"
+},
+{
+"start": 251.6,
+"end": 254.29,
+"text": "semua layanan itu sekaligus itu akan berisiko."
+},
+{
+"start": 254.32,
+"end": 255.53,
+"text": "Makanya, ada 3 pertanyaan"
+},
+{
+"start": 255.56,
+"end": 257.27,
+"text": "yang sampai sekarang masih belum dijawab."
+},
+{
+"start": 257.3,
+"end": 259.51,
+"text": "Ada data pelanggan yang bocor atau enggak?"
+},
+{
+"start": 259.54,
+"end": 262.05,
+"text": "Malware jenis apa yang dipakai?"
+},
+{
+"start": 262.08,
+"end": 264.55,
+"text": "Siapa pihak ketiga yang ikut kena?"
+},
+{
+"start": 264.58,
+"end": 266.38,
+"text": "Jadi, kalau misalkan belum ada pengumuman resminya"
+},
+{
+"start": 266.41,
+"end": 269.43,
+"text": "tolong jangan ikut nyebar kabar berita soal data bocor."
+},
+{
+"start": 269.46,
+"end": 271.65,
+"text": "Kalau misalkan kamu atau kantor kamu pakai Mekari"
+},
+{
+"start": 271.68,
+"end": 273.61,
+"text": "ada 3 hal yang perlu kamu lakukan sekarang."
+},
+{
+"start": 273.64,
+"end": 276.777,
+"text": "Pertama, hapus cache browser kamu, terus ganti password."
+},
+{
+"start": 276.807,
+"end": 279.29,
+"text": "Cache itu file sementara yang disimpan di browser."
+},
+{
+"start": 279.32,
+"end": 281.49,
+"text": "Setelah itu, login cuma lewat aplikasi"
+},
+{
+"start": 281.52,
+"end": 283.143,
+"text": "atau situs resminya Mekari."
+},
+{
+"start": 283.173,
+"end": 284.97,
+"text": "Kedua, coba kamu cek ulang"
+},
+{
+"start": 285.0,
+"end": 286.87,
+"text": "semua transaksi selama gangguan."
+},
+{
+"start": 286.9,
+"end": 289.97,
+"text": "Jangan ulang bayar atau ulang cairin gaji sebelum"
+},
+{
+"start": 290.0,
+"end": 292.743,
+"text": "statusnya jelas, biar nggak kebayar dua kali."
+},
+{
+"start": 292.773,
+"end": 295.11,
+"text": "Kemudian yang ketiga, ini yang paling penting"
+},
+{
+"start": 295.14,
+"end": 296.403,
+"text": "hati-hati sama penipuan."
+},
+{
+"start": 296.433,
+"end": 299.538,
+"text": "Penipu itu suka numpang di momen seperti ini."
+},
+{
+"start": 299.568,
+"end": 301.69,
+"text": "Mekari udah nyatain, mereka nggak pernah"
+},
+{
+"start": 301.72,
+"end": 304.83,
+"text": "minta password, kode OTP, data gaji"
+},
+{
+"start": 304.86,
+"end": 308.19,
+"text": "atau pembayaran lewat WhatsApp, telepon, ataupun DM."
+},
+{
+"start": 308.22,
+"end": 309.73,
+"text": "Kemudian terakhir, apa pelajaran"
+},
+{
+"start": 309.76,
+"end": 312.49,
+"text": "yang dapat kita ambil bagi kita yang punya bisnis?"
+},
+{
+"start": 312.52,
+"end": 316.25,
+"text": "Pelajaran pertama adalah jangan cuma punya satu jalan."
+},
+{
+"start": 316.28,
+"end": 319.11,
+"text": "Teman-teman harus sedia backup di saat penting."
+},
+{
+"start": 319.14,
+"end": 322.27,
+"text": "Memang cybersecurity ini masih belum banyak"
+},
+{
+"start": 322.3,
+"end": 324.59,
+"text": "yang aware ya, terutama di teman-teman"
+},
+{
+"start": 324.62,
+"end": 326.63,
+"text": "yang pengusaha atau bisnis UMKM."
+},
+{
+"start": 326.66,
+"end": 328.07,
+"text": "Kalau gaji, chat pelanggan"
+},
+{
+"start": 328.1,
+"end": 330.21,
+"text": "dan pembukuan kamu numpuk di satu sistem"
+},
+{
+"start": 330.24,
+"end": 333.23,
+"text": "satu gangguan aja bisa bikin bisnis kamu itu ikut berhenti."
+},
+{
+"start": 333.26,
+"end": 335.33,
+"text": "Siapin rencana cadangan dari sekarang."
+},
+{
+"start": 335.36,
+"end": 337.67,
+"text": "Misalnya, pastiin sebagian keuangan"
+},
+{
+"start": 337.7,
+"end": 339.43,
+"text": "bisa ditransfer gaji manual"
+},
+{
+"start": 339.46,
+"end": 341.21,
+"text": "misalkan lewat internet banking."
+},
+{
+"start": 341.24,
+"end": 343.97,
+"text": "Terus, ekspor daftar kontak pelanggan secara rutin"
+},
+{
+"start": 344.0,
+"end": 345.87,
+"text": "dan siapin nomor WhatsApp cadangan"
+},
+{
+"start": 345.9,
+"end": 347.11,
+"text": "buat ngabarin mereka."
+},
+{
+"start": 347.14,
+"end": 348.89,
+"text": "Nah, pelajaran kedua adalah kalau misalkan ada"
+},
+{
+"start": 348.92,
+"end": 351.19,
+"text": "masalah, kabari pelanggan lebih awal."
+},
+{
+"start": 351.22,
+"end": 352.95,
+"text": "Di hari pertama, yang dilihat pengguna"
+},
+{
+"start": 352.98,
+"end": 354.35,
+"text": "cuma tulisan maintenance"
+},
+{
+"start": 354.38,
+"end": 356.735,
+"text": "dan itu bikin banyak orang bingung dan kesel."
+},
+{
+"start": 356.765,
+"end": 358.49,
+"text": "Makanya mereka akhirnya pada speak up"
+},
+{
+"start": 358.52,
+"end": 360.69,
+"text": "di X, ataupun di Instagram."
+},
+{
+"start": 360.72,
+"end": 363.21,
+"text": "Nah, untungnya, di hari yang sama Mekari"
+},
+{
+"start": 363.24,
+"end": 365.09,
+"text": "terbuka soal serangannya"
+},
+{
+"start": 365.12,
+"end": 367.57,
+"text": "dan CEO-nya juga minta maaf langsung ke pengguna."
+},
+{
+"start": 367.6,
+"end": 369.25,
+"text": "Nah, menurut saya, pelanggan"
+},
+{
+"start": 369.28,
+"end": 371.23,
+"text": "biasanya bisa nerima kabar buruk."
+},
+{
+"start": 371.26,
+"end": 373.05,
+"text": "Yang bikin mereka marah itu biasanya"
+},
+{
+"start": 373.08,
+"end": 375.857,
+"text": "nggak ada keterbukaan atau didiamkan."
+},
+{
+"start": 375.887,
+"end": 376.55,
+"text": "Sekarang"
+},
+{
+"start": 376.58,
+"end": 379.75,
+"text": "balik lagi ke admin HR dan admin CS di awal video tadi."
+},
+{
+"start": 379.78,
+"end": 381.25,
+"text": "Nah, masalah terbesar mereka"
+},
+{
+"start": 381.28,
+"end": 383.29,
+"text": "itu bukan cuma aplikasinya mati."
+},
+{
+"start": 383.32,
+"end": 385.51,
+"text": "Masalahnya, mereka itu nggak"
+},
+{
+"start": 385.54,
+"end": 388.03,
+"text": "punya rencana kalau aplikasinya mati."
+},
+{
+"start": 388.06,
+"end": 390.81,
+"text": "Jadi, minggu ini coba tanya satu hal ke tim kamu."
+},
+{
+"start": 390.84,
+"end": 392.67,
+"text": "Kalau aplikasi yang paling kita andalkan"
+},
+{
+"start": 392.7,
+"end": 395.23,
+"text": "mati 3 hari, kira-kira kita bakal gimana?"
+},
+{
+"start": 395.26,
+"end": 397.43,
+"text": "Tulis di kolom komentar, aplikasi apa yang paling"
+},
+{
+"start": 397.46,
+"end": 399.51,
+"text": "bikin bisnis kamu lumpuh kalau besoknya mati."
+},
+{
+"start": 399.54,
+"end": 400.53,
+"text": "Jangan lupa subscribe."
+},
+{
+"start": 400.56,
+"end": 402.48,
+"text": "Sampai jumpa di video berikutnya."
+}
+]

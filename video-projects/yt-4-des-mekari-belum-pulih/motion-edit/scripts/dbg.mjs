@@ -1,0 +1,10 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch({ args: ['--allow-file-access-from-files', '--disable-web-security'] });
+const pg = await b.newPage();
+pg.on('pageerror', e => console.log('PAGEERROR', e.message));
+pg.on('console', m => console.log('CONSOLE', m.type(), m.text()));
+pg.on('requestfailed', r => console.log('FAIL', r.url()));
+await pg.goto('file://' + process.argv[2]);
+await pg.waitForTimeout(3000);
+console.log(await pg.evaluate(() => JSON.stringify(Object.keys(window.__timelines||{}))));
+await b.close();

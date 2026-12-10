@@ -1,0 +1,32 @@
+{
+ "url": "https://code.claude.com/docs/en/overview",
+ "title": "Overview - Claude Code Docs",
+ "w": 1280,
+ "h": 900,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "Claude Code is an agentic coding tool that reads your codebase, edits files, runs commands, and integrates with your development tools.": [
+   [
+    363.2,
+    235,
+    520.5,
+    20
+   ],
+   [
+    363.2,
+    261.4,
+    495.7,
+    20
+   ]
+  ],
+  "Overview##2": [
+   [
+    48,
+    863,
+    63.5,
+    18
+   ]
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "url": "https://mekari.com/announcement/",
+ "title": "Announcement",
+ "marks": {
+  "Periksa kembali data dan transaksi Anda.": [
+   [
+    645,
+    430,
+    321.1875,
+    20
+   ]
+  ],
+  "Hindari pengulangan transaksi atau pembayaran tanpa konfirmasi.": [
+   [
+    645,
+    486,
+    518.859375,
+    20
+   ]
+  ]
+ },
+ "w": 1920,
+ "h": 1080,
+ "dpr": 2,
+ "full": false
+}

@@ -1,0 +1,83 @@
+{
+ "url": "https://code.claude.com/docs/en/advisor",
+ "title": "Escalate hard decisions with the advisor tool - Claude Code Docs",
+ "w": 672,
+ "h": 2400,
+ "dpr": 3,
+ "full": true,
+ "marks": {
+  "The advisor tool is experimental": [
+   [
+    164.2,
+    430.8,
+    208.2,
+    18
+   ]
+  ],
+  "Behavior, pricing, and availability may change.": [
+   [
+    414.3,
+    530.8,
+    139,
+    18
+   ],
+   [
+    164.2,
+    550.8,
+    154.1,
+    18
+   ]
+  ],
+  "may use more tokens": [
+   [
+    377.7,
+    1741.8,
+    161.2,
+    16
+   ]
+  ],
+  "before committing to an approach, when stuck on a recurring error, or before declaring a task complete": [
+   [
+    401.5,
+    638.8,
+    180,
+    20
+   ],
+   [
+    115.2,
+    666.8,
+    510.2,
+    20
+   ],
+   [
+    115.2,
+    694.8,
+    70.3,
+    20
+   ]
+  ],
+  "Claude decides when to call it": [
+   [
+    449.2,
+    854.8,
+    180.6,
+    20
+   ],
+   [
+    115.2,
+    882.8,
+    39.8,
+    20
+   ]
+  ],
+  "Pair your main model with a stronger advisor model": [
+   [
+    115.2,
+    315,
+    380.5,
+    20
+   ]
+  ]
+ },
+ "clipx": 248
+}

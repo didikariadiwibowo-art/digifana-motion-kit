@@ -1,0 +1,55 @@
+[
+ {
+  "name": "p3-arxiv",
+  "url": "https://arxiv.org/abs/2610.30571",
+  "w": 1280,
+  "h": 900,
+  "dpr": 3,
+  "scheme": "light",
+  "scroll": "Stale Instruction Files Override",
+  "off": 150,
+  "marks": [
+   "Stale Instruction Files Override the Code in Coding Agents: A One-Sentence Fix",
+   "[Submitted on 22 Oct 2026]",
+   "We built 40 Python projects",
+   "the instruction file asks for one convention while the existing code uses another",
+   "Claude Code and Codex CLI",
+   "in 320 runs",
+   "Claude Code pointed out the conflict in 79 of 80 runs and still followed the file",
+   "Without the sentence, 90.1% of the agents' choices followed the stale file",
+   "The sentence raised the share of choices that follow the code from 4.2% to 91.4%"
+  ]
+ },
+ {
+  "name": "p3-blog",
+  "url": "https://claude.com/blog/reducing-cost-and-improving-performance-with-claude-platform",
+  "w": 1280,
+  "h": 900,
+  "dpr": 3,
+  "scheme": "light",
+  "scroll": "Running /claude-api prompt-audit removed the anti-patterns",
+  "off": 380,
+  "marks": [
+   "Running /claude-api prompt-audit removed the anti-patterns, decreasing costs by an additional 9%",
+   "decreasing costs by an additional 9%",
+   "Accuracy rose by around 2 percentage points",
+   "The migration from Opus 4.8 to Opus 5.5 reduces cost by around 18%"
+  ]
+ },
+ {
+  "name": "p3-settings",
+  "url": "https://code.claude.com/docs/en/settings-reference",
+  "w": 1280,
+  "h": 900,
+  "dpr": 3,
+  "scheme": "dark",
+  "scroll": "Set how many days Claude Code keeps session transcripts",
+  "off": 200,
+  "marks": [
+   "Set how many days Claude Code keeps session transcripts and other application data before deleting them",
+   "Default: 30",
+   "\"cleanupPeriodDays\": 20",
+   "Setting 0 fails validation, so pick a large value such as 3650 for long retention"
+  ]
+ }
+]

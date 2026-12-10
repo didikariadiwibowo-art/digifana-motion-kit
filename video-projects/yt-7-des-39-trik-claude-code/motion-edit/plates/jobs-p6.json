@@ -1,0 +1,75 @@
+[
+ {
+  "name": "p6-ship",
+  "url": "https://code.claude.com/docs/en/ship-command",
+  "w": 1280,
+  "h": 900,
+  "dpr": 3,
+  "scheme": "dark",
+  "wait": 5000,
+  "full": true,
+  "maxh": 1700,
+  "clipSel": "#content-area",
+  "clipPad": 2,
+  "marks": [
+   "Get a pull request ready with /ship and /steward",
+   "/ship is a Claude Code command that opens a GitHub pull request",
+   "/ship can commit your work, push your branch, and open the pull request as you",
+   "Claude reviews your change with /code-review",
+   "It works on failing checks, merge conflicts, reviewers\u2019 comments, and the findings from its review, and pushes fixes",
+   "once the pull request is ready, merge it yourself"
+  ],
+  "hide": [
+   "header#navbar",
+   ".sticky.bottom-0.pointer-events-none"
+  ],
+  "css": "html,body,*{scroll-behavior:auto !important}"
+ },
+ {
+  "name": "p6-x-state",
+  "url": "https://x.com/kentcdodds/status/2119812466037428392",
+  "w": 1100,
+  "h": 900,
+  "wait": 9000,
+  "hide": [
+   "#layers"
+  ],
+  "full": false,
+  "marks": [
+   "Find all of the implicit state machines in my app",
+   "the user experience (UX), developer experience (DX), and agent experience (AX)",
+   "without breaking anything",
+   "Nov 9, 2026"
+  ],
+  "clipSel": "article",
+  "clipPad": 14,
+  "css": "body div.mx-auto.flex.w-full[class*=\"cookie-banner\" i]{display:flex !important}",
+  "kill": [
+   "See all the replies"
+  ]
+ },
+ {
+  "name": "p6-deny",
+  "url": "https://code.claude.com/docs/en/permissions",
+  "w": 1280,
+  "h": 900,
+  "dpr": 3,
+  "scheme": "dark",
+  "wait": 5000,
+  "clipSel": "#content-area",
+  "clipPad": 2,
+  "scroll": "Allow rules let Claude Code use the specified tool",
+  "off": 140,
+  "marks": [
+   "Allow rules let Claude Code use the specified tool without manual approval.",
+   "Ask rules prompt for confirmation when Claude tries to use the specified tool.",
+   "Deny rules prevent Claude Code from using the specified tool.",
+   "Rules are evaluated in order: deny, then ask, then allow."
+  ],
+  "hide": [
+   "header#navbar",
+   ".sticky.bottom-0.pointer-events-none"
+  ],
+  "css": "html,body,*{scroll-behavior:auto !important}"
+ }
+]

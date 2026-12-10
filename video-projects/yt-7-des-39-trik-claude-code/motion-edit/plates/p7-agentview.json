@@ -1,0 +1,40 @@
+{
+ "url": "https://code.claude.com/docs/en/agent-view",
+ "title": "Manage multiple agents with agent view - Claude Code Docs",
+ "w": 1280,
+ "h": 860,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "is one screen for all your background sessions": [
+   [
+    684.7,
+    427.2,
+    181.5,
+    20
+   ],
+   [
+    363.2,
+    455.2,
+    158.6,
+    20
+   ]
+  ],
+  "needs your input": [
+   [
+    686.3,
+    455.2,
+    126.7,
+    20
+   ]
+  ],
+  "Agent view, opened with": [
+   [
+    363.2,
+    427.2,
+    184.7,
+    20
+   ]
+  ]
+ }
+}

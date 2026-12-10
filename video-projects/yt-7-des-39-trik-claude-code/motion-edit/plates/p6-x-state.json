@@ -1,0 +1,55 @@
+{
+ "url": "https://x.com/kentcdodds/status/2119812466037428392",
+ "title": "Kent C. Dodds 🐨 on X: \"Listen to this guy. Try this prompt I slightly adjusted from some who I think got it from @steveruizok: Find all of the implicit state machines in my app (there are probably a ton). Make the best decision that will elevate all three: the user experience (UX), developer exp… / X",
+ "w": 594,
+ "h": 900,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "Find all of the implicit state machines in my app": [
+   [
+    14.5,
+    239,
+    369.1,
+    20
+   ]
+  ],
+  "the user experience (UX), developer experience (DX), and agent experience (AX)": [
+   [
+    435.3,
+    263,
+    63.5,
+    20
+   ],
+   [
+    498.8,
+    263,
+    3.8,
+    20
+   ],
+   [
+    14.5,
+    287,
+    553.3,
+    20
+   ]
+  ],
+  "without breaking anything": [
+   [
+    76.8,
+    311,
+    203.4,
+    20
+   ]
+  ],
+  "Nov 9, 2026": [
+   [
+    170.1,
+    512,
+    83.6,
+    18
+   ]
+  ]
+ },
+ "clipx": 105
+}

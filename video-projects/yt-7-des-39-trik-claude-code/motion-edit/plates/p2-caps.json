@@ -1,0 +1,52 @@
+{
+ "url": "https://code.claude.com/docs/en/best-practices",
+ "title": "Best practices for Claude Code - Claude Code Docs",
+ "w": 1100,
+ "h": 900,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "Add IMPORTANT or ALL CAPS to instructions Claude keeps missing": [
+   [
+    363.2,
+    259.8,
+    156.8,
+    18
+   ],
+   [
+    363.2,
+    279.8,
+    186.4,
+    18
+   ],
+   [
+    363.2,
+    299.8,
+    92.6,
+    18
+   ]
+  ],
+  "piling on emphasis mostly makes Claude over-apply the rule": [
+   [
+    731.9,
+    279.8,
+    301.1,
+    18
+   ],
+   [
+    575.2,
+    299.8,
+    90,
+    18
+   ]
+  ],
+  "turn it into a hook or a deny rule": [
+   [
+    850.8,
+    299.8,
+    206.4,
+    18
+   ]
+  ]
+ }
+}

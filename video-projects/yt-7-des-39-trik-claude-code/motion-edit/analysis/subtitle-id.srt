@@ -1,0 +1,2387 @@
+1
+00:00:00,520 --> 00:00:02,250
+Kamu udah pake Claude Code setiap hari
+
+2
+00:00:02,280 --> 00:00:04,470
+tapi hasilnya kadang bagus kadang ngaco bisa
+
+3
+00:00:04,500 --> 00:00:06,410
+jadi masalahnya itu bukan dari Claude Code kamu
+
+4
+00:00:06,440 --> 00:00:08,030
+banyak setup Claude Code itu masih
+
+5
+00:00:08,060 --> 00:00:10,090
+jalan pake saran yang lama yang ditulis
+
+6
+00:00:10,120 --> 00:00:12,750
+buat model AI versi sebelumnya padahal modelnya
+
+7
+00:00:12,780 --> 00:00:15,050
+itu udah ganti dan fiturnya udah nambah banyak
+
+8
+00:00:15,080 --> 00:00:16,290
+buat yang baru dengar, Claude Code
+
+9
+00:00:16,320 --> 00:00:17,850
+itu adalah Claude yang kerja langsung
+
+10
+00:00:17,880 --> 00:00:20,630
+di komputer kamu dia bisa baca folder, bikin
+
+11
+00:00:20,660 --> 00:00:23,110
+dan ngedit file sampai jalanin perintah sendiri
+
+12
+00:00:23,140 --> 00:00:26,390
+di video ini, gue bakal kasih 39 trik Claude Code
+
+13
+00:00:26,420 --> 00:00:28,710
+terbaru triknya gue bagi jadi 4 level
+
+14
+00:00:28,740 --> 00:00:31,590
+dan bisa kamu pakai hari ini juga ya level pertama
+
+15
+00:00:31,620 --> 00:00:34,090
+itu kita rapikan setup kamu terlebih dahulu
+
+16
+00:00:34,120 --> 00:00:36,410
+kemudian level kedua kita perbaiki cara
+
+17
+00:00:36,440 --> 00:00:38,510
+kamu ngomong ke Claude level ketiga kita
+
+18
+00:00:38,540 --> 00:00:40,910
+perlakukan Claude kayak karyawan baru level
+
+19
+00:00:40,940 --> 00:00:44,210
+keempat kita jalanin banyak Claude sekaligus
+
+20
+00:00:44,240 --> 00:00:46,350
+persis kayak cara kerja tim di Anthropic
+
+21
+00:00:46,380 --> 00:00:48,450
+perusahaan pembuat si Claude ini
+
+22
+00:00:48,480 --> 00:00:49,630
+kalau misalkan nanti ada trik
+
+23
+00:00:49,660 --> 00:00:51,950
+yang kedengarannya ribet di level kedua
+
+24
+00:00:51,980 --> 00:00:54,990
+gua bakal kasih cara paling gampang buat masangnya
+
+25
+00:00:55,020 --> 00:00:57,070
+nah, sebagian besar trik ini udah gua
+
+26
+00:00:57,100 --> 00:00:59,730
+pakai buat pekerjaan automation gua setiap hari
+
+27
+00:00:59,760 --> 00:01:01,470
+kita mulai dari level 1 terlebih dahulu
+
+28
+00:01:01,500 --> 00:01:03,790
+yaitu ngerapiin setupnya tiap trik
+
+29
+00:01:03,820 --> 00:01:06,230
+di level ini cuma butuh beberapa menit
+
+30
+00:01:06,260 --> 00:01:08,010
+buat dipasang trik pertama yaitu
+
+31
+00:01:08,040 --> 00:01:10,650
+adalah pakai auto mode dulu tiap Claude mau
+
+32
+00:01:10,680 --> 00:01:13,170
+jalan perintah dia minta izin dulu ke kamu
+
+33
+00:01:13,200 --> 00:01:15,410
+jadi kamu harus klik allow terus-terusan
+
+34
+00:01:15,440 --> 00:01:18,750
+di auto mode langkah ini jelas aman kayak baca file
+
+35
+00:01:18,780 --> 00:01:21,030
+kemudian langsung jalan langkah yang lain dicek
+
+36
+00:01:21,060 --> 00:01:23,710
+terlebih dahulu sama model AI kedua langkah
+
+37
+00:01:23,740 --> 00:01:25,630
+yang aman disetujui, sedangkan langkah
+
+38
+00:01:25,660 --> 00:01:28,330
+yang berisiko kita blokir di paket berbayar
+
+39
+00:01:28,360 --> 00:01:30,570
+auto mode sekarang udah jadi mode bawaan
+
+40
+00:01:30,600 --> 00:01:32,470
+kalau di Claude kamu belum aktif
+
+41
+00:01:32,500 --> 00:01:34,750
+tekan shift-nya beberapa kali sampai ketemu
+
+42
+00:01:34,780 --> 00:01:36,930
+auto mode menurut uji coba Anthropic sendiri
+
+43
+00:01:36,960 --> 00:01:39,860
+auto mode berhasil ngeblokir 89%
+
+44
+00:01:39,900 --> 00:01:41,990
+perintah berbahaya orang yang ngecek
+
+45
+00:01:42,020 --> 00:01:44,830
+manual cuma nangkep sekitar 14%
+
+46
+00:01:44,860 --> 00:01:46,970
+tapi artinya masih ada sekitar 1
+
+47
+00:01:47,000 --> 00:01:50,070
+dari 10 perintah berbahaya yang lolos nah
+
+48
+00:01:50,100 --> 00:01:51,990
+celah ini nanti kita tutup di level ketiga.
+
+49
+00:01:52,020 --> 00:01:54,410
+Terus, kalau auto mode malah sering ngeblokir
+
+50
+00:01:54,440 --> 00:01:57,250
+kerjaan biasa, jalankan /auto-mode setup
+
+51
+00:01:57,280 --> 00:01:59,630
+biar dia belajar mana yang normal buat kamu.
+
+52
+00:01:59,660 --> 00:02:01,270
+Trik yang kedua, atur effort.
+
+53
+00:02:01,300 --> 00:02:03,210
+Effort itu pengaturan buat nentuin
+
+54
+00:02:03,240 --> 00:02:04,790
+seberapa keras Claude mikir.
+
+55
+00:02:04,820 --> 00:02:06,830
+Mulai aja dari medium, terus naikin
+
+56
+00:02:06,860 --> 00:02:09,130
+atau turunin sesuai kebutuhan kamu aja.
+
+57
+00:02:09,160 --> 00:02:11,430
+Level high ke atas jarang banget kamu butuhkan.
+
+58
+00:02:11,460 --> 00:02:14,390
+Kecuali tugasnya memang benar-benar kompleks dan berat.
+
+59
+00:02:14,420 --> 00:02:17,130
+Misalnya mengurai masalah di kode yang gede banget.
+
+60
+00:02:17,160 --> 00:02:19,150
+Kalau cuma nulis email, ngerapiin file
+
+61
+00:02:19,180 --> 00:02:21,350
+atau bikin slide, medium itu udah cukup.
+
+62
+00:02:21,380 --> 00:02:23,010
+Kemudian, effort yang kelewat tinggi
+
+63
+00:02:23,040 --> 00:02:25,070
+malah bisa bikin Claude mikir kebanyakan.
+
+64
+00:02:25,100 --> 00:02:26,450
+Hasilnya nggak lebih bagus
+
+65
+00:02:26,480 --> 00:02:28,630
+tapi kuotamu malah lebih cepat abis.
+
+66
+00:02:28,660 --> 00:02:30,990
+Jadi, sesuaikan saja effort sama tugasnya.
+
+67
+00:02:31,020 --> 00:02:32,270
+Kemudian, trik yang ketiga
+
+68
+00:02:32,300 --> 00:02:33,910
+itu ada yang namanya context rot.
+
+69
+00:02:33,940 --> 00:02:35,930
+Atau bahasa gampangnya itu ingatan Claude
+
+70
+00:02:35,960 --> 00:02:39,150
+yang makin kotor konteks itu semua isi
+
+71
+00:02:39,180 --> 00:02:41,370
+percakapan yang lagi diingat Claude
+
+72
+00:02:41,400 --> 00:02:44,010
+isi ini dihitung pakai token yaitu potongan kata
+
+73
+00:02:44,040 --> 00:02:46,870
+yang dipakai AI buat ngitung panjang teks
+
+74
+00:02:46,900 --> 00:02:48,970
+bulan September ada perusahaan riset AI
+
+75
+00:02:49,000 --> 00:02:51,710
+yang menguji model Opus 5 ini mereka memasukkan
+
+76
+00:02:51,740 --> 00:02:55,370
+teks banyak 250 ribu token ke percakapan
+
+77
+00:02:55,400 --> 00:02:56,590
+kalau teksnya nggak nyambung
+
+78
+00:02:56,620 --> 00:02:58,750
+sama tugasnya hasil kerjanya hampir
+
+79
+00:02:58,780 --> 00:03:01,430
+sama aja tapi kalau teksnya mirip sama tugas
+
+80
+00:03:01,460 --> 00:03:03,890
+yang lagi dikerjain tingkat keberhasilannya
+
+81
+00:03:03,920 --> 00:03:05,670
+turun sekitar 15 persen
+
+82
+00:03:05,700 --> 00:03:08,170
+artinya percakapan yang penuh hal mirip
+
+83
+00:03:08,200 --> 00:03:09,750
+tapi nggak kepake bikin Claude
+
+84
+00:03:09,780 --> 00:03:12,030
+lebih gampang salah fokus contoh
+
+85
+00:03:12,060 --> 00:03:14,350
+yang paling sering percobaan yang gagal tadi
+
+86
+00:03:14,380 --> 00:03:15,890
+jadi kalau kamu udah ngoreksi Claude
+
+87
+00:03:15,920 --> 00:03:18,930
+dua kali dan masih salah ketik /clear terus mulai
+
+88
+00:03:18,960 --> 00:03:21,490
+dari awal kamu juga bisa pakai /rewind
+
+89
+00:03:21,520 --> 00:03:23,550
+buat mundur ke titik sebelum dia salah
+
+90
+00:03:23,580 --> 00:03:25,470
+tapi sebelum percakapannya dihapus
+
+91
+00:03:25,500 --> 00:03:27,570
+masukin dulu pelajarannya ke instruksi
+
+92
+00:03:27,600 --> 00:03:30,710
+atau skill kamu skill itu adalah kumpulan instruksi
+
+93
+00:03:30,740 --> 00:03:33,090
+yang siap pakai buat satu jenis tugas
+
+94
+00:03:33,120 --> 00:03:35,790
+dengan begitu kesalahan yang sama nggak
+
+95
+00:03:35,820 --> 00:03:37,990
+akan terulang lagi trik keempat masih soal
+
+96
+00:03:38,020 --> 00:03:39,870
+ingatan Claude ini kalau percakapan udah
+
+97
+00:03:39,900 --> 00:03:42,690
+kepanjangan Claude otomatis meringkasnya
+
+98
+00:03:42,720 --> 00:03:44,610
+fitur ini namanya adalah auto compact
+
+99
+00:03:44,640 --> 00:03:46,870
+di versi lama ringkasan ini baru jalan
+
+100
+00:03:46,900 --> 00:03:49,950
+kalau percakapannya udah hampir 1 juta token itu kegedean
+
+101
+00:03:49,980 --> 00:03:52,770
+karena Claude keburu masuk ke zona ingatan kotor tadi
+
+102
+00:03:52,800 --> 00:03:55,550
+di versi terbaru batas bawaan udah diturunin
+
+103
+00:03:55,580 --> 00:03:58,510
+jadi sekitar 400 ribu token jadi update
+
+104
+00:03:58,540 --> 00:04:00,270
+dulu Claude Code kamu kemudian
+
+105
+00:04:00,300 --> 00:04:03,150
+kalau mau ngatur sendiri ketik /autocompact
+
+106
+00:04:03,180 --> 00:04:05,050
+terus tulis batas yang kamu mau batas
+
+107
+00:04:05,080 --> 00:04:06,630
+yang lebih rendah berguna banget
+
+108
+00:04:06,660 --> 00:04:09,090
+buat tugas panjang yang kamu tinggal semalaman
+
+109
+00:04:09,120 --> 00:04:10,450
+memang ada untuk ruginya
+
+110
+00:04:10,480 --> 00:04:12,410
+karena makin sering diringkas makin
+
+111
+00:04:12,440 --> 00:04:14,310
+banyak detail yang ikut kebuang
+
+112
+00:04:14,340 --> 00:04:16,310
+jadi coba dulu terus lihat mana
+
+113
+00:04:16,340 --> 00:04:17,870
+yang cocok buat kerjaan kamu
+
+114
+00:04:17,900 --> 00:04:20,270
+trik kelima ini adalah cara nulis larangannya
+
+115
+00:04:20,300 --> 00:04:22,130
+atau yang nggak boleh dilakukan ya
+
+116
+00:04:22,160 --> 00:04:23,850
+banyak orang nulis larangan di instruksi
+
+117
+00:04:23,880 --> 00:04:26,290
+pakai huruf kapital semua misalnya never
+
+118
+00:04:26,320 --> 00:04:28,510
+atau important menurut Anthropic
+
+119
+00:04:28,540 --> 00:04:31,110
+model terbaru menganggap kata never sebagai
+
+120
+00:04:31,140 --> 00:04:34,370
+aturan mutlak terus kata important itu yang ditulis
+
+121
+00:04:34,400 --> 00:04:37,530
+kapital bikin Claude nerapin aturan kebablasan
+
+122
+00:04:37,560 --> 00:04:39,870
+jadi kasih alasan di tiap aturannya
+
+123
+00:04:39,900 --> 00:04:41,930
+kalau tulis apa yang harus dilakukan
+
+124
+00:04:41,960 --> 00:04:44,450
+misalnya, jangan tulis jangan pernah hapus file
+
+125
+00:04:44,480 --> 00:04:47,390
+tulis aja tanya dulu sebelum kamu hapus file
+
+126
+00:04:47,420 --> 00:04:49,110
+kalau ada yang beneran nggak boleh terjadi
+
+127
+00:04:49,140 --> 00:04:51,970
+sama sekali, taruh aturannya di pengaturan izin
+
+128
+00:04:52,000 --> 00:04:53,330
+bukan di instruksi persoalan ini
+
+129
+00:04:53,360 --> 00:04:55,430
+nanti kita akan bahas ke level ketiga
+
+130
+00:04:55,460 --> 00:04:57,150
+trik 6, cuma satu kalimat
+
+131
+00:04:57,180 --> 00:04:58,930
+tapi efeknya besar bulan Oktober
+
+132
+00:04:58,960 --> 00:05:00,650
+ada penelitian yang nguji agent coding
+
+133
+00:05:00,680 --> 00:05:02,510
+termasuk Claude Code dan Codex
+
+134
+00:05:02,540 --> 00:05:05,470
+di 40 project Codex itu agent coding buatan OpenAI
+
+135
+00:05:05,500 --> 00:05:07,490
+di tiap project, file instruksinya sengaja
+
+136
+00:05:07,520 --> 00:05:09,210
+dibikin bertentangan sama kodenya
+
+137
+00:05:09,240 --> 00:05:12,090
+di Claude Code, file instruksi ini namanya CLAUDE.md
+
+138
+00:05:12,120 --> 00:05:14,910
+yaitu file yang dibaca Claude tiap kali mulai kerja
+
+139
+00:05:14,940 --> 00:05:16,710
+hasilnya Claude Code sadar ada
+
+140
+00:05:16,740 --> 00:05:20,270
+yang nggak cocok di 79 dari 80 percobaan
+
+141
+00:05:20,300 --> 00:05:22,830
+tapi kebanyakan pilihannya tetap mengikuti
+
+142
+00:05:22,860 --> 00:05:25,010
+file instruksi yang udah basi dan solusinya
+
+143
+00:05:25,040 --> 00:05:27,790
+adalah tambahkan kalimat ini ke CLAUDE.md
+
+144
+00:05:27,820 --> 00:05:29,350
+global kamu kalau dokumentasinya
+
+145
+00:05:29,380 --> 00:05:31,097
+dan kode yang ada bertentangan
+
+146
+00:05:31,127 --> 00:05:33,090
+ikuti kebiasaan di kode yang ada
+
+147
+00:05:33,120 --> 00:05:35,230
+terus sebutin tiap perbedaan yang kamu temuin
+
+148
+00:05:35,260 --> 00:05:38,130
+di jawaban akhir nah dengan kalimat itu sekitar
+
+149
+00:05:38,160 --> 00:05:41,530
+91% pilihan agennya itu mengikuti kodenya
+
+150
+00:05:41,560 --> 00:05:43,458
+kamu juga jadi tahu bagian mana
+
+151
+00:05:43,488 --> 00:05:45,150
+dari instruksi kamu yang udah basi
+
+152
+00:05:45,180 --> 00:05:47,530
+ketujuh adalah buat menemukan instruksi basi
+
+153
+00:05:47,560 --> 00:05:50,030
+yang lain ketik /doctor prompt-audit fitur
+
+154
+00:05:50,060 --> 00:05:52,550
+ini ngecek CLAUDE.md skill dan agen kamu
+
+155
+00:05:52,580 --> 00:05:54,830
+terus nyari kebiasaan yang ditulis buat model
+
+156
+00:05:54,860 --> 00:05:57,190
+lama habis itu dia kasih tahu bagian mana
+
+157
+00:05:57,220 --> 00:05:59,010
+yang sebaiknya dibuang salah satu orang
+
+158
+00:05:59,040 --> 00:06:01,050
+tim Anthropic pernah nyoba audit prompt
+
+159
+00:06:01,080 --> 00:06:02,850
+yang mirip ke prompt pelayanan pelanggan
+
+160
+00:06:02,880 --> 00:06:05,410
+hasilnya, biayanya turun sekitar 9%
+
+161
+00:06:05,440 --> 00:06:08,190
+dan akurasinya itu malah naik sedikit trik ke delapan
+
+162
+00:06:08,220 --> 00:06:10,330
+isi CLAUDE.md cuma sama hal yang nggak
+
+163
+00:06:10,360 --> 00:06:12,890
+bisa dilihat oleh Claude Claude bisa baca kode
+
+164
+00:06:12,920 --> 00:06:15,330
+dan folder kamu sendiri jadi, kamu nggak perlu
+
+165
+00:06:15,360 --> 00:06:17,790
+menjelaskan isi folder atau teknologi yang kamu
+
+166
+00:06:17,820 --> 00:06:20,010
+pakai penjelasan kayak gitu cuma ngabisin tempat.
+
+167
+00:06:20,040 --> 00:06:22,590
+Isi yang paling berguna justru semacam peta arah.
+
+168
+00:06:22,620 --> 00:06:25,310
+Misalkan, catatan bisnis kamu ada di folder mana.
+
+169
+00:06:25,340 --> 00:06:27,150
+Aset brand kamu itu ada di mana.
+
+170
+00:06:27,180 --> 00:06:29,610
+Dan transkrip video kamu itu disimpan di mana.
+
+171
+00:06:29,640 --> 00:06:30,810
+Jadi, Claude itu tahu harus nyari
+
+172
+00:06:30,840 --> 00:06:33,070
+ke mana tiap kali ngebutuhin sesuatu.
+
+173
+00:06:33,100 --> 00:06:35,910
+Jadi, Claude tahu harus... nyari atau ambil
+
+174
+00:06:35,940 --> 00:06:37,950
+source bahannya itu dari folder yang mana
+
+175
+00:06:37,980 --> 00:06:39,450
+kemudian trik yang ke sembilan kasih
+
+176
+00:06:39,480 --> 00:06:40,790
+Claude sumber data yang bagus
+
+177
+00:06:40,820 --> 00:06:42,370
+kalau kamu nyuruh Claude nyari data lewat
+
+178
+00:06:42,400 --> 00:06:44,530
+pencarian web, cara itu memang bisa jalan
+
+179
+00:06:44,560 --> 00:06:47,050
+tapi prosesnya lama dan datanya sering tipis
+
+180
+00:06:47,080 --> 00:06:49,070
+lebih bagus kalau Claude disambungin langsung
+
+181
+00:06:49,100 --> 00:06:51,610
+ke sumber datanya misalkan ke google drive
+
+182
+00:06:51,640 --> 00:06:53,610
+spreadsheet atau database kamu semuanya
+
+183
+00:06:53,640 --> 00:06:55,570
+lewat konektor yaitu jembatan yang bikin
+
+184
+00:06:55,600 --> 00:06:57,910
+Claude bisa baca dan nulis di aplikasi lain
+
+185
+00:06:57,940 --> 00:06:59,230
+makin bagus data yang masuk
+
+186
+00:06:59,260 --> 00:07:01,230
+makin bagus juga hasil yang keluar
+
+187
+00:07:01,260 --> 00:07:04,390
+trik ke-10 ganti satu pengaturan bawaan menghapus
+
+188
+00:07:04,420 --> 00:07:06,810
+riwayat percakapan kamu setelah 30 hari
+
+189
+00:07:06,840 --> 00:07:10,890
+kalau mau disimpan lebih lama ubah pengaturan ke jumlah
+
+190
+00:07:10,920 --> 00:07:12,490
+hari yang kamu mau terus suruh Claude
+
+191
+00:07:12,520 --> 00:07:14,470
+baca semua percakapan kamu sebulan
+
+192
+00:07:14,500 --> 00:07:16,470
+terakhir minta dia nyari hal apa aja
+
+193
+00:07:16,500 --> 00:07:18,130
+yang terus-terusan kamu jelasin ulang
+
+194
+00:07:18,160 --> 00:07:20,270
+misalnya ternyata kamu udah berkali-kali
+
+195
+00:07:20,300 --> 00:07:22,510
+bilang jangan timpa kerjaan sesi yang lain
+
+196
+00:07:22,540 --> 00:07:24,410
+nah dari situ kamu bisa bikin skill
+
+197
+00:07:24,440 --> 00:07:26,930
+atau aturan buat hal-hal yang kamu ulang
+
+198
+00:07:26,960 --> 00:07:29,510
+kalau setup kamu udah rapi yang paling berikutnya
+
+199
+00:07:29,540 --> 00:07:31,530
+adalah cara kamu ngomong ke Claude ini
+
+200
+00:07:31,560 --> 00:07:33,910
+yang level kedua trik 11 belajar Claude langsung
+
+201
+00:07:33,940 --> 00:07:36,110
+dari Claude cara paling gampang buat ngerti Claude
+
+202
+00:07:36,140 --> 00:07:38,290
+adalah ngasih dokumentasinya ke Claude
+
+203
+00:07:38,320 --> 00:07:40,590
+terus minta dia jelasin ke kamu dokumentasi
+
+204
+00:07:40,620 --> 00:07:43,070
+itu buku panduan resmi dari pembuat Claude
+
+205
+00:07:43,100 --> 00:07:46,250
+jadi kalau ada trik di video ini yang kedengarannya berguna
+
+206
+00:07:46,280 --> 00:07:48,230
+tapi kamu belum ngerti minta aja Claude
+
+207
+00:07:48,260 --> 00:07:49,690
+yang masangin buat kamu
+
+208
+00:07:49,720 --> 00:07:52,350
+trik 12 itu adalah satu kalimat yang perlu
+
+209
+00:07:52,380 --> 00:07:54,510
+kamu taruh di akhir semua prompt kalimatnya
+
+210
+00:07:54,540 --> 00:07:58,370
+itu begini tanya gua terus sampai kamu 95%
+
+211
+00:07:58,400 --> 00:08:01,450
+yakin dan paham dengan konteks yang gua maksudkan
+
+212
+00:08:01,480 --> 00:08:03,530
+dengan kalimat ini, Claude nemuin bagian
+
+213
+00:08:03,560 --> 00:08:05,250
+yang belum kamu pikirkan
+
+214
+00:08:05,280 --> 00:08:07,330
+sebelum dia memulai bikin apa pun
+
+215
+00:08:07,360 --> 00:08:09,550
+buat project yang lebih gede, ada skill namanya
+
+216
+00:08:09,580 --> 00:08:12,510
+Grill Me skill ini nanya kamu satu per satu
+
+217
+00:08:12,540 --> 00:08:15,350
+sampai semuanya detailnya itu jelas ada juga versi
+
+218
+00:08:15,380 --> 00:08:17,530
+yang nyimpen keputusan kamu di file catatan
+
+219
+00:08:17,560 --> 00:08:19,710
+namanya adalah Grill With Docs kemudian trik
+
+220
+00:08:19,740 --> 00:08:22,710
+ke 13, minta beberapa rencana sekaligus
+
+221
+00:08:22,740 --> 00:08:25,310
+suruh Claude bikin satu rencana awal terus bikin
+
+222
+00:08:25,340 --> 00:08:27,590
+rencana lain dari sudut pandang yang berbeda
+
+223
+00:08:27,620 --> 00:08:29,790
+habis itu, tanya dia rencana mana
+
+224
+00:08:29,820 --> 00:08:31,070
+yang paling mungkin berhasil
+
+225
+00:08:31,100 --> 00:08:33,410
+dan kenapa kamu juga bisa nyuruh tiap
+
+226
+00:08:33,440 --> 00:08:36,030
+rencana ngambil sudut pandang orang tertentu
+
+227
+00:08:36,060 --> 00:08:37,830
+misalnya pemilik bisnis, pelanggan
+
+228
+00:08:37,860 --> 00:08:39,850
+ataupun investor ini trik ke-14
+
+229
+00:08:39,880 --> 00:08:41,990
+cuma 2 kata yaitu be ambitious
+
+230
+00:08:42,020 --> 00:08:44,050
+artinya kamu minta Claude kerja lebih
+
+231
+00:08:44,080 --> 00:08:46,570
+ambisius soalnya Claude sendiri bikin versi
+
+232
+00:08:46,600 --> 00:08:49,010
+paling sederhana yang penting itu jalan
+
+233
+00:08:49,040 --> 00:08:51,070
+jadi kalau kamu nyuruh bikinin halaman
+
+234
+00:08:51,100 --> 00:08:53,950
+pengaturan tambahin kalimat be ambitious
+
+235
+00:08:53,980 --> 00:08:56,230
+terus jelasin hasil lengkapnya seperti apa
+
+236
+00:08:56,260 --> 00:08:58,050
+misalnya, tampilan waktu datanya
+
+237
+00:08:58,080 --> 00:09:00,210
+masih kosong, pesan waktu ada error
+
+238
+00:09:00,240 --> 00:09:02,310
+dan tombol simpan yang beneran nyimpan
+
+239
+00:09:02,340 --> 00:09:04,810
+trik ini sebenarnya bukan cuma soal cara ngomong
+
+240
+00:09:04,840 --> 00:09:07,350
+trik ini soal kerjaan apa aja yang kamu serahkan
+
+241
+00:09:07,380 --> 00:09:10,370
+ke AI mulai biasain nyerahin lebih banyak kerjaan
+
+242
+00:09:10,400 --> 00:09:14,290
+ke AI asal kamu jelasin hasil yang bagus itu seperti apa
+
+243
+00:09:14,320 --> 00:09:16,510
+kemudian, trik ke lima belas satu kalimat
+
+244
+00:09:16,540 --> 00:09:18,430
+dari panduan prompt resmi Anthropic kalimatnya
+
+245
+00:09:18,460 --> 00:09:20,650
+itu seperti ini you are the owner and long
+
+246
+00:09:20,680 --> 00:09:23,910
+term maintainer of this code base and its
+
+247
+00:09:23,940 --> 00:09:26,590
+design is up to you artinya, kamu pemilik
+
+248
+00:09:26,620 --> 00:09:29,230
+dan penanggung jawab jangka panjang kode ini
+
+249
+00:09:29,260 --> 00:09:31,170
+dan desainnya kamu yang nentuin
+
+250
+00:09:31,200 --> 00:09:33,210
+di uji coba Anthropic, kalimat ini bikin
+
+251
+00:09:33,240 --> 00:09:35,790
+model Fable jauh lebih rajin ngerapiin kode
+
+252
+00:09:35,820 --> 00:09:37,570
+yang double tadinya cuma di bawah
+
+253
+00:09:37,600 --> 00:09:41,530
+10% percobaan, naik jadi sekitar 75%
+
+254
+00:09:41,560 --> 00:09:44,720
+tapi token yang kepakai naik sekitar 70-80%.
+
+255
+00:09:45,520 --> 00:09:48,550
+Dan dia bisa ngubah hal yang nggak kamu minta.
+
+256
+00:09:48,580 --> 00:09:51,570
+Jadi, jangan pakai kalimat ini buat perbaikan kecil.
+
+257
+00:09:51,600 --> 00:09:53,550
+Intinya adalah kalimat ini bikin AI
+
+258
+00:09:53,580 --> 00:09:55,850
+merasa kerjaan itu miliknya sendiri.
+
+259
+00:09:55,880 --> 00:09:57,350
+Kita masuk ke trik 16.
+
+260
+00:09:57,380 --> 00:09:59,030
+Buat waktu Claude ngelewatin
+
+261
+00:09:59,060 --> 00:10:01,610
+sesuatu yang harusnya dia bisa temuin sendiri.
+
+262
+00:10:01,640 --> 00:10:03,230
+Tanya aja seperti ini, kenapa kamu
+
+263
+00:10:03,260 --> 00:10:05,330
+nggak bisa nemuin itu tanpa saya?
+
+264
+00:10:05,360 --> 00:10:07,290
+Claude bakal nelusurin ulang langkahnya
+
+265
+00:10:07,320 --> 00:10:09,530
+terus ngasih tau di mana dia salah jalan.
+
+266
+00:10:09,560 --> 00:10:12,030
+Nah, kemudian habis itu bilang, oke update
+
+267
+00:10:12,060 --> 00:10:14,470
+instruksi kamu biar ini nggak kejadian lagi.
+
+268
+00:10:14,500 --> 00:10:17,490
+Simpan pelajarannya di satu bagian khusus di CLAUDE.md.
+
+269
+00:10:17,520 --> 00:10:19,570
+Satu baris pendek buat tiap pelajaran.
+
+270
+00:10:19,600 --> 00:10:22,050
+Jadi, satu kesalahan cukup terjadi sekali
+
+271
+00:10:22,080 --> 00:10:23,670
+terus langsung jadi aturan.
+
+272
+00:10:23,700 --> 00:10:26,330
+Kita masuk ke trik 17 suruh Claude ngerjain
+
+273
+00:10:26,360 --> 00:10:28,170
+tugasnya sendiri sering banget Claude
+
+274
+00:10:28,200 --> 00:10:31,190
+itu ngasih kamu daftar lengkap misalnya install ini dulu
+
+275
+00:10:31,220 --> 00:10:33,610
+atau buka pengaturan itu padahal banyak langkah
+
+276
+00:10:33,640 --> 00:10:36,210
+yang bisa dia kerjakan sendiri jadi tanya balik
+
+277
+00:10:36,240 --> 00:10:37,470
+bisa kamu ngerjain sendiri nggak?
+
+278
+00:10:37,500 --> 00:10:39,130
+Misalkan seperti itu ya dan seringnya
+
+279
+00:10:39,160 --> 00:10:40,850
+pasti akan dia jawab seperti ini iya benar
+
+280
+00:10:40,880 --> 00:10:42,190
+saya bisa ngerjain itu sendiri
+
+281
+00:10:42,220 --> 00:10:44,430
+biasain nolak dulu lihat sejauh mana dia
+
+282
+00:10:44,460 --> 00:10:47,070
+bisa jalan sebelum kamu harus turun tangan
+
+283
+00:10:47,100 --> 00:10:49,710
+trik ke 18 itu adalah pakai artifact temen-temen
+
+284
+00:10:49,740 --> 00:10:51,890
+ya biasanya hasil kerja Claude kamu salin
+
+285
+00:10:51,920 --> 00:10:53,910
+ke Google Docs atau file-nya kamu kirim
+
+286
+00:10:53,940 --> 00:10:56,330
+bolak-balik ke grup WhatsApp tiap ada revisi
+
+287
+00:10:56,360 --> 00:10:59,190
+sekarang kamu tinggal minta Claude nerbitin hasilnya
+
+288
+00:10:59,220 --> 00:11:01,830
+sampai ke Artifact Artifact itu adalah halaman
+
+289
+00:11:01,860 --> 00:11:03,690
+yang bisa dibuka lewat link pribadi
+
+290
+00:11:03,720 --> 00:11:05,990
+di claude.ai isinya bisa dashboard slide
+
+291
+00:11:06,020 --> 00:11:08,050
+presentasi tracker atau apa pun tiap kali
+
+292
+00:11:08,080 --> 00:11:09,990
+ada update isi linknya itu ikut berubah
+
+293
+00:11:10,020 --> 00:11:11,770
+jadi tim kamu itu tinggal klik link
+
+294
+00:11:11,800 --> 00:11:14,490
+yang sama dan semuanya udah versi yang terbaru.
+
+295
+00:11:14,520 --> 00:11:16,550
+Sekarang kita masuk ke level yang ketiga.
+
+296
+00:11:16,580 --> 00:11:18,750
+Nah semua trik tadi bikin Claude kerja
+
+297
+00:11:18,780 --> 00:11:20,650
+lebih bagus selama kamu awasin.
+
+298
+00:11:20,680 --> 00:11:23,270
+Level ketiga bikin kamu bisa berhenti untuk mengawasi.
+
+299
+00:11:23,300 --> 00:11:25,890
+Kuncinya perlakukan Claude kayak karyawan baru kamu.
+
+300
+00:11:25,920 --> 00:11:27,750
+Nah kemudian trik ke-19
+
+301
+00:11:27,780 --> 00:11:29,530
+kasih brief kayak ke karyawan baru.
+
+302
+00:11:29,560 --> 00:11:31,410
+Selalu kasih tahu tujuan kamu
+
+303
+00:11:31,440 --> 00:11:33,790
+jelasin hasil yang bagus itu seperti apa.
+
+304
+00:11:33,820 --> 00:11:35,650
+Kemudian kasih contohnya termasuk contoh
+
+305
+00:11:35,680 --> 00:11:38,230
+yang jelek misalnya kamu mau nulis caption
+
+306
+00:11:38,260 --> 00:11:40,930
+gaya kamu gitu ya kasih 10 caption terbaik kamu
+
+307
+00:11:40,960 --> 00:11:43,670
+terus beberapa caption yang sepi respon misalkan ya
+
+308
+00:11:43,700 --> 00:11:46,330
+kemudian suruh dia bikin panduan gaya nulis dari situ
+
+309
+00:11:46,360 --> 00:11:48,590
+nah jadi tiap kali kamu butuh tulisannya
+
+310
+00:11:48,620 --> 00:11:50,190
+kedengeran itu seperti kamu
+
+311
+00:11:50,220 --> 00:11:53,410
+kita masuk ke trik 20 suruh dia buktiin hasil kerjanya
+
+312
+00:11:53,440 --> 00:11:56,610
+hasil pertama dari AI itu biasanya baru 60%
+
+313
+00:11:56,640 --> 00:11:59,430
+sampai 70% itu jadi nah kemudian habis itu kamu
+
+314
+00:11:59,460 --> 00:12:01,290
+yang harus ngecek dan ngasih masukan
+
+315
+00:12:01,320 --> 00:12:04,550
+dan nyuruh ulang sampai hasilnya 90% itu jadi
+
+316
+00:12:04,580 --> 00:12:06,670
+jadi tanya ke diri kamu sendiri gimana cara
+
+317
+00:12:06,700 --> 00:12:08,750
+gue ngecek kerjaan ini secara manual?
+
+318
+00:12:08,780 --> 00:12:10,470
+Standar apa yang akan gue pakai?
+
+319
+00:12:10,500 --> 00:12:12,050
+Kasih tau semua itu Claude.
+
+320
+00:12:12,080 --> 00:12:14,110
+Terus suruh dia ngecek kerjaannya sendiri
+
+321
+00:12:14,140 --> 00:12:16,830
+dan ulang sampai hasilnya lolos standar kamu.
+
+322
+00:12:16,860 --> 00:12:18,690
+Trik ke-21 yaitu kasih Claude cara
+
+323
+00:12:18,720 --> 00:12:20,710
+ngecek hal yang nggak bisa dia baca.
+
+324
+00:12:20,740 --> 00:12:21,930
+Misalnya, Claude itu nggak bisa
+
+325
+00:12:21,960 --> 00:12:23,630
+nonton video secara langsung
+
+326
+00:12:23,660 --> 00:12:25,610
+tapi dia bisa baca transkripnya.
+
+327
+00:12:25,640 --> 00:12:28,150
+Lihat kumpulan potongan gambar dari video itu.
+
+328
+00:12:28,180 --> 00:12:30,150
+Dengan cara ini, kamu juga bisa nyambungin
+
+329
+00:12:30,180 --> 00:12:31,930
+ke model lain yang bisa nonton video
+
+330
+00:12:31,960 --> 00:12:33,010
+misalnya seperti Gemini.
+
+331
+00:12:33,040 --> 00:12:35,890
+Dengan cara ini, Claude bisa nonton ulang hasil editan video
+
+332
+00:12:35,920 --> 00:12:38,330
+nyari bagian yang aneh, terus benerin sendiri.
+
+333
+00:12:38,360 --> 00:12:41,670
+Kita masuk ke trik 22, pakai /code-review.
+
+334
+00:12:41,700 --> 00:12:43,430
+Nah, perintah ini tuh ngecek perubahan
+
+335
+00:12:43,460 --> 00:12:45,650
+kode kamu pakai agent baru yang nggak
+
+336
+00:12:45,680 --> 00:12:48,310
+ikut lihat percakapan kamu sebelumnya.
+
+337
+00:12:48,340 --> 00:12:50,810
+Jadi penilainya itu nggak kepengaruh obrolan yang tadi.
+
+338
+00:12:50,840 --> 00:12:53,130
+Kalau misalkan mau dengan pendapat model
+
+339
+00:12:53,160 --> 00:12:54,990
+yang berbeda, bisa kamu pakai Codex
+
+340
+00:12:55,020 --> 00:12:56,790
+untuk ngecek kode reviewnya ya
+
+341
+00:12:56,820 --> 00:12:59,540
+jadi berbeda agent untuk mereview kode
+
+342
+00:12:59,660 --> 00:13:02,890
+AI satu sama lainnya plugin itu tambahan fitur
+
+343
+00:13:02,920 --> 00:13:04,230
+yang bisa kamu pasang juga ya
+
+344
+00:13:04,260 --> 00:13:07,190
+dengan perintah /codex:review misalkan contoh
+
+345
+00:13:07,220 --> 00:13:08,670
+di sini gue pakai Codex ya teman-teman
+
+346
+00:13:08,700 --> 00:13:10,590
+buat mereview hasil kerjaan Claude begitu pun
+
+347
+00:13:10,620 --> 00:13:13,230
+sebaliknya kadang Claude suruh mereview
+
+348
+00:13:13,260 --> 00:13:15,210
+hasil kerjaannya si Codex kita contohkan
+
+349
+00:13:15,240 --> 00:13:17,850
+dari yang Codex dulu ya dengan perintah /codex:review
+
+350
+00:13:17,880 --> 00:13:19,670
+Codex hampir selalu nemu sesuatu
+
+351
+00:13:19,700 --> 00:13:21,310
+yang kelewat sama model Claude itu nah
+
+352
+00:13:21,340 --> 00:13:23,010
+itu contohnya seperti itu ya teman-teman ya
+
+353
+00:13:23,040 --> 00:13:26,230
+trik ke 23, pakai /ship nah, fitur ini baru
+
+354
+00:13:26,260 --> 00:13:28,450
+dirilis Anthropic di bulan November ya
+
+355
+00:13:28,480 --> 00:13:29,970
+kalau perubahan kamu udah beres
+
+356
+00:13:30,000 --> 00:13:32,470
+ketik /ship Claude bakal nyimpan perubahannya
+
+357
+00:13:32,500 --> 00:13:35,370
+ngirim ke GitHub, terus bikin pull request nah
+
+358
+00:13:35,400 --> 00:13:37,230
+pull request itu usulan perubahan
+
+359
+00:13:37,260 --> 00:13:39,870
+yang dicek dulu sebelum digabung ke kode utama
+
+360
+00:13:39,900 --> 00:13:42,190
+nah, setelah itu, Claude nge-review usulan
+
+361
+00:13:42,220 --> 00:13:45,530
+itu dan terus memantau dia benerin pengecekan yang gagal
+
+362
+00:13:45,560 --> 00:13:48,070
+terus jawab komentar review sampai semuanya siap
+
+363
+00:13:48,100 --> 00:13:49,810
+satu hal yang tidak dia lakukan sendiri
+
+364
+00:13:49,840 --> 00:13:51,750
+adalah menggabungkan kodenya.
+
+365
+00:13:51,780 --> 00:13:53,970
+Langkah itu tetap menunggu keputusan kamu kecuali
+
+366
+00:13:54,000 --> 00:13:56,570
+kamu menyalakan penggabungan otomatis di GitHub.
+
+367
+00:13:56,600 --> 00:13:59,450
+Kemudian kita masuk ke trik 24.
+
+368
+00:13:59,480 --> 00:14:02,250
+Bikin panel penilai bikin beberapa sub agent
+
+369
+00:14:02,280 --> 00:14:03,490
+dengan peran yang berbeda.
+
+370
+00:14:03,520 --> 00:14:05,150
+Sub agent itu adalah Claude tambahan
+
+371
+00:14:05,180 --> 00:14:06,870
+yang dikasih satu tugas khusus.
+
+372
+00:14:06,900 --> 00:14:09,530
+Satu sub agent itu jadi pelanggan ideal kamu.
+
+373
+00:14:09,560 --> 00:14:11,250
+Satu jadi orang yang skeptis.
+
+374
+00:14:11,280 --> 00:14:13,610
+Satu jadi pesaing dan satu lagi jadi orang
+
+375
+00:14:13,640 --> 00:14:15,210
+yang sama sekali bukan pelanggan kamu
+
+376
+00:14:15,240 --> 00:14:16,470
+dan yang terakhir ini penting
+
+377
+00:14:16,500 --> 00:14:18,510
+karena dia bisa nangkep hal yang kelewat
+
+378
+00:14:18,540 --> 00:14:21,130
+sama orang di lingkaran kamu trik ke 25
+
+379
+00:14:21,160 --> 00:14:23,770
+buat aplikasi yang kamu bikin cepat-cepat pakai AI
+
+380
+00:14:23,800 --> 00:14:26,290
+jangan tanya Claude ini udah aman apa belum
+
+381
+00:14:26,320 --> 00:14:28,550
+tapi suruh dia coba ngebobol aplikasinya
+
+382
+00:14:28,580 --> 00:14:31,040
+bikin 3 sub agent yang login sebagai user
+
+383
+00:14:31,070 --> 00:14:33,230
+a, user B, dan admin terus suruh
+
+384
+00:14:33,260 --> 00:14:35,220
+mereka nyoba hal kayak baca data user
+
+385
+00:14:35,250 --> 00:14:36,410
+b pakai akun user
+
+386
+00:14:36,440 --> 00:14:38,790
+a, minta bukti buat tiap celah yang ketemu
+
+387
+00:14:38,820 --> 00:14:41,990
+terus benerin semuanya sekaligus trik ke 26 satu prompt
+
+388
+00:14:42,020 --> 00:14:44,450
+yang lagi rame dibagiin para developer prompt-nya
+
+389
+00:14:44,480 --> 00:14:46,190
+itu begini cari semua state machine
+
+390
+00:14:46,220 --> 00:14:48,250
+tersembunyi di aplikasi gua terus perbaiki
+
+391
+00:14:48,280 --> 00:14:50,510
+buat pengguna developer dan agent AI
+
+392
+00:14:50,540 --> 00:14:52,590
+tanpa merusak apa pun state machine
+
+393
+00:14:52,620 --> 00:14:55,670
+itu adalah semua kondisi yang bisa dialami
+
+394
+00:14:55,700 --> 00:14:58,710
+di aplikasi kamu misalnya aplikasi lagi loading
+
+395
+00:14:58,740 --> 00:15:00,610
+atau pembeliannya lagi setengah jalan
+
+396
+00:15:00,640 --> 00:15:02,070
+di halaman pembayaran
+
+397
+00:15:02,100 --> 00:15:04,790
+banyak bug atau kesalahan di aplikasi muncul
+
+398
+00:15:04,820 --> 00:15:06,510
+di kondisi yang nggak pernah kita
+
+399
+00:15:06,540 --> 00:15:08,670
+rencanakan prompt ini bantu menemukan
+
+400
+00:15:08,700 --> 00:15:11,560
+masalah-masalah seperti itu trik ke-27
+
+401
+00:15:11,700 --> 00:15:12,870
+untuk nutup celah
+
+402
+00:15:12,900 --> 00:15:15,810
+satu dari 10 di auto-mode tadi prinsipnya
+
+403
+00:15:15,840 --> 00:15:17,910
+seperti ini teman-teman kalau AI bisa
+
+404
+00:15:17,940 --> 00:15:20,290
+nyentuh sesuatu anggap aja suatu saat
+
+405
+00:15:20,320 --> 00:15:21,870
+dia bakal nyentuh lah ya kamu nggak
+
+406
+00:15:21,900 --> 00:15:24,050
+bakal ngasih tahu kartu kredit beneran
+
+407
+00:15:24,080 --> 00:15:26,730
+ke karyawan kamu terus bilang ini kartu beneran
+
+408
+00:15:26,760 --> 00:15:28,190
+tapi jangan dipakai ya
+
+409
+00:15:28,220 --> 00:15:30,370
+nah kan konyol ya seperti itu ya kamu
+
+410
+00:15:30,400 --> 00:15:32,030
+pasti nggak ngasih kartunya sama sekali
+
+411
+00:15:32,060 --> 00:15:33,950
+Claude juga harus diperlakukan seperti itu
+
+412
+00:15:33,980 --> 00:15:37,070
+pakai deny rules di pengaturan yaitu daftar perintah
+
+413
+00:15:37,100 --> 00:15:38,990
+yang dilarang kamu juga bisa pakai
+
+414
+00:15:39,020 --> 00:15:41,510
+API key yang aksesnya dibatasi
+
+415
+00:15:41,540 --> 00:15:43,290
+API key itu adalah kunci akses Claude
+
+416
+00:15:43,320 --> 00:15:44,970
+ke aplikasi lain misalnya kuncinya
+
+417
+00:15:45,000 --> 00:15:47,310
+cuma bikin draft email tapi nggak ngirim
+
+418
+00:15:47,340 --> 00:15:50,770
+atau suruh Claude ngarsip file bukan menghapus
+
+419
+00:15:50,800 --> 00:15:52,250
+oke teman-teman, kita masuk
+
+420
+00:15:52,280 --> 00:15:55,450
+ke trik 28 soal skill nah, skill itu sebenarnya
+
+421
+00:15:55,480 --> 00:15:57,010
+cuma prompt ya teman-teman ya sebelum
+
+422
+00:15:57,040 --> 00:15:59,310
+kamu install skill sembarangan dari internet
+
+423
+00:15:59,340 --> 00:16:01,590
+atau dari GitHub suruh Claude baca dulu
+
+424
+00:16:01,620 --> 00:16:04,250
+isinya minta dia nandain instruksi tersembunyi
+
+425
+00:16:04,280 --> 00:16:06,470
+atau link ke alamat lain yang mencurigakan
+
+426
+00:16:06,500 --> 00:16:09,350
+kalau perlu, suruh dia bikin ulang versi yang lebih bersih
+
+427
+00:16:09,380 --> 00:16:11,830
+skill terbaik justru datang dari kerjaan nyata
+
+428
+00:16:11,860 --> 00:16:14,610
+kamu sendiri kerjain satu tugas sampai berhasil
+
+429
+00:16:14,640 --> 00:16:16,310
+terus bilang jadikan ini skill
+
+430
+00:16:16,340 --> 00:16:18,890
+terus kita masuk trik ke 29 ya.
+
+431
+00:16:18,920 --> 00:16:21,430
+Audit setup kamu 3 bulan sekali.
+
+432
+00:16:21,460 --> 00:16:24,210
+Salin dulu seluruh setup kamu ke tempat yang aman.
+
+433
+00:16:24,240 --> 00:16:25,970
+Terus suruh Claude baca dokumentasi
+
+434
+00:16:26,000 --> 00:16:28,050
+Claude Code dan semua isi folder kamu.
+
+435
+00:16:28,080 --> 00:16:29,790
+Lalu minta laporan auditnya.
+
+436
+00:16:29,820 --> 00:16:30,750
+Kalau kamu punya Codex
+
+437
+00:16:30,780 --> 00:16:32,430
+suruh dia melakukan hal yang sama.
+
+438
+00:16:32,460 --> 00:16:35,310
+Alasannya, model dan fitur Claude Code terus berubah.
+
+439
+00:16:35,340 --> 00:16:38,630
+3 bulan sekali, pastikan semua aturan kamu itu masih perlu
+
+440
+00:16:38,660 --> 00:16:40,790
+dan nggak ada yang ngebuang-buang token.
+
+441
+00:16:40,820 --> 00:16:41,610
+Nah sekarang kita masuk
+
+442
+00:16:41,640 --> 00:16:43,230
+ke level terakhir yaitu level keempat.
+
+443
+00:16:43,260 --> 00:16:45,430
+Kalau Claude udah bisa ngebuktikan
+
+444
+00:16:45,460 --> 00:16:46,870
+cara kerjanya sendiri
+
+445
+00:16:46,900 --> 00:16:48,890
+kamu bisa jalanin banyak Claude sekaligus
+
+446
+00:16:48,920 --> 00:16:50,930
+begini cara kerja engineer di Anthropic
+
+447
+00:16:50,960 --> 00:16:53,010
+sekarang kerjaan mereka itu lebih mirip manajer
+
+448
+00:16:53,040 --> 00:16:55,470
+yang ngatur banyak sesi Claude sekaligus sesi
+
+449
+00:16:55,500 --> 00:16:57,550
+itu adalah jendela percakapan sama Claude
+
+450
+00:16:57,580 --> 00:17:00,050
+Anthropic cerita, perubahan kode yang mereka
+
+451
+00:17:00,080 --> 00:17:03,420
+gabungin tiap hari naik dari sekitar 2.500
+
+452
+00:17:03,460 --> 00:17:06,110
+di bulan Mei jadi lebih dari 30.000
+
+453
+00:17:06,140 --> 00:17:09,710
+di bulan September trik 30, bikin satu folder induk
+
+454
+00:17:09,740 --> 00:17:11,990
+untuk semuanya skill, pengaturan
+
+455
+00:17:12,020 --> 00:17:14,410
+catatan bisnis, dan semua project kamu taruh
+
+456
+00:17:14,440 --> 00:17:16,470
+di dalam satu folder Claude selalu
+
+457
+00:17:16,500 --> 00:17:18,830
+bisa akses semua itu dari satu tempat
+
+458
+00:17:18,860 --> 00:17:21,190
+dan kamu bisa cukup nyimpan satu folder
+
+459
+00:17:21,220 --> 00:17:23,830
+itu ke GitHub GitHub itu adalah tempat nyimpan
+
+460
+00:17:23,860 --> 00:17:25,870
+kode secara online ya teman-teman ya lengkap
+
+461
+00:17:25,900 --> 00:17:28,390
+sama riwayat perubahannya pengecualiannya
+
+462
+00:17:28,420 --> 00:17:30,450
+project klien project klien sebaiknya
+
+463
+00:17:30,480 --> 00:17:32,950
+dipisah biar tetap rapi dan rahasia
+
+464
+00:17:32,980 --> 00:17:35,170
+trik ke 31 adalah soal prompt cache ya
+
+465
+00:17:35,200 --> 00:17:36,770
+teman-teman tiap kamu kirim pesan
+
+466
+00:17:36,800 --> 00:17:38,450
+Claude sebenarnya ngebaca ulang seluruh
+
+467
+00:17:38,480 --> 00:17:40,710
+percakapan yang bikin proses ini murah
+
+468
+00:17:40,740 --> 00:17:42,950
+adalah cache-nya yaitu ingatan sementara
+
+469
+00:17:42,980 --> 00:17:45,430
+biar percakapannya nggak diproses dari nol
+
+470
+00:17:45,460 --> 00:17:47,870
+kalau kamu pakai paket langganan cache ini
+
+471
+00:17:47,900 --> 00:17:49,970
+bertahan sekitar satu jam selama pemakaian kamu
+
+472
+00:17:50,000 --> 00:17:52,490
+itu masih dalam kuota paket lewat dari itu pesan
+
+473
+00:17:52,520 --> 00:17:55,130
+berikutnya bikin seluruh percakapan diproses ulang
+
+474
+00:17:55,160 --> 00:17:56,970
+di percakapan yang panjang selisih
+
+475
+00:17:57,000 --> 00:17:58,650
+biayanya itu bisa jauh banget
+
+476
+00:17:58,680 --> 00:18:00,070
+contohnya nih kalau dihitung
+
+477
+00:18:00,100 --> 00:18:02,130
+pakai harga bayar per pemakaian satu
+
+478
+00:18:02,160 --> 00:18:05,030
+percakapan panjang bisa kena sekitar 3,5 dolar
+
+479
+00:18:05,060 --> 00:18:07,680
+kalau diproses ulang dari 0 nah kalau cache-nya
+
+480
+00:18:07,710 --> 00:18:10,530
+masih ada biayanya cuma sekitar 8 sen
+
+481
+00:18:10,560 --> 00:18:12,330
+jadi jangan biarin percakapan
+
+482
+00:18:12,360 --> 00:18:14,270
+penting kamu kelamaan nganggur
+
+483
+00:18:14,300 --> 00:18:17,770
+trik ke 32 adalah pakai mod mod itu tambahan
+
+484
+00:18:17,800 --> 00:18:19,570
+yang mengubah tampilan dan perilaku
+
+485
+00:18:19,600 --> 00:18:21,730
+Claude Code kamu bisa meminta Claude bikin mod
+
+486
+00:18:21,760 --> 00:18:24,570
+buat kamu dan mod-nya bisa ngapain aja
+
+487
+00:18:24,600 --> 00:18:27,330
+misalnya nih mod yang menjaga cache pemakaian
+
+488
+00:18:27,360 --> 00:18:29,750
+panjang kamu itu biar gak hilang sekaligus
+
+489
+00:18:29,780 --> 00:18:31,510
+buat nunjukin sisa waktu cache-nya
+
+490
+00:18:31,540 --> 00:18:34,710
+kamu ya nah trik ke 33 serah terima sesi
+
+491
+00:18:34,740 --> 00:18:36,870
+kalau percakapan udah mulai panjang suruh
+
+492
+00:18:36,900 --> 00:18:39,410
+Claude nulis catatan serah terima isinya apa
+
+493
+00:18:39,440 --> 00:18:41,690
+yang udah dikerjakan apa yang udah diputuskan
+
+494
+00:18:41,720 --> 00:18:43,350
+dan apa langkah berikutnya
+
+495
+00:18:43,380 --> 00:18:45,390
+terus buka sesi baru dan kirim catatan
+
+496
+00:18:45,420 --> 00:18:47,850
+itu sebagai pesan pertama nah sesi baru ini
+
+497
+00:18:47,880 --> 00:18:49,310
+cuma dapat kesimpulannya
+
+498
+00:18:49,340 --> 00:18:51,450
+tanpa semua percobaan yang gagal
+
+499
+00:18:51,480 --> 00:18:53,870
+jadi dia langsung tahu harus lanjut dari mana
+
+500
+00:18:53,900 --> 00:18:55,570
+mungkin kamu nanya, kenapa kok harus serah
+
+501
+00:18:55,600 --> 00:18:58,050
+terima padahal tadi batas auto-compact udah
+
+502
+00:18:58,080 --> 00:19:00,650
+diturunin bedanya ada di cara kerja kamu
+
+503
+00:19:00,680 --> 00:19:01,970
+auto-compact itu cocok
+
+504
+00:19:02,000 --> 00:19:04,090
+buat tugas panjang yang kamu tinggal
+
+505
+00:19:04,120 --> 00:19:06,190
+nah, serah terima itu cocok buat waktu
+
+506
+00:19:06,220 --> 00:19:08,670
+kamu sendiri yang nyetir tiap prompt nah
+
+507
+00:19:08,700 --> 00:19:11,170
+sekarang kita masuk trik ke 34 jalanin sesi
+
+508
+00:19:11,200 --> 00:19:13,730
+di latar belakang perintah /background bikin
+
+509
+00:19:13,760 --> 00:19:16,050
+sesi tetap kerja sementara terminal kamu
+
+510
+00:19:16,080 --> 00:19:18,490
+bisa dipakai buat hal yang lain terminal
+
+511
+00:19:18,520 --> 00:19:20,530
+itu adalah jendela tempat kamu ngetik perintah
+
+512
+00:19:20,560 --> 00:19:23,330
+terus ada tampilan agent view yang dibuka
+
+513
+00:19:23,360 --> 00:19:25,610
+pakai perintah Claude agents tampilan
+
+514
+00:19:25,640 --> 00:19:27,990
+ini nunjukin semua sesi yang lagi jalan
+
+515
+00:19:28,020 --> 00:19:30,450
+yang lagi nunggu kamu dan yang udah selesai
+
+516
+00:19:30,480 --> 00:19:33,010
+ada juga /fork yang bikin cabang percakapan
+
+517
+00:19:33,040 --> 00:19:35,090
+dengan salinan kodenya sendiri jadi dua
+
+518
+00:19:35,120 --> 00:19:37,170
+sesi nggak saling numpuk kerjaan sekarang
+
+519
+00:19:37,200 --> 00:19:39,890
+sesi-sesi ini juga bisa saling kirim pesan
+
+520
+00:19:39,920 --> 00:19:41,390
+kalau satu sesi ngubah sesuatu
+
+521
+00:19:41,420 --> 00:19:44,130
+yang dibutuhkan sesi lain, nah trik ke 35
+
+522
+00:19:44,160 --> 00:19:47,570
+adalah pakai /goal kamu tentuin garis finishnya
+
+523
+00:19:47,600 --> 00:19:49,990
+misalkan semua tes lolos dan buildnya
+
+524
+00:19:50,020 --> 00:19:51,770
+bersih Claude bakal terus kerja
+
+525
+00:19:51,800 --> 00:19:54,010
+sampai syarat itu terpenuhi, tiap putaran
+
+526
+00:19:54,040 --> 00:19:56,010
+dan model terpisah yang ngecek syaratnya
+
+527
+00:19:56,040 --> 00:19:58,330
+udah kecapai atau belum, trik ke 36
+
+528
+00:19:58,360 --> 00:20:02,041
+adalah pecah kerjaan besar atau tulis kata
+
+529
+00:20:02,071 --> 00:20:05,070
+ultracode di prompt kamu atau minta Claude
+
+530
+00:20:05,100 --> 00:20:07,490
+pakai workflow Claude bakal jalanin puluhan
+
+531
+00:20:07,520 --> 00:20:09,310
+sampai ratusan agent di latar belakang
+
+532
+00:20:09,340 --> 00:20:11,170
+misalnya kamu mau bikin motion graphic
+
+533
+00:20:11,200 --> 00:20:13,890
+buat video 20 menit pecah videonya jadi potongan
+
+534
+00:20:13,920 --> 00:20:16,490
+satu menit terus jalanin 20 agent sekaligus
+
+535
+00:20:16,520 --> 00:20:18,250
+cara ini bikin kerjaan lebih cepat
+
+536
+00:20:18,280 --> 00:20:20,230
+dan kualitasnya juga lebih bagus
+
+537
+00:20:20,260 --> 00:20:24,370
+trik ke 37 adalah pakai /advisor kerjaan sehari-hari
+
+538
+00:20:24,400 --> 00:20:28,490
+tetap pakai model biasa kamu terus ketik /advisor Fable.
+
+539
+00:20:28,520 --> 00:20:31,250
+Fable itu adalah model Claude yang paling pintar sekarang.
+
+540
+00:20:31,280 --> 00:20:33,930
+Claude bakal minta pendapat Fable di momen penting.
+
+541
+00:20:33,960 --> 00:20:35,870
+Misalnya sebelum milih rencana
+
+542
+00:20:35,900 --> 00:20:37,910
+waktu error yang sama terus muncul
+
+543
+00:20:37,940 --> 00:20:40,370
+dan sebelum dia bilang kerjaan selesai.
+
+544
+00:20:40,400 --> 00:20:43,290
+Claude sendiri itu yang mutusin kapan perlu nanya.
+
+545
+00:20:43,320 --> 00:20:45,010
+Kamu dapat penilaian model terbaik
+
+546
+00:20:45,040 --> 00:20:47,930
+tanpa harus bayar model itu di tiap pesan.
+
+547
+00:20:47,960 --> 00:20:49,490
+Fitur ini jujur masih eksperimen
+
+548
+00:20:49,520 --> 00:20:51,790
+ya belum tentu ada di semua akun
+
+549
+00:20:51,820 --> 00:20:54,750
+dan mungkin bisa nambah biaya ya trik ke 38
+
+550
+00:20:54,780 --> 00:20:56,730
+kebalikan dari trik tadi ini prompt
+
+551
+00:20:56,760 --> 00:20:59,010
+yang bisa kamu pakai bareng Fable
+
+552
+00:20:59,040 --> 00:21:01,210
+jadi ini contoh promptnya ya kamu manajer proyek
+
+553
+00:21:01,240 --> 00:21:04,010
+ini jangan bikin, jangan nulis code, jangan riset
+
+554
+00:21:04,040 --> 00:21:06,810
+dan jangan ngerjain apa pun sendiri tugas kamu
+
+555
+00:21:06,840 --> 00:21:08,970
+itu cuma ngatur kamu bikin rencana
+
+556
+00:21:09,000 --> 00:21:11,430
+jalanin sub agent, nentuin strategi
+
+557
+00:21:11,460 --> 00:21:13,110
+terus baca hasil kerja mereka
+
+558
+00:21:13,140 --> 00:21:14,670
+dan bantu nge-check tracknya nah
+
+559
+00:21:14,700 --> 00:21:16,670
+dengan begini tiap sub agent dapat
+
+560
+00:21:16,700 --> 00:21:19,150
+tugasnya masing-masing sub agent nya bisa
+
+561
+00:21:19,180 --> 00:21:21,030
+pakai model yang lebih murah dari Fable
+
+562
+00:21:21,060 --> 00:21:24,010
+misalnya Sonnet ataupun Opus nah percakapan
+
+563
+00:21:24,040 --> 00:21:27,110
+utamanya tetap bersih kamu dapat kepintaran Fable
+
+564
+00:21:27,140 --> 00:21:29,650
+tapi kuota Fable kamu hampir enggak terpakai
+
+565
+00:21:29,680 --> 00:21:32,110
+kita masuk ke trik 39 ya
+
+566
+00:21:32,140 --> 00:21:34,730
+pakai Claude Code Projects fitur ini versi resmi
+
+567
+00:21:34,760 --> 00:21:37,930
+dari cara kerja manajer tadi statusnya masih beta
+
+568
+00:21:37,960 --> 00:21:40,930
+di Pro, Max, Ultra, dan Team dan satu lagi
+
+569
+00:21:40,960 --> 00:21:43,350
+itu yang Enterprise nah, buat paket pribadi
+
+570
+00:21:43,380 --> 00:21:45,470
+aksesnya masih dibuka bertahap kamu
+
+571
+00:21:45,500 --> 00:21:47,710
+cukup mengobrol di satu percakapan utama
+
+572
+00:21:47,740 --> 00:21:49,810
+terus Claude mecah kerjaannya
+
+573
+00:21:49,840 --> 00:21:51,230
+jadi beberapa thread thread
+
+574
+00:21:51,260 --> 00:21:53,430
+itu cabang percakapan yang ngerjain
+
+575
+00:21:53,460 --> 00:21:54,510
+satu bagian tugas
+
+576
+00:21:54,540 --> 00:21:56,580
+kalau kamu buka di claude.ai/code
+
+577
+00:21:56,620 --> 00:21:59,290
+atau di aplikasi desktop Claude kamu bisa lihat thread
+
+578
+00:21:59,320 --> 00:22:01,970
+itu kebuka di bawah percakapan utama
+
+579
+00:22:02,000 --> 00:22:04,390
+jadi kalau kamu pusing ngurus 20 versi sesi
+
+580
+00:22:04,420 --> 00:22:06,550
+sekaligus mungkin kamu cukup jalanin 2
+
+581
+00:22:06,580 --> 00:22:09,430
+atau 3 sesi biar sesi-sesi itu yang ngebagi
+
+582
+00:22:09,460 --> 00:22:11,550
+kerjaannya ke thread di bawahnya
+
+583
+00:22:11,580 --> 00:22:13,950
+oke teman-teman jadi itu tadi 39 trik
+
+584
+00:22:13,980 --> 00:22:16,760
+Claude Code dari level 1 sampai level 4.
+
+585
+00:22:16,790 --> 00:22:19,190
+Pertama, kamu rapikan setup kamu kedua
+
+586
+00:22:19,220 --> 00:22:21,810
+perbaiki cara kamu ngomong ke Claude kemudian ketiga
+
+587
+00:22:21,840 --> 00:22:23,850
+perlakukan Claude kayak karyawan baru
+
+588
+00:22:23,880 --> 00:22:26,830
+terus keempat, jalanin banyak Claude sekaligus
+
+589
+00:22:26,860 --> 00:22:28,230
+kamu nggak perlu pasang semuanya
+
+590
+00:22:28,260 --> 00:22:31,190
+hari ini mulai aja dari 3 trik di level 1 bisa
+
+591
+00:22:31,220 --> 00:22:32,930
+kalau ada trik yang bikin kamu bingung
+
+592
+00:22:32,960 --> 00:22:36,690
+ingat trik ke-11 suruh Claude yang jelasin dan pasangin
+
+593
+00:22:36,720 --> 00:22:38,330
+terus tulis di kolom komentar
+
+594
+00:22:38,360 --> 00:22:40,070
+trik nomor berapa yang paling kepakai
+
+595
+00:22:40,100 --> 00:22:42,370
+buat kerjaan kamu kalau video ini bermanfaat
+
+596
+00:22:42,400 --> 00:22:44,730
+kasih like dan subscribe biar video berikutnya
+
+597
+00:22:44,760 --> 00:22:47,340
+sampai ke kamu sampai jumpa di video berikutnya

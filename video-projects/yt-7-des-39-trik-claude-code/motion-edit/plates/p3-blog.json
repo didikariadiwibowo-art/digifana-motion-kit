@@ -1,0 +1,78 @@
+{
+ "url": "https://claude.com/blog/reducing-cost-and-improving-performance-with-claude-platform",
+ "title": "Reducing cost and improving performance with Claude Platform | Claude by Anthropic",
+ "w": 1280,
+ "h": 900,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "Running /claude-api prompt-audit removed the anti-patterns, decreasing costs by an additional 9%": [
+   [
+    357.7,
+    380.3,
+    80.7,
+    25
+   ],
+   [
+    438.4,
+    380.4,
+    271.8,
+    26.8
+   ],
+   [
+    445.7,
+    382.3,
+    257.3,
+    23
+   ],
+   [
+    710.2,
+    380.3,
+    169.4,
+    25
+   ],
+   [
+    357.7,
+    412.1,
+    433.5,
+    25
+   ]
+  ],
+  "decreasing costs by an additional 9%": [
+   [
+    446.9,
+    412.1,
+    344.3,
+    25
+   ]
+  ],
+  "Accuracy rose by around 2 percentage points": [
+   [
+    515.3,
+    475.6,
+    358.4,
+    25
+   ],
+   [
+    357.7,
+    507.4,
+    58.9,
+    25
+   ]
+  ],
+  "The migration from Opus 4.8 to Opus 5.5 reduces cost by around 18%": [
+   [
+    357.7,
+    94.4,
+    524.9,
+    25
+   ],
+   [
+    357.7,
+    126.2,
+    108.4,
+    25
+   ]
+  ]
+ }
+}

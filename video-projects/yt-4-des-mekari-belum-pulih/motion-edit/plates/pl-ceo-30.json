@@ -1,0 +1,40 @@
+{
+ "url": "https://mekari.com/announcement/",
+ "title": "Announcement",
+ "marks": {
+  "Kami telah memasuki tahap pemulihan layanan secara bertahap": [
+   [
+    621,
+    430,
+    480.421875,
+    20
+   ]
+  ],
+  "Mekari Talenta, Mekari Qontak, Mekari Sign, Mekari Jurnal, dan Mekari POS": [
+   [
+    1232.15625,
+    430,
+    51.03125,
+    20
+   ],
+   [
+    621,
+    454,
+    512.671875,
+    20
+   ]
+  ],
+  "25 November 2026": [
+   [
+    996.21875,
+    390,
+    145.515625,
+    20
+   ]
+  ]
+ },
+ "w": 1920,
+ "h": 1080,
+ "dpr": 2,
+ "full": false
+}

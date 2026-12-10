@@ -1,0 +1,89 @@
+Kamu udah pakai Claude Code tiap hari, tapi hasilnya kadang bagus, kadang ngaco? Bisa jadi masalahnya bukan di Claude-nya, tapi di setup kamu yang masih pakai saran lama buat model AI versi sebelumnya.
+
+Di video ini saya kasih 39 trik Claude Code yang bisa kamu pakai hari ini juga. Triknya saya bagi jadi empat level: rapikan setup kamu, perbaiki cara kamu ngomong ke Claude, perlakukan Claude kayak karyawan baru, sampai jalanin banyak Claude sekaligus kayak cara kerja tim di Anthropic. Semua klaim dan angka di video udah saya cek ke dokumentasi resmi Anthropic dan sumber aslinya, link-nya ada di bawah.
+
+⏱️ Chapter
+0:00 Pembuka: setup kamu masih pakai saran lama?
+0:59 Level 1: Rapikan setup kamu · Trik 1: Pakai auto mode
+1:59 Trik 2: Atur effort
+2:30 Trik 3: Awas context rot
+3:36 Trik 4: Atur batas auto compact
+4:17 Trik 5: Cara nulis larangan
+4:55 Trik 6: Satu kalimat, efeknya besar
+5:45 Trik 7: Audit instruksi yang basi
+6:07 Trik 8: CLAUDE.md = peta arah
+6:37 Trik 9: Kasih sumber data yang bagus
+7:01 Trik 10: Simpan riwayat percakapan
+7:26 Level 2: Cara kamu ngomong ke Claude · Trik 11: Belajar dari dokumentasi
+7:49 Trik 12: Tanya sampai 95% yakin
+8:19 Trik 13: Minta beberapa rencana
+8:38 Trik 14: Be ambitious
+9:14 Trik 15: Kalimat pemilik kode
+9:55 Trik 16: Kenapa gak ketemu?
+10:23 Trik 17: Suruh dia kerjain sendiri
+10:47 Trik 18: Pakai artifact
+11:14 Level 3: Kelola Claude kayak karyawan baru · Trik 19: Brief kayak ke karyawan baru
+11:50 Trik 20: Suruh dia buktiin hasilnya
+12:16 Trik 21: Cara ngecek yang gak bisa dibaca
+12:38 Trik 22: Pakai /code-review
+13:22 Trik 23: Pakai /ship
+13:56 Trik 24: Bikin panel penilai
+14:20 Trik 25: Suruh dia ngebobol
+14:40 Trik 26: Prompt state machine
+15:10 Trik 27: Batasi aksesnya
+15:51 Trik 28: Cek skill sebelum install
+16:16 Trik 29: Audit setup 3 bulan sekali
+16:40 Level 4: Jalanin banyak Claude sekaligus · Trik 30: Satu folder induk
+17:32 Trik 31: Jaga prompt cache
+18:14 Trik 32: Pakai mod
+18:32 Trik 33: Serah terima sesi
+19:08 Trik 34: Sesi di latar belakang
+19:42 Trik 35: Pakai /goal
+19:57 Trik 36: Pecah kerjaan besar
+20:20 Trik 37: Pakai /advisor
+20:53 Trik 38: Fable jadi manajer
+21:29 Trik 39: Claude Code Projects
+22:11 Penutup: mulai dari mana?
+
+⌨️ Kalimat perintah siap copy
+
+Biar Claude gak ngikutin instruksi yang udah basi (trik 6, taruh di CLAUDE.md global kamu)
+Kalau dokumentasi dan kode yang ada bertentangan, ikuti kebiasaan di kode yang ada. Terus, sebutin tiap perbedaan yang kamu temuin di jawaban akhir.
+
+Biar Claude nanya dulu sebelum mulai kerja (trik 12, taruh di akhir prompt kamu)
+Tanya saya terus sampai kamu 95% yakin paham maksud saya.
+
+Biar Claude nemuin bug di kondisi yang gak pernah kamu rencanain (trik 26)
+Cari semua state machine tersembunyi di aplikasi saya, terus perbaiki buat pengguna, developer, dan agen AI, tanpa ngerusak apa pun.
+
+Biar Fable cuma jadi manajer dan kuotanya awet (trik 38)
+Kamu manajer project ini. Jangan bikin, jangan nulis kode, jangan riset, dan jangan ngerjain apa pun sendiri. Tugas kamu cuma ngatur. Kamu bikin rencana, jalanin sub agent, nentuin strategi, terus baca hasil kerja mereka dan bantu ngeceknya.
+
+📚 Sumber (semuanya dicek 6–8 Desember 2026)
+Auto mode jadi mode bawaan, angka uji 89% (trik 1): https://claude.com/blog/auto-mode-default-in-claude-code
+Effort dan batas auto compact (trik 2 dan 4): https://code.claude.com/docs/en/model-config
+Context rot, uji Boolean AI (trik 3): https://www.boolean.ai/blog/context-rot-quantified
+Cara nulis larangan, NEVER dan IMPORTANT (trik 5): https://code.claude.com/docs/en/best-practices
+Penelitian file instruksi basi vs kode, 40 project (trik 6): https://arxiv.org/abs/2610.30571
+Audit prompt, biaya turun sekitar 9% (trik 7): https://claude.com/blog/reducing-cost-and-improving-performance-with-claude-platform
+cleanupPeriodDays, riwayat percakapan (trik 10): https://code.claude.com/docs/en/settings-reference
+Skill Grill Me dan Grill With Docs (trik 12): https://github.com/mattpocock/skills
+Kalimat owner/maintainer dari panduan prompt Fable 5.2 (trik 15): https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2
+Artifact di Claude Code (trik 18): https://code.claude.com/docs/en/artifacts
+Plugin Codex /codex:review (trik 22): https://github.com/openai/codex-plugin-cc
+/ship (trik 23): https://code.claude.com/docs/en/ship-command
+Prompt state machine (trik 26): https://x.com/kentcdodds/status/2119812466037428392
+Perubahan kode di Anthropic, 2.500 jadi lebih dari 30.000 per hari (level 4): https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-builds-its-own
+Prompt cache (trik 31): https://code.claude.com/docs/en/prompt-caching
+Mod (trik 32): https://code.claude.com/docs/en/plugins/mods/overview
+/background, agent view, /fork (trik 34): https://code.claude.com/docs/en/agent-view
+/goal (trik 35): https://code.claude.com/docs/en/goal
+Workflow dan ultracode (trik 36): https://code.claude.com/docs/en/workflows
+/advisor (trik 37): https://code.claude.com/docs/en/advisor
+Claude Code Projects (trik 39): https://code.claude.com/docs/en/claude-projects
+
+Catatan: angka $3,5 vs 8 sen di trik 31 itu contoh hitungan, bukan tagihan resmi. Fitur /advisor masih eksperimen, dan sebagian fitur lain (auto mode, /goal, Claude Code Projects) bisa beda ketersediaannya tergantung paket kamu.
+
+💬 Dari 39 trik ini, trik nomor berapa yang paling kepakai buat kamu? Tulis nomornya di kolom komentar.
+
+Kalau video ini ngebantu, like dan subscribe ya, supaya video Claude Code berikutnya gak kelewat.

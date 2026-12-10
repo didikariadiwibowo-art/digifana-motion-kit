@@ -1,0 +1,214 @@
+{
+ "versi": "2026-12-03",
+ "catatan": "level_vs_vokal_db = puncak SFX relatif RMS median vokal. Rig yang pakai 'delta' (build.py) → terjemahin sesuai rumus rig masing-masing. Aturan Dika 13 Nov: SFX gak boleh nutup kata; tik/tink boleh rapat asal pelan.",
+ "tiruan": {
+  "beep-ui": {
+   "file": "tiruan/beep-ui.wav",
+   "durasi": 0.32,
+   "kategori": "ui",
+   "pakai": "status 'selesai' / render siap / centang hijau",
+   "level_vs_vokal_db": -14,
+   "acuan": "ref2 0,65–1,6 nada pelan"
+  },
+  "boom": {
+   "file": "tiruan/boom.wav",
+   "durasi": 0.9,
+   "kategori": "impact",
+   "pakai": "kata/strip/judul besar mendarat; maksimal 1–2 per video",
+   "level_vs_vokal_db": 3,
+   "acuan": "ref1 7,40 (+4 dB) · ref3 0,29"
+  },
+  "garis-cahaya": {
+   "file": "tiruan/garis-cahaya.wav",
+   "durasi": 0.32,
+   "kategori": "transisi",
+   "pakai": "light streak / pita cahaya nyapu frame",
+   "level_vs_vokal_db": -5,
+   "acuan": "ref3 1,23 · 4,70"
+  },
+  "glitch-negatif": {
+   "file": "tiruan/glitch-negatif.wav",
+   "durasi": 0.18,
+   "kategori": "transisi",
+   "pakai": "flash negatif / RGB split 3–4 frame di titik cut",
+   "level_vs_vokal_db": -4,
+   "acuan": "ref3 0,0 · 7,27"
+  },
+  "kartu-mendarat": {
+   "file": "tiruan/kartu-mendarat.wav",
+   "durasi": 0.14,
+   "kategori": "ui",
+   "pakai": "kartu/foto/lower-third berhenti di tempatnya",
+   "level_vs_vokal_db": -10,
+   "acuan": "ref2 0,4–0,7"
+  },
+  "kata-hentak": {
+   "file": "tiruan/kata-hentak.wav",
+   "durasi": 0.3,
+   "kategori": "impact",
+   "pakai": "kata kunci raksasa muncul (kinetic type); lebih ringan dari boom",
+   "level_vs_vokal_db": -2,
+   "acuan": "ref3 kata raksasa"
+  },
+  "ketik-rentetan": {
+   "file": "tiruan/ketik-rentetan.wav",
+   "durasi": 1.3,
+   "kategori": "ui",
+   "pakai": "teks ngetik di kolom search / terminal (±14 huruf)",
+   "level_vs_vokal_db": -8,
+   "acuan": "ref1 4,95–5,98 (−2 dB termasuk sweep)"
+  },
+  "ketik-satu": {
+   "file": "tiruan/ketik-satu.wav",
+   "durasi": 0.05,
+   "kategori": "ui",
+   "pakai": "satu ketukan keyboard",
+   "level_vs_vokal_db": -12,
+   "acuan": "satu huruf"
+  },
+  "kilat-siluet": {
+   "file": "tiruan/kilat-siluet.wav",
+   "durasi": 0.85,
+   "kategori": "aksen",
+   "pakai": "flash putih di siluet orang / layar berkedip",
+   "level_vs_vokal_db": -6,
+   "acuan": "ref2 0,07 · 0,27"
+  },
+  "ledakan-halftone": {
+   "file": "tiruan/ledakan-halftone.wav",
+   "durasi": 0.75,
+   "kategori": "transisi",
+   "pakai": "ring titik halftone / burst partikel saat elemen baru masuk",
+   "level_vs_vokal_db": -6,
+   "acuan": "ref3 1,40 · 5,13"
+  },
+  "piksel-blip": {
+   "file": "tiruan/piksel-blip.wav",
+   "durasi": 0.05,
+   "kategori": "aksen",
+   "pakai": "satu kotak piksel nongol",
+   "level_vs_vokal_db": -14,
+   "acuan": "ref3 kotak piksel"
+  },
+  "piksel-blip-rendah": {
+   "file": "tiruan/piksel-blip-rendah.wav",
+   "durasi": 0.05,
+   "kategori": "aksen",
+   "pakai": "kotak piksel hilang / variasi",
+   "level_vs_vokal_db": -14,
+   "acuan": "ref3"
+  },
+  "piksel-taburan": {
+   "file": "tiruan/piksel-taburan.wav",
+   "durasi": 0.6,
+   "kategori": "aksen",
+   "pakai": "beberapa kotak piksel kedip beruntun (pembuka/penutup kata)",
+   "level_vs_vokal_db": -12,
+   "acuan": "ref3 pembuka kata"
+  },
+  "ping-orb": {
+   "file": "tiruan/ping-orb.wav",
+   "durasi": 1.1,
+   "kategori": "aksen",
+   "pakai": "kursor/orb mengklik, riak lingkaran, notifikasi",
+   "level_vs_vokal_db": -10,
+   "acuan": "ref2 5,2–5,6"
+  },
+  "pop": {
+   "file": "tiruan/pop.wav",
+   "durasi": 0.16,
+   "kategori": "ui",
+   "pakai": "kartu/ikon muncul dengan skala memantul (back.out)",
+   "level_vs_vokal_db": -9,
+   "acuan": "pengganti tink yang lebih empuk"
+  },
+  "pop-tinggi": {
+   "file": "tiruan/pop-tinggi.wav",
+   "durasi": 0.12,
+   "kategori": "ui",
+   "pakai": "ikon kecil (IG/TikTok/YouTube) muncul beruntun",
+   "level_vs_vokal_db": -10,
+   "acuan": "ikon kecil beruntun"
+  },
+  "riser-kilau": {
+   "file": "tiruan/riser-kilau.wav",
+   "durasi": 1.2,
+   "kategori": "transisi",
+   "pakai": "detik pertama video / sebelum reveal besar; ujungnya pas di cut",
+   "level_vs_vokal_db": 0,
+   "acuan": "ref1 0–1,19 (+2 dB puncak) · ref2 0–0,8"
+  },
+  "tik-ganda": {
+   "file": "tiruan/tik-ganda.wav",
+   "durasi": 0.2,
+   "kategori": "ui",
+   "pakai": "dua elemen nongol beruntun (ref1 2,25 + 2,36)",
+   "level_vs_vokal_db": -12,
+   "acuan": "ref1 2,25+2,36"
+  },
+  "tik-lembut": {
+   "file": "tiruan/tik-lembut.wav",
+   "durasi": 0.06,
+   "kategori": "ui",
+   "pakai": "kursor/klik halus, teks kecil",
+   "level_vs_vokal_db": -16,
+   "acuan": "kursor halus"
+  },
+  "tik-ui": {
+   "file": "tiruan/tik-ui.wav",
+   "durasi": 0.06,
+   "kategori": "ui",
+   "pakai": "elemen kecil nongol: ikon, chip, centang, pil",
+   "level_vs_vokal_db": -12,
+   "acuan": "ref1 2,25 · 3,72 · 7,20 · 8,66 (−8…−20 dB)"
+  },
+  "tik-ui-b": {
+   "file": "tiruan/tik-ui-b.wav",
+   "durasi": 0.06,
+   "kategori": "ui",
+   "pakai": "variasi tik biar gak monoton",
+   "level_vs_vokal_db": -12,
+   "acuan": "variasi"
+  },
+  "tink-kaca": {
+   "file": "tiruan/tink-kaca.wav",
+   "durasi": 0.09,
+   "kategori": "ui",
+   "pakai": "ikon/kartu nongol — bunyi khas ref1 (lebih 'mahal' dari pop)",
+   "level_vs_vokal_db": -9,
+   "acuan": "ref1 3,36 · 4,08 (−7…−9 dB)"
+  },
+  "tink-kaca-b": {
+   "file": "tiruan/tink-kaca-b.wav",
+   "durasi": 0.09,
+   "kategori": "ui",
+   "pakai": "variasi tink buat ikon beruntun",
+   "level_vs_vokal_db": -10,
+   "acuan": "ref1 8,6–9,1"
+  },
+  "whoosh-naik": {
+   "file": "tiruan/whoosh-naik.wav",
+   "durasi": 0.4,
+   "kategori": "transisi",
+   "pakai": "masuk ke cut keras / zoom-in; ujungnya = frame cut",
+   "level_vs_vokal_db": -3,
+   "acuan": "masuk cut keras"
+  },
+  "whoosh-turun": {
+   "file": "tiruan/whoosh-turun.wav",
+   "durasi": 0.45,
+   "kategori": "transisi",
+   "pakai": "elemen keluar / zoom-out / teks mengecil menjauh",
+   "level_vs_vokal_db": -4,
+   "acuan": "elemen keluar"
+  },
+  "whoosh-udara": {
+   "file": "tiruan/whoosh-udara.wav",
+   "durasi": 0.6,
+   "kategori": "transisi",
+   "pakai": "pindah scene / kamera geser; puncak di 55 % → taruh puncaknya di titik cut",
+   "level_vs_vokal_db": -3,
+   "acuan": "ref3 4,90 · ref1 4,95"
+  }
+ }
+}

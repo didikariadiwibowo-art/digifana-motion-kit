@@ -1,0 +1,59 @@
+{
+ "url": "https://code.claude.com/docs/en/workflows",
+ "title": "Orchestrate subagents at scale with dynamic workflows - Claude Code Docs",
+ "w": 672,
+ "h": 760,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "include the keyword ultracode in your prompt": [
+   [
+    157.2,
+    300.2,
+    155.9,
+    20
+   ],
+   [
+    313.2,
+    301.2,
+    92.4,
+    20
+   ],
+   [
+    321.2,
+    303.2,
+    76.4,
+    16
+   ],
+   [
+    405.5,
+    300.2,
+    113.6,
+    20
+   ]
+  ],
+  "Asking in your own words, for example": [
+   [
+    526.3,
+    300.2,
+    105.9,
+    20
+   ],
+   [
+    115.2,
+    328.2,
+    177.5,
+    20
+   ]
+  ],
+  "use a workflow": [
+   [
+    795.4,
+    183,
+    100.1,
+    18
+   ]
+  ]
+ },
+ "clipx": 248
+}

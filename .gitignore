@@ -1,0 +1,34 @@
+# Node / Python
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Rahasia
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Take mentah & hasil render (GB) — jangan masuk git
+RAW*.mp4
+*.mov
+*.mkv
+renders/
+comps/
+work/
+analysis/chunks/
+analysis/chunks-l3/
+analysis/rlog/
+analysis/*.wav
+analysis/*.log
+assets/matte/
+assets/media/
+assets/voice-clean.wav
+plates/*.png
+video-projects/*/final/*.mp4
+templates/**/out/
+
+# OS
+.DS_Store
+Thumbs.db

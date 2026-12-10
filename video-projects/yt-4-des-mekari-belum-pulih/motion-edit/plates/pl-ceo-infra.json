@@ -1,0 +1,40 @@
+{
+ "url": "https://mekari.com/announcement/",
+ "title": "Announcement",
+ "marks": {
+  "infrastruktur baru": [
+   [
+    946.625,
+    430,
+    131.84375,
+    20
+   ]
+  ],
+  "pakar keamanan siber independen": [
+   [
+    1202.359375,
+    454,
+    42.46875,
+    20
+   ],
+   [
+    621,
+    478,
+    213.1875,
+    20
+   ]
+  ],
+  "ahli forensik digital": [
+   [
+    695.78125,
+    614,
+    141.1875,
+    20
+   ]
+  ]
+ },
+ "w": 1920,
+ "h": 1080,
+ "dpr": 2,
+ "full": false
+}

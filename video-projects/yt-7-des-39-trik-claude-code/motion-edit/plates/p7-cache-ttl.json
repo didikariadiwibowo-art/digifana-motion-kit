@@ -1,0 +1,40 @@
+{
+ "url": "https://code.claude.com/docs/en/prompt-caching",
+ "title": "How Claude Code uses prompt caching - Claude Code Docs",
+ "w": 1280,
+ "h": 860,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "requests the one-hour TTL only on a Claude subscription within your plan": [
+   [
+    717.9,
+    199.9,
+    168,
+    20
+   ],
+   [
+    363.2,
+    227.9,
+    375.4,
+    20
+   ]
+  ],
+  "One hour": [
+   [
+    521.2,
+    429.9,
+    61.3,
+    18
+   ]
+  ],
+  "Five minutes": [
+   [
+    730.2,
+    429.9,
+    83.9,
+    18
+   ]
+  ]
+ }
+}

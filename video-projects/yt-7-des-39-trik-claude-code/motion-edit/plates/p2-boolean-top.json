@@ -1,0 +1,42 @@
+{
+ "url": "https://www.boolean.ai/blog/context-rot-quantified",
+ "title": "Context Rot Quantified - Boolean",
+ "w": 1100,
+ "h": 900,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "Context Rot Quantified": [
+   [
+    402.4,
+    132.1,
+    295.2,
+    35
+   ]
+  ],
+  "Sep 15, 2026": [
+   [
+    507.5,
+    217.1,
+    85,
+    17
+   ]
+  ],
+  "Claude Opus 5": [
+   [
+    271.6,
+    418.1,
+    107.3,
+    18
+   ]
+  ],
+  "250k": [
+   [
+    501.3,
+    486.1,
+    37.1,
+    18
+   ]
+  ]
+ }
+}

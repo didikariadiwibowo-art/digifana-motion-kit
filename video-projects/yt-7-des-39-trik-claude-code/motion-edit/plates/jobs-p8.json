@@ -1,0 +1,106 @@
+[
+ {
+  "name": "p8-goal",
+  "url": "https://code.claude.com/docs/en/goal",
+  "w": 1280,
+  "h": 900,
+  "dpr": 3,
+  "full": true,
+  "maxh": 2600,
+  "marks": [
+   "Set a completion condition with /goal and Claude keeps working until",
+   "adds a separate evaluator that checks your condition after every turn",
+   "completion is decided by a fresh model rather than the one doing the work"
+  ],
+  "clipSel": "#content-area",
+  "clipPad": 24,
+  "hide": [
+   "div.rounded-2xl:has(textarea.chat-assistant-input)",
+   "div:has(> div.rounded-2xl > div > textarea.chat-assistant-input)"
+  ]
+ },
+ {
+  "name": "p8-wf-scale",
+  "url": "https://code.claude.com/docs/en/workflows",
+  "w": 1280,
+  "h": 900,
+  "dpr": 3,
+  "scroll": "Dozens to hundreds of agents per run",
+  "off": 520,
+  "hide": [
+   "div.rounded-2xl:has(textarea.chat-assistant-input)",
+   "div:has(> div.rounded-2xl > div > textarea.chat-assistant-input)"
+  ],
+  "marks": [
+   "Dozens to hundreds of agents per run",
+   "A few delegated tasks per turn",
+   "Workflows",
+   "A script the runtime executes"
+  ],
+  "css": ".prose div:has(> table), .prose table, div:has(> table){overflow:visible !important;max-width:none !important} #table-of-contents, [id^=\"table-of-contents\"], #content-side-layout{display:none !important}"
+ },
+ {
+  "name": "p8-wf-ultra",
+  "url": "https://code.claude.com/docs/en/workflows",
+  "w": 1280,
+  "h": 760,
+  "dpr": 3,
+  "scroll": "include the keyword ultracode in your prompt",
+  "off": 300,
+  "clipSel": "#content-area",
+  "clipPad": 24,
+  "hide": [
+   "div.rounded-2xl:has(textarea.chat-assistant-input)",
+   "div:has(> div.rounded-2xl > div > textarea.chat-assistant-input)"
+  ],
+  "marks": [
+   "include the keyword ultracode in your prompt",
+   "Asking in your own words, for example",
+   "use a workflow"
+  ]
+ },
+ {
+  "name": "p8-advisor",
+  "url": "https://code.claude.com/docs/en/advisor",
+  "w": 1280,
+  "h": 900,
+  "dpr": 3,
+  "full": true,
+  "maxh": 2400,
+  "marks": [
+   "The advisor tool is experimental",
+   "Behavior, pricing, and availability may change.",
+   "may use more tokens",
+   "before committing to an approach, when stuck on a recurring error, or before declaring a task complete",
+   "Claude decides when to call it",
+   "Pair your main model with a stronger advisor model"
+  ],
+  "clipSel": "#content-area",
+  "clipPad": 24,
+  "hide": [
+   "div.rounded-2xl:has(textarea.chat-assistant-input)",
+   "div:has(> div.rounded-2xl > div > textarea.chat-assistant-input)"
+  ]
+ },
+ {
+  "name": "p8-projects",
+  "url": "https://code.claude.com/docs/en/claude-projects",
+  "w": 1280,
+  "h": 900,
+  "dpr": 3,
+  "full": true,
+  "maxh": 2200,
+  "marks": [
+   "Projects are in public beta on Pro, Max, Ultra, Team, and Enterprise plans.",
+   "Projects are rolling out gradually.",
+   "it starts a thread for each task",
+   "Let Claude coordinate ongoing work with Projects"
+  ],
+  "clipSel": "#content-area",
+  "clipPad": 24,
+  "hide": [
+   "div.rounded-2xl:has(textarea.chat-assistant-input)",
+   "div:has(> div.rounded-2xl > div > textarea.chat-assistant-input)"
+  ]
+ }
+]

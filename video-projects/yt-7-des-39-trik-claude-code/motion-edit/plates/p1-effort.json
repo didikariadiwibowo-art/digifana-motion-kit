@@ -1,0 +1,74 @@
+{
+ "url": "https://code.claude.com/docs/en/model-config",
+ "title": "Model configuration - Claude Code Docs",
+ "w": 1280,
+ "h": 900,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "Each level trades token spend against capability.": [
+   [
+    363.2,
+    199.6,
+    362.3,
+    20
+   ]
+  ],
+  "The default on the Fable 5.2, Opus 5.5, Sonnet 5.5, and Haiku 5.5 models": [
+   [
+    521.2,
+    402.6,
+    350.1,
+    18
+   ],
+   [
+    521.2,
+    422.6,
+    110.3,
+    18
+   ]
+  ],
+  "max may show diminishing returns and is prone to overthinking": [
+   [
+    529.2,
+    716.6,
+    21.8,
+    14
+   ],
+   [
+    559,
+    713.6,
+    298.1,
+    18
+   ],
+   [
+    521.2,
+    733.6,
+    82.7,
+    18
+   ]
+  ],
+  "Hard problems you want Claude to work through without you": [
+   [
+    521.2,
+    673.6,
+    318.3,
+    18
+   ],
+   [
+    521.2,
+    693.6,
+    78.5,
+    18
+   ]
+  ],
+  "Work where verification matters or edge cases are likely": [
+   [
+    521.2,
+    539.6,
+    366,
+    18
+   ]
+  ]
+ }
+}

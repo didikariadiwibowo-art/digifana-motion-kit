@@ -1,0 +1,81 @@
+[
+ {
+  "name": "p2-boolean-top",
+  "url": "https://www.boolean.ai/blog/context-rot-quantified",
+  "w": 1100,
+  "h": 900,
+  "wait": 5000,
+  "marks": [
+   "Context Rot Quantified",
+   "Sep 15, 2026",
+   "Claude Opus 5",
+   "250k"
+  ]
+ },
+ {
+  "name": "p2-boolean-end",
+  "url": "https://www.boolean.ai/blog/context-rot-quantified",
+  "w": 1100,
+  "h": 900,
+  "wait": 5000,
+  "scroll": "There is a quantifiable degradation in task performance",
+  "off": 200,
+  "marks": [
+   "There is a quantifiable degradation in task performance",
+   "Claude Opus 5 is very good at ignoring unrelated context",
+   "loses 15% of solved tasks at 250k tokens of context relevant to the task at hand"
+  ]
+ },
+ {
+  "name": "p2-compact",
+  "url": "https://code.claude.com/docs/en/model-config",
+  "w": 1100,
+  "h": 900,
+  "wait": 5000,
+  "scroll": "Compaction near 400K on a 1M model",
+  "off": 140,
+  "marks": [
+   "Compaction near 400K on a 1M model",
+   "so your session compacts near 400K tokens",
+   "autocompacts near 400k tokens instead of 1m",
+   "compaction runs at about 967K tokens",
+   "/autocompact 1M"
+  ],
+  "hide": [
+   "div.sticky.bottom-0.pointer-events-none"
+  ]
+ },
+ {
+  "name": "p2-never",
+  "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2",
+  "w": 1100,
+  "h": 900,
+  "wait": 5000,
+  "scroll": "Be explicit about exceptions.",
+  "off": 260,
+  "marks": [
+   "Be explicit about exceptions.",
+   "The model treats an instruction that contains",
+   "as absolute",
+   "ask for approval before deleting files",
+   "never delete files"
+  ]
+ },
+ {
+  "name": "p2-caps",
+  "url": "https://code.claude.com/docs/en/best-practices",
+  "w": 1100,
+  "h": 900,
+  "wait": 5000,
+  "scroll": "Add IMPORTANT or ALL CAPS to instructions Claude keeps missing",
+  "off": 260,
+  "marks": [
+   "Add IMPORTANT or ALL CAPS to instructions Claude keeps missing",
+   "piling on emphasis mostly makes Claude over-apply the rule",
+   "turn it into a hook or a deny rule"
+  ],
+  "hide": [
+   "div.sticky.bottom-0.pointer-events-none"
+  ]
+ }
+]

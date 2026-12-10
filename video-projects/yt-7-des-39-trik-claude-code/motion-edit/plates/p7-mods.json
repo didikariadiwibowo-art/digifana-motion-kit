@@ -1,0 +1,32 @@
+{
+ "url": "https://code.claude.com/docs/en/plugins/mods/overview",
+ "title": "Mods overview - Claude Code Docs",
+ "w": 1280,
+ "h": 860,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "changes how Claude Code looks and behaves": [
+   [
+    528.1,
+    347.2,
+    340.3,
+    20
+   ]
+  ],
+  "describe what you want in a Claude Code session, and Claude writes the mod": [
+   [
+    477.4,
+    1837.2,
+    404.7,
+    20
+   ],
+   [
+    395.2,
+    1865.2,
+    170.1,
+    20
+   ]
+  ]
+ }
+}

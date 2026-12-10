@@ -1,0 +1,87 @@
+[
+  {
+    "name": "p7-pragmatic",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-builds-its-own",
+    "w": 1100,
+    "h": 1180,
+    "scheme": "light",
+    "wait": 6000,
+    "scroll": "averaged around 2,500 code changes",
+    "off": 300,
+    "marks": [
+      "2,500 code changes merged per day",
+      "over 30,000 per day",
+      "In May 2026",
+      "Changes merged per day"
+    ],
+    "hide": [
+      "[role=dialog]",
+      "[class*='modal' i]",
+      "[class*='overlay' i]",
+      "[class*='popup' i]",
+      ".pencraft.pc-position-fixed",
+      "[class*='background-' i]"
+    ],
+    "css": "body{overflow:auto !important}"
+  },
+  {
+    "name": "p7-cache-top",
+    "url": "https://code.claude.com/docs/en/prompt-caching",
+    "w": 1280,
+    "h": 860,
+    "wait": 5000,
+    "marks": [
+      "Without caching, the API would reprocess your full history on every turn.",
+      "With caching, it reuses what it already processed"
+    ],
+    "hide": [
+      ".sticky.bottom-0.pointer-events-none"
+    ]
+  },
+  {
+    "name": "p7-cache-ttl",
+    "url": "https://code.claude.com/docs/en/prompt-caching",
+    "w": 1280,
+    "h": 860,
+    "wait": 5000,
+    "scroll": "Unless you choose a TTL yourself",
+    "off": 200,
+    "marks": [
+      "requests the one-hour TTL only on a Claude subscription within your plan",
+      "One hour",
+      "Five minutes"
+    ],
+    "hide": [
+      ".sticky.bottom-0.pointer-events-none"
+    ]
+  },
+  {
+    "name": "p7-mods",
+    "url": "https://code.claude.com/docs/en/plugins/mods/overview",
+    "w": 1280,
+    "h": 860,
+    "wait": 5000,
+    "marks": [
+      "changes how Claude Code looks and behaves",
+      "describe what you want in a Claude Code session, and Claude writes the mod"
+    ],
+    "hide": [
+      ".sticky.bottom-0.pointer-events-none"
+    ]
+  },
+  {
+    "name": "p7-agentview",
+    "url": "https://code.claude.com/docs/en/agent-view",
+    "w": 1280,
+    "h": 860,
+    "wait": 5000,
+    "marks": [
+      "is one screen for all your background sessions",
+      "needs your input",
+      "Agent view, opened with"
+    ],
+    "hide": [
+      ".sticky.bottom-0.pointer-events-none"
+    ]
+  }
+]

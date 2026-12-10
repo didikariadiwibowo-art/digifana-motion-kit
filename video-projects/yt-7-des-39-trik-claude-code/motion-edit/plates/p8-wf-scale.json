@@ -1,0 +1,60 @@
+{
+ "url": "https://code.claude.com/docs/en/workflows",
+ "title": "Orchestrate subagents at scale with dynamic workflows - Claude Code Docs",
+ "w": 1280,
+ "h": 900,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "Dozens to hundreds of agents per run": [
+   [
+    1068.8,
+    520.2,
+    148.2,
+    18
+   ],
+   [
+    1068.8,
+    540.2,
+    95.3,
+    18
+   ]
+  ],
+  "A few delegated tasks per turn": [
+   [
+    541.7,
+    520.2,
+    145.2,
+    18
+   ],
+   [
+    541.7,
+    540.2,
+    53.5,
+    18
+   ]
+  ],
+  "Workflows": [
+   [
+    1068.8,
+    275.2,
+    73,
+    18
+   ]
+  ],
+  "A script the runtime executes": [
+   [
+    1068.8,
+    312.2,
+    131.6,
+    18
+   ],
+   [
+    1068.8,
+    332.2,
+    60.1,
+    18
+   ]
+  ]
+ }
+}

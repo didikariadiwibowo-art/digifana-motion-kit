@@ -1,0 +1,131 @@
+{
+ "url": "https://code.claude.com/docs/en/ship-command",
+ "title": "Get a pull request ready with /ship and /steward - Claude Code Docs",
+ "w": 628,
+ "h": 1700,
+ "dpr": 3,
+ "full": true,
+ "marks": {
+  "Get a pull request ready with /ship and /steward": [
+   [
+    93.2,
+    69,
+    298.5,
+    45
+   ],
+   [
+    93.2,
+    109,
+    344.8,
+    45
+   ],
+   [
+    93.2,
+    149,
+    141.3,
+    45
+   ]
+  ],
+  "/ship is a Claude Code command that opens a GitHub pull request": [
+   [
+    101.2,
+    318.2,
+    42.4,
+    16
+   ],
+   [
+    151.6,
+    315.2,
+    454.2,
+    20
+   ]
+  ],
+  "/ship can commit your work, push your branch, and open the pull request as you": [
+   [
+    232.2,
+    838.5,
+    42.4,
+    16
+   ],
+   [
+    282.6,
+    835.5,
+    33.9,
+    20
+   ],
+   [
+    316.5,
+    835.5,
+    284.7,
+    21
+   ],
+   [
+    125.2,
+    863.5,
+    196.1,
+    21
+   ],
+   [
+    316.5,
+    835.5,
+    284.7,
+    20
+   ],
+   [
+    125.2,
+    863.5,
+    196.1,
+    20
+   ],
+   [
+    321.3,
+    863.5,
+    51.3,
+    20
+   ]
+  ],
+  "Claude reviews your change with /code-review": [
+   [
+    188.7,
+    899.5,
+    251.3,
+    20
+   ],
+   [
+    448,
+    902.5,
+    101.8,
+    16
+   ]
+  ],
+  "It works on failing checks, merge conflicts, reviewers’ comments, and the findings from its review, and pushes fixes": [
+   [
+    233.2,
+    963.5,
+    316.2,
+    20
+   ],
+   [
+    125.2,
+    991.5,
+    439.2,
+    20
+   ],
+   [
+    125.2,
+    1019.5,
+    94.7,
+    20
+   ]
+  ],
+  "once the pull request is ready, merge it yourself": [
+   [
+    182.2,
+    1055.5,
+    354.2,
+    20
+   ]
+  ]
+ },
+ "clipx": 270
+}

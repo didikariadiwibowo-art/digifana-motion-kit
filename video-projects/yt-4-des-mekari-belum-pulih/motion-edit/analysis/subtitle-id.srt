@@ -1,0 +1,743 @@
+1
+00:00:00,000 --> 00:00:02,530
+Bayangin kamu adalah admin HR di sebuah perusahaan.
+
+2
+00:00:02,560 --> 00:00:04,710
+Hari ini adalah tepat tanggal gajian.
+
+3
+00:00:04,740 --> 00:00:07,030
+Kamu buka aplikasi penggajian kayak biasanya
+
+4
+00:00:07,060 --> 00:00:09,230
+terus kamu klik tombol buat nyairin gaji karyawan.
+
+5
+00:00:09,260 --> 00:00:10,530
+Dan hasilnya gagal total.
+
+6
+00:00:10,560 --> 00:00:12,710
+Di hari yang sama, di kantor lain, admin CS
+
+7
+00:00:12,740 --> 00:00:15,050
+buat toko online buka aplikasi chat pelanggannya.
+
+8
+00:00:15,080 --> 00:00:16,410
+Pesan pelanggan udah numpuk
+
+9
+00:00:16,440 --> 00:00:18,630
+tapi nggak ada yang bisa dibalas satu pun.
+
+10
+00:00:18,660 --> 00:00:21,670
+Yang muncul di layar itu cuma satu kata, yaitu maintenance.
+
+11
+00:00:21,700 --> 00:00:23,310
+Dua admin ini pakai aplikasi
+
+12
+00:00:23,340 --> 00:00:25,230
+dari perusahaan yang sama, yaitu Mekari.
+
+13
+00:00:25,260 --> 00:00:26,650
+Mungkin teman-teman sudah tahu case ini ya.
+
+14
+00:00:26,680 --> 00:00:27,990
+Mekari itu adalah perusahaan Indonesia
+
+15
+00:00:28,020 --> 00:00:30,210
+yang bikin software buat ngurusin bisnis.
+
+16
+00:00:30,240 --> 00:00:32,190
+Gaji karyawan itu diurus lewat Talenta
+
+17
+00:00:32,220 --> 00:00:34,030
+kemudian chat pelanggannya itu lewat Qontak.
+
+18
+00:00:34,060 --> 00:00:35,190
+Pembukuan lewat Jurnal
+
+19
+00:00:35,220 --> 00:00:37,230
+dan masih ada beberapa aplikasi lainnya.
+
+20
+00:00:37,260 --> 00:00:39,330
+Ternyata, tulisan maintenance tadi
+
+21
+00:00:39,360 --> 00:00:41,330
+bukan perawatan sistem biasa.
+
+22
+00:00:41,360 --> 00:00:43,310
+Itu adalah awal dari serangan siber.
+
+23
+00:00:43,340 --> 00:00:45,083
+Dan sampai tanggal 3 Desember sore ini
+
+24
+00:00:45,113 --> 00:00:46,570
+belum ada satu layanan Mekari
+
+25
+00:00:46,600 --> 00:00:48,530
+yang statusnya kembali normal.
+
+26
+00:00:48,560 --> 00:00:50,350
+Ceritanya itu dimulai di hari Selasa
+
+27
+00:00:50,380 --> 00:00:51,846
+tanggal 24 November kemarin.
+
+28
+00:00:51,876 --> 00:00:53,830
+Hari itu, Mekari ingin mengirim email
+
+29
+00:00:53,860 --> 00:00:55,330
+ke pengguna Talenta dan Flex.
+
+30
+00:00:55,360 --> 00:00:58,290
+Isinya adalah pemeliharaan darurat di fitur pencairan gaji
+
+31
+00:00:58,320 --> 00:01:01,401
+mulai malam itu sampai jam 9 pagi besok harinya.
+
+32
+00:01:01,431 --> 00:01:03,303
+Tapi masalahnya kemudian muncul.
+
+33
+00:01:03,333 --> 00:01:05,770
+Besoknya tanggal 25, dan itu adalah tanggal
+
+34
+00:01:05,800 --> 00:01:07,870
+gajian buat banyak perusahaan.
+
+35
+00:01:07,900 --> 00:01:09,410
+Gaji yang jadwal cairnya jatuh
+
+36
+00:01:09,440 --> 00:01:12,090
+di jam pemeliharaan bisa berstatus gagal.
+
+37
+00:01:12,120 --> 00:01:15,770
+Mekari bilang, gaji yang gagal bakal diproses ulang otomatis.
+
+38
+00:01:15,800 --> 00:01:17,770
+Jadi, waktu itu banyak orang yang mikir
+
+39
+00:01:17,800 --> 00:01:19,430
+ini cuma gangguan teknis biasa.
+
+40
+00:01:19,460 --> 00:01:21,990
+Kemudian di Rabu pagi, jam 9 lewat
+
+41
+00:01:22,020 --> 00:01:23,530
+layanan belum juga balik.
+
+42
+00:01:23,560 --> 00:01:25,170
+Keluhan mulai rame di X dan Threads.
+
+43
+00:01:25,200 --> 00:01:28,670
+Karyawan nanya gajinya ke HR, terus HR nanya ke Mekari.
+
+44
+00:01:28,700 --> 00:01:30,437
+Kemudian Rabu siang, CEO Mekari
+
+45
+00:01:30,467 --> 00:01:32,930
+Suwandi Soh, mengirim surat ke pengguna.
+
+46
+00:01:32,960 --> 00:01:35,590
+Dan surat itu, dia bilang timnya nemu aktivitas
+
+47
+00:01:35,620 --> 00:01:37,570
+yang gak biasa di dalam sistem
+
+48
+00:01:37,600 --> 00:01:39,290
+termasuk di sistem pihak ketiga
+
+49
+00:01:39,320 --> 00:01:41,330
+yang terhubung ke layanan Mekari.
+
+50
+00:01:41,360 --> 00:01:43,250
+Nah, pihak ketiga itu maksudnya sistem pemilik
+
+51
+00:01:43,280 --> 00:01:45,190
+perusahaan lain yang nyambung ke Mekari.
+
+52
+00:01:45,220 --> 00:01:46,050
+Dan sampai sekarang
+
+53
+00:01:46,080 --> 00:01:48,350
+nama perusahaannya itu belum diumumkan.
+
+54
+00:01:48,380 --> 00:01:50,210
+Dan hari itu juga, lewat Instagram
+
+55
+00:01:50,240 --> 00:01:52,430
+Mekari mengaku aktivitas tadi ternyata
+
+56
+00:01:52,460 --> 00:01:54,750
+serangan siber dari pihak luar.
+
+57
+00:01:54,780 --> 00:01:56,450
+Lima aplikasi langsung ditutup sementara
+
+58
+00:01:56,480 --> 00:01:59,710
+yaitu Qontak, Talenta, Jurnal, Sign, dan Flex.
+
+59
+00:01:59,740 --> 00:02:01,010
+CEO-nya juga udah minta maaf
+
+60
+00:02:01,040 --> 00:02:02,890
+karena keputusan ini langsung ganggu
+
+61
+00:02:02,920 --> 00:02:04,790
+operasional bisnis pelanggannya.
+
+62
+00:02:04,820 --> 00:02:07,250
+Dan di titik ini, ceritanya berubah total.
+
+63
+00:02:07,280 --> 00:02:09,010
+Yang awalnya disebut pemeliharaan
+
+64
+00:02:09,040 --> 00:02:11,090
+ternyata adalah serangan siber.
+
+65
+00:02:11,120 --> 00:02:13,810
+Terus, di Kamis pagi, Mekari itu ngasih kabar baru.
+
+66
+00:02:13,840 --> 00:02:15,730
+Sumber serangannya itu adalah malware
+
+67
+00:02:15,760 --> 00:02:19,150
+yaitu program jahat yang disusupkan ke dalam sistem.
+
+68
+00:02:19,180 --> 00:02:21,770
+Mekari juga bilang, sejak insidennya ketahuan
+
+69
+00:02:21,800 --> 00:02:25,130
+sistemnya dimatiin buat mencegah adanya pergerakan data.
+
+70
+00:02:25,160 --> 00:02:26,510
+Terus, Mekari mengambil keputusan
+
+71
+00:02:26,540 --> 00:02:28,230
+yang menurutnya paling penting.
+
+72
+00:02:28,260 --> 00:02:30,530
+Mereka nggak nyalain lagi di server yang lama.
+
+73
+00:02:30,560 --> 00:02:32,450
+Mereka bangun infrastruktur
+
+74
+00:02:32,480 --> 00:02:34,910
+baru yang terpisah total dari sistem yang kena.
+
+75
+00:02:34,940 --> 00:02:36,310
+Gampangnya tuh begini, teman-teman.
+
+76
+00:02:36,340 --> 00:02:38,030
+Bayangin rumah kamu itu kemasukan maling
+
+77
+00:02:38,060 --> 00:02:39,310
+dan kamu nggak tahu malingnya masih
+
+78
+00:02:39,340 --> 00:02:41,210
+ngumpet di dalam atau udah pergi.
+
+79
+00:02:41,240 --> 00:02:42,990
+Terus, kalau kamu cuma ganti gembok
+
+80
+00:02:43,020 --> 00:02:44,690
+dia bisa balik lagi kapan aja.
+
+81
+00:02:44,720 --> 00:02:47,790
+Jadi, cara paling aman adalah pindah rumah baru
+
+82
+00:02:47,820 --> 00:02:50,650
+terus tiap barang dicek dulu sebelum dibawa masuk.
+
+83
+00:02:50,680 --> 00:02:52,730
+Cara ini aman, tapi memang lambat.
+
+84
+00:02:52,760 --> 00:02:55,770
+Jumat, tanggal 27, Mekari itu lapor resmi lewat email
+
+85
+00:02:55,800 --> 00:02:58,570
+ke BSSN, yaitu Badan Siber dan Sandi Negara.
+
+86
+00:02:58,600 --> 00:03:01,390
+Senin, tanggal 30, Talenta, Jurnal, Qontak
+
+87
+00:03:01,420 --> 00:03:05,350
+dan Sign mulai bisa dibuka lagi, tapi masih terbatas.
+
+88
+00:03:05,380 --> 00:03:07,370
+Sekarang, kita lompat ke hari ini.
+
+89
+00:03:07,400 --> 00:03:10,090
+Per tanggal 3 Desember, jam setengah 5 sore
+
+90
+00:03:10,120 --> 00:03:12,723
+status Talenta, Jurnal, Qontak, Sign
+
+91
+00:03:12,753 --> 00:03:15,030
+sampai Flex masih operasinya terbatas.
+
+92
+00:03:15,060 --> 00:03:16,950
+Klikpajak, aplikasi buat ngurus pajak
+
+93
+00:03:16,980 --> 00:03:18,710
+malah masih dalam tahap pemulihan.
+
+94
+00:03:18,740 --> 00:03:19,810
+Kalau kamu pakai Qontak
+
+95
+00:03:19,840 --> 00:03:21,650
+fitur utamanya udah bisa dipakai lagi
+
+96
+00:03:21,680 --> 00:03:24,090
+yaitu chat pelanggan, chatbot, dan broadcast.
+
+97
+00:03:24,120 --> 00:03:26,870
+Tapi, sebagian fitur lain itu masih dipulihkan.
+
+98
+00:03:26,900 --> 00:03:28,470
+Terus, kenapa kok ini lama banget?
+
+99
+00:03:28,500 --> 00:03:29,810
+Dari semua data yang saya kumpulkan
+
+100
+00:03:29,840 --> 00:03:31,025
+ada 3 alasannya, teman-teman.
+
+101
+00:03:31,055 --> 00:03:33,110
+Pertama, Mekari gak benerin sistem lama
+
+102
+00:03:33,140 --> 00:03:35,350
+tapi bangun ulang dari nol.
+
+103
+00:03:35,380 --> 00:03:36,410
+Gila kan?
+
+104
+00:03:36,440 --> 00:03:39,830
+Tapi layanan baru dinyalain setelah lolos evaluasi keamanan
+
+105
+00:03:39,860 --> 00:03:41,890
+bareng ahli keamanan siber independen.
+
+106
+00:03:41,920 --> 00:03:44,970
+Kemudian yang kedua, produk Mekari saling nyambung
+
+107
+00:03:45,000 --> 00:03:47,710
+dan nyambung juga ke sistem di luar Mekari
+
+108
+00:03:47,740 --> 00:03:50,850
+misalnya Direktorat Jenderal Pajak, DJP
+
+109
+00:03:50,880 --> 00:03:52,670
+WhatsApp, sampai ke marketplace.
+
+110
+00:03:52,700 --> 00:03:54,510
+Setiap sambungan itu harus dipasang ulang
+
+111
+00:03:54,540 --> 00:03:56,130
+dan dicek satu per satu.
+
+112
+00:03:56,160 --> 00:03:58,830
+Ketiga, investigasi forensiknya itu belum selesai.
+
+113
+00:03:58,860 --> 00:04:01,970
+Jadi forensik digital itu kerjaannya itu seperti detektif
+
+114
+00:04:02,000 --> 00:04:03,670
+tapi di dunia digital, ya teman-teman.
+
+115
+00:04:03,700 --> 00:04:05,790
+Tujuannya itu nyari tahu penyerangan masuk
+
+116
+00:04:05,820 --> 00:04:07,530
+dari mana, dan ngapain aja.
+
+117
+00:04:07,560 --> 00:04:09,110
+Dan data apa aja yang sempat disentuh.
+
+118
+00:04:09,140 --> 00:04:11,570
+Kalau selama itu belum jelas, Mekari membuka
+
+119
+00:04:11,600 --> 00:04:14,290
+semua layanan itu sekaligus itu akan berisiko.
+
+120
+00:04:14,320 --> 00:04:15,530
+Makanya, ada 3 pertanyaan
+
+121
+00:04:15,560 --> 00:04:17,270
+yang sampai sekarang masih belum dijawab.
+
+122
+00:04:17,300 --> 00:04:19,510
+Ada data pelanggan yang bocor atau enggak?
+
+123
+00:04:19,540 --> 00:04:22,050
+Malware jenis apa yang dipakai?
+
+124
+00:04:22,080 --> 00:04:24,550
+Siapa pihak ketiga yang ikut kena?
+
+125
+00:04:24,580 --> 00:04:26,380
+Jadi, kalau misalkan belum ada pengumuman resminya
+
+126
+00:04:26,410 --> 00:04:29,430
+tolong jangan ikut nyebar kabar berita soal data bocor.
+
+127
+00:04:29,460 --> 00:04:31,650
+Kalau misalkan kamu atau kantor kamu pakai Mekari
+
+128
+00:04:31,680 --> 00:04:33,610
+ada 3 hal yang perlu kamu lakukan sekarang.
+
+129
+00:04:33,640 --> 00:04:36,777
+Pertama, hapus cache browser kamu, terus ganti password.
+
+130
+00:04:36,807 --> 00:04:39,290
+Cache itu file sementara yang disimpan di browser.
+
+131
+00:04:39,320 --> 00:04:41,490
+Setelah itu, login cuma lewat aplikasi
+
+132
+00:04:41,520 --> 00:04:43,143
+atau situs resminya Mekari.
+
+133
+00:04:43,173 --> 00:04:44,970
+Kedua, coba kamu cek ulang
+
+134
+00:04:45,000 --> 00:04:46,870
+semua transaksi selama gangguan.
+
+135
+00:04:46,900 --> 00:04:49,970
+Jangan ulang bayar atau ulang cairin gaji sebelum
+
+136
+00:04:50,000 --> 00:04:52,743
+statusnya jelas, biar nggak kebayar dua kali.
+
+137
+00:04:52,773 --> 00:04:55,110
+Kemudian yang ketiga, ini yang paling penting
+
+138
+00:04:55,140 --> 00:04:56,403
+hati-hati sama penipuan.
+
+139
+00:04:56,433 --> 00:04:59,538
+Penipu itu suka numpang di momen seperti ini.
+
+140
+00:04:59,568 --> 00:05:01,690
+Mekari udah nyatain, mereka nggak pernah
+
+141
+00:05:01,720 --> 00:05:04,830
+minta password, kode OTP, data gaji
+
+142
+00:05:04,860 --> 00:05:08,190
+atau pembayaran lewat WhatsApp, telepon, ataupun DM.
+
+143
+00:05:08,220 --> 00:05:09,730
+Kemudian terakhir, apa pelajaran
+
+144
+00:05:09,760 --> 00:05:12,490
+yang dapat kita ambil bagi kita yang punya bisnis?
+
+145
+00:05:12,520 --> 00:05:16,250
+Pelajaran pertama adalah jangan cuma punya satu jalan.
+
+146
+00:05:16,280 --> 00:05:19,110
+Teman-teman harus sedia backup di saat penting.
+
+147
+00:05:19,140 --> 00:05:22,270
+Memang cybersecurity ini masih belum banyak
+
+148
+00:05:22,300 --> 00:05:24,590
+yang aware ya, terutama di teman-teman
+
+149
+00:05:24,620 --> 00:05:26,630
+yang pengusaha atau bisnis UMKM.
+
+150
+00:05:26,660 --> 00:05:28,070
+Kalau gaji, chat pelanggan
+
+151
+00:05:28,100 --> 00:05:30,210
+dan pembukuan kamu numpuk di satu sistem
+
+152
+00:05:30,240 --> 00:05:33,230
+satu gangguan aja bisa bikin bisnis kamu itu ikut berhenti.
+
+153
+00:05:33,260 --> 00:05:35,330
+Siapin rencana cadangan dari sekarang.
+
+154
+00:05:35,360 --> 00:05:37,670
+Misalnya, pastiin sebagian keuangan
+
+155
+00:05:37,700 --> 00:05:39,430
+bisa ditransfer gaji manual
+
+156
+00:05:39,460 --> 00:05:41,210
+misalkan lewat internet banking.
+
+157
+00:05:41,240 --> 00:05:43,970
+Terus, ekspor daftar kontak pelanggan secara rutin
+
+158
+00:05:44,000 --> 00:05:45,870
+dan siapin nomor WhatsApp cadangan
+
+159
+00:05:45,900 --> 00:05:47,110
+buat ngabarin mereka.
+
+160
+00:05:47,140 --> 00:05:48,890
+Nah, pelajaran kedua adalah kalau misalkan ada
+
+161
+00:05:48,920 --> 00:05:51,190
+masalah, kabari pelanggan lebih awal.
+
+162
+00:05:51,220 --> 00:05:52,950
+Di hari pertama, yang dilihat pengguna
+
+163
+00:05:52,980 --> 00:05:54,350
+cuma tulisan maintenance
+
+164
+00:05:54,380 --> 00:05:56,735
+dan itu bikin banyak orang bingung dan kesel.
+
+165
+00:05:56,765 --> 00:05:58,490
+Makanya mereka akhirnya pada speak up
+
+166
+00:05:58,520 --> 00:06:00,690
+di X, ataupun di Instagram.
+
+167
+00:06:00,720 --> 00:06:03,210
+Nah, untungnya, di hari yang sama Mekari
+
+168
+00:06:03,240 --> 00:06:05,090
+terbuka soal serangannya
+
+169
+00:06:05,120 --> 00:06:07,570
+dan CEO-nya juga minta maaf langsung ke pengguna.
+
+170
+00:06:07,600 --> 00:06:09,250
+Nah, menurut saya, pelanggan
+
+171
+00:06:09,280 --> 00:06:11,230
+biasanya bisa nerima kabar buruk.
+
+172
+00:06:11,260 --> 00:06:13,050
+Yang bikin mereka marah itu biasanya
+
+173
+00:06:13,080 --> 00:06:15,857
+nggak ada keterbukaan atau didiamkan.
+
+174
+00:06:15,887 --> 00:06:16,550
+Sekarang
+
+175
+00:06:16,580 --> 00:06:19,750
+balik lagi ke admin HR dan admin CS di awal video tadi.
+
+176
+00:06:19,780 --> 00:06:21,250
+Nah, masalah terbesar mereka
+
+177
+00:06:21,280 --> 00:06:23,290
+itu bukan cuma aplikasinya mati.
+
+178
+00:06:23,320 --> 00:06:25,510
+Masalahnya, mereka itu nggak
+
+179
+00:06:25,540 --> 00:06:28,030
+punya rencana kalau aplikasinya mati.
+
+180
+00:06:28,060 --> 00:06:30,810
+Jadi, minggu ini coba tanya satu hal ke tim kamu.
+
+181
+00:06:30,840 --> 00:06:32,670
+Kalau aplikasi yang paling kita andalkan
+
+182
+00:06:32,700 --> 00:06:35,230
+mati 3 hari, kira-kira kita bakal gimana?
+
+183
+00:06:35,260 --> 00:06:37,430
+Tulis di kolom komentar, aplikasi apa yang paling
+
+184
+00:06:37,460 --> 00:06:39,510
+bikin bisnis kamu lumpuh kalau besoknya mati.
+
+185
+00:06:39,540 --> 00:06:40,530
+Jangan lupa subscribe.
+
+186
+00:06:40,560 --> 00:06:42,480
+Sampai jumpa di video berikutnya.

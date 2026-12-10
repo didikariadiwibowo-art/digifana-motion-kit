@@ -1,0 +1,82 @@
+{
+ "url": "https://claude.com/blog/auto-mode-default-in-claude-code",
+ "title": "Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans | Claude by Anthropic",
+ "w": 1280,
+ "h": 900,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "Auto mode outperforms manual permissions on safety": [
+   [
+    357.7,
+    250.2,
+    515.8,
+    30
+   ],
+   [
+    357.7,
+    279.3,
+    105.3,
+    30
+   ]
+  ],
+  "1,053 paid professional testers": [
+   [
+    592.1,
+    719.6,
+    212.5,
+    19
+   ]
+  ],
+  "human review caught just 13.6% of dangerous commands": [
+   [
+    811.3,
+    719.6,
+    98.6,
+    19
+   ],
+   [
+    384.4,
+    743.6,
+    298.5,
+    19
+   ]
+  ],
+  "auto mode caught 89%": [
+   [
+    730.3,
+    743.6,
+    161.7,
+    19
+   ]
+  ],
+  "The testers caught the dangerous command just 13.6% of the time": [
+   [
+    357.7,
+    1229.5,
+    530.2,
+    25
+   ],
+   [
+    357.7,
+    1261.3,
+    78,
+    25
+   ]
+  ],
+  "auto mode blocked 89% of the same commands": [
+   [
+    622.2,
+    1261.3,
+    283.3,
+    25
+   ],
+   [
+    357.7,
+    1293,
+    156.3,
+    25
+   ]
+  ]
+ }
+}

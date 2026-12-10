@@ -1,0 +1,138 @@
+[   0.00] Bayangin kamu adalah admin HR di sebuah perusahaan.
+[   2.62] Hari ini adalah tepat tanggal gajian.
+[   4.78] Kamu buka aplikasi penggajian kayak biasanya,
+[   7.12] terus kamu klik tombol buat nyairin gaji karyawan dan hasilnya gagal total.
+[  10.62] Di hari yang sama, di kantor lain, admin CS buat toko online buka aplikasi cat pelanggannya.
+[  15.18] Pesan pelanggan udah numpuk, tapi nggak ada yang bisa dibalas satupun.
+[  18.76] Yang muncul di layar itu cuma satu kata, yaitu maintenance.
+[  21.70] Dua admin ini pakai aplikasi dari perusahaan yang sama, yaitu Mekari.
+[  25.36] Mungkin teman-teman sudah tahu case ini ya.
+[  26.78] Mekari itu adalah perusahaan Indonesia yang bikin software buat ngurusin bisnis.
+[  30.34] Gaji karyawan itu diurus lewat talenta, kemudian cat pelengganya itu lewat kontak.
+[  34.18] Pembukuan lewat jurnal, dan masih ada beberapa aplikasi lainnya.
+[  37.36] Ternyata, tulisan maintenance tadi bukan perawatan sistem biasa.
+[  41.28] Itu adalah awal dari serangan cyber
+[  43.34] Dan sampai tanggal 3 Desember sore ini
+[  45.12] Belum ada satu penelayan Mekari yang statusnya kembali normal
+[  48.56] Ceritanya itu dimulai di hari Selasa
+[  50.42] Tanggal 24 November kemarin
+[  51.98] Hari itu, Mekari ingin mengirim email ke pengguna talenta dan flag
+[  55.28] Isinya adalah pemeliharaan darurat di fitur pencarian gaji
+[  58.26] Mulai malam itu sampai jam 9 pagi besok harinya
+[  61.22] Tapi masalahnya kemudian muncul
+[  63.14] Besoknya tanggal 25
+[  64.72] Dan itu adalah tanggal gajian buat banyak perusahaan
+[  67.88] Gaji yang jadwal sayatnya jatuh di jam pemeliharaan
+[  70.68] Bisa berstatus gagal
+[  72.02] Makari bilang gaji yang gagal bakal diproses ulang otomatis
+[  75.42] Jadi waktu itu banyak orang yang mikir
+[  77.84] Ini cuma gangguan teknis biasa
+[  79.46] Kemudian di Rabu pagi
+[  80.88] Jam 9 lewat, layanan belum juga balik
+[  83.58] Keluhan mulai rame di X dan T
+[  85.32] Karyawan nanya gajinya ke HR, terus HR nanya ke Mekari
+[  88.72] Kemudian Rabu siang, CEO Mekari Swadiswa mengirim surat ke pengguna
+[  92.90] Dan surat itu, dia bilang timnya nemu aktivitas yang gak biasa di dalam sistem
+[  97.52] Termasuk di sistem pihak ketiga yang terhubung ke layanan Mekari
+[ 101.32] Nah pihak ketiga itu maksudnya sistem pemilik perusahaan lain yang nyambung ke Mekari
+[ 105.16] Dan sampai sekarang nama perusahaannya itu belum diumumkan
+[ 108.28] Dan hari itu juga lewat Instagram
+[ 110.28] Mekari mengaku aktivitas tadi ternyata serangan cyber dari pihak luar
+[ 114.70] Lima aplikasi langsung ditutup sementara yaitu kontak
+[ 117.46] Talenta, Jurnal, Sain, dan Flag.
+[ 119.74] CEO-nya juga udah minta maaf karena keputusan ini langsung ganggu operasional bisnis pelanggannya.
+[ 124.92] Dan di titik ini, ceritanya berubah total.
+[ 127.38] Yang awalnya disebut pemeliharaan ternyata adalah serangan cyber.
+[ 131.20] Terus, di Kamis Pagi, Mekari itu ngasih kabar baru.
+[ 133.98] Sumber serangannya itu adalah malware, yaitu program jahat yang disusupkan ke dalam sistem.
+[ 139.10] Macari juga bilang, sejak insidennya ketahuan, sistemnya dimatiin buat mencegah adanya pergerakan data.
+[ 145.20] Terus Macari mengambil keputusan yang menurutnya paling penting.
+[ 148.30] Mereka nggak nyalain lagi di server yang lama.
+[ 150.60] Mereka bangun infrastruktur baru yang terpisah total dari sistem yang kena.
+[ 154.90] Gampangnya tuh begini, temen-temen.
+[ 156.30] Bayangin rumah kamu itu kemasukan maling, dan kamu nggak tahu malingnya masih ngumpet di dalam atau udah pergi.
+[ 161.30] Terus, kalau kamu cuma ganti gembok, dia bisa balik lagi kapan aja.
+[ 164.58] Jadi, cara paling aman adalah pindah rumah baru, terus tiap barang dicek dulu sebelum dibawa masuk.
+[ 170.76] Cara ini aman, tapi memang lambat.
+[ 172.88] Jumat, tanggal 27, Mekari itu lapor resmi lewat email ke BSSN, yaitu Badan Cyber dan Sandi Negara.
+[ 178.60] Senin, tanggal 30, Talenta, Jurnal Kontak, dan Sain mulai bisa dibuka lagi, tapi masih terbatas.
+[ 185.32] Sekarang kita lompat ke hari ini.
+[ 187.32] Pertanggal 3 Desember, jam setengah 5 sore, status talenta, jurnal, kontak, sign sampai flag masih operasinya terbatas.
+[ 195.16] Klik pajak, aplikasi buat ngurus pajak, malah masih dalam tahap pemulihan.
+[ 198.76] Kalau kamu pakai kontak, fitur utamanya udah bisa dipakai lagi, yaitu chat pelanggan, chatbot, dan broadcast.
+[ 204.04] Tapi, sebagian fitur lain itu masih dipulihkan.
+[ 206.94] Terus kenapa kok ini lama banget?
+[ 208.60] Dari semua data yang gue kumpulkan ada 3 alasannya teman-teman
+[ 211.10] Pertama, Mekari gak benerin sistem lama tapi bangun ulang dari nol
+[ 215.42] Gila kan?
+[ 216.40] Tapi layanan baru dinyalain setelah lolos evaluasi keamanan
+[ 219.78] Bareng ahli keamanan cyber independent
+[ 221.74] Kemudian yang kedua, produk Mekari saling nyambung
+[ 224.98] Dan nyambung juga ke sistem di luar Mekari
+[ 227.56] Misalnya Direktural General Pajak, DJP, Whatsapp sampai ke marketing
+[ 232.16] place. Setiap sambungan itu harus dipasang
+[ 234.28] ulang dan dicek satu per satu.
+[ 236.32] Ketiga, investigasi forensiknya itu
+[ 238.06] belum selesai. Jadi forensik digital itu
+[ 240.34] kerjaannya itu seperti detektif
+[ 242.04] tapi di dunia digital ya teman-teman. Tujuannya
+[ 244.16] itu nyari tahu penyerangan masuk dari
+[ 246.06] mana dan ngapain aja. Dan data apa aja
+[ 248.26] yang sempat disentuh. Kalau selama itu belum jelas
+[ 250.26] Mekarim membuka semua
+[ 251.86] layanan itu sekaligus itu akan beresiko.
+[ 254.38] Makanya ada 3 pertanyaan yang sampai sekarang masih belum dijawab
+[ 257.32] Ada data pelanggan yang bocor atau enggak?
+[ 259.64] Malware jenis apa yang dipakai?
+[ 262.24] Siapa pihak ketiga yang ikut kena?
+[ 264.60] Jadi kalau misalkan belum ada pengumuman resminya
+[ 266.54] Tolong jangan ikut nyebar kabar berita soal data bocor
+[ 269.34] Kalau misalkan kamu atau kantor kamu pakai Mekari
+[ 271.70] Ada 3 hal yang perlu kamu lakukan sekarang
+[ 273.62] Pertama, hapus change browser kamu
+[ 275.76] Terus ganti password
+[ 276.92] chancel itu file sementara yang disimpan di Browseware
+[ 279.38] setelah itu login cuma lewat aplikasi atau situs resminya Mekari
+[ 283.26] kedua, coba kamu cek ulang semua transaksi selama gangguan
+[ 286.88] jangan ulang bayar atau ulang cairin gaji sebelum statusnya jelas
+[ 291.08] biar nggak kebayar dua kali
+[ 292.66] kemudian yang ketiga, ini yang paling penting
+[ 295.12] hati-hati sama penipuan
+[ 296.62] penipu itu suka numpang di momen seperti ini
+[ 299.58] Mekari udah nyatain mereka nggak pernah minta password kode OTP
+[ 303.88] data gaji atau pembayaran lewat WhatsApp,
+[ 306.68] telepon ataupun DM.
+[ 308.18] Kemudian terakhir,
+[ 309.28] apa pelajaran yang dapat kita ambil
+[ 311.08] bagi kita yang punya bisnis?
+[ 312.58] Pelajaran pertama adalah jangan cuma punya satu jalan.
+[ 316.18] Teman-teman harus sedia backup di saat penting.
+[ 319.18] Memang cybersecurity ini masih belum banyak yang aware ya,
+[ 322.98] terutama di teman-teman
+[ 324.60] yang pengusaha atau bisnis UMKM.
+[ 326.72] Kalau gaji, cat pelanggan, dan pembukaan kamu numpuk di satu sistem,
+[ 330.28] satu gangguan aja bisa bikin bisnis kamu itu ikut berhenti.
+[ 333.38] Siapin rencana cadangan dari sekarang.
+[ 335.44] Misalnya, pastiin sebagian keuangan bisa ditransfer gaji manual,
+[ 339.52] misalkan lewat internet banking.
+[ 341.16] terus ekspor daftar kontak pelanggan secara rutin
+[ 344.06] dan siapin nomor WhatsApp cadangan buat ngabarin mereka
+[ 347.16] Nah, pelajaran kedua adalah kalau misalkan ada masalah
+[ 349.50] kabari pelanggan lebih awal
+[ 351.30] di hari pertama yang dilihat pengguna cuma tulisan maintenance
+[ 354.46] dan itu bikin banyak orang bingung dan kesel
+[ 356.76] makanya mereka akhirnya pada speak up di Tweet,
+[ 359.16] X, ataupun di Instagram
+[ 360.76] Nah, untungnya di hari yang sama
+[ 362.76] Mekari terbuka soal serangannya
+[ 365.06] dan CEO-nya juga minta maaf langsung ke pengguna
+[ 367.56] Nah, menurut gua
+[ 368.66] Pelanggan biasanya bisa nerima kabar buruk
+[ 371.14] Yang bikin mereka marah itu biasanya nggak ada keterbukaan atau didiamkan
+[ 376.04] Sekarang balik lagi ke admin HR dan admin CS di awal video tadi
+[ 379.58] Nah, masalah terbesar mereka itu bukan cuma aplikasinya mati
+[ 383.24] Masalahnya, mereka itu nggak punya rencana kalau aplikasinya mati
+[ 387.92] Jadi, minggu ini coba tanya satu hal ke tim kamu.
+[ 390.92] Kalau aplikasi yang paling kita andalkan mati 3 hari, kira-kira kita bakal gimana?
+[ 395.32] Tulis di kolom komentar aplikasi apa yang paling bikin bisnis kamu lumpuh kalau besoknya mati.
+[ 399.64] Jangan lupa subscribe. Sampai jumpa di video berikutnya.

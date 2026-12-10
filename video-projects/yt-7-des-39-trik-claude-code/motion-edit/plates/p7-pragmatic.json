@@ -1,0 +1,35 @@
+{
+ "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-builds-its-own",
+ "title": "The Pulse: Anthropic builds its own source control system",
+ "w": 1100,
+ "h": 1180,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "2,500 code changes merged per day": [
+   [
+    558.3,
+    299.5,
+    311.1,
+    22
+   ]
+  ],
+  "over 30,000 per day": [
+   [
+    432.6,
+    329.9,
+    169.1,
+    22
+   ]
+  ],
+  "In May 2026": [
+   [
+    210,
+    299.5,
+    104.5,
+    22
+   ]
+  ],
+  "Changes merged per day": null
+ }
+}

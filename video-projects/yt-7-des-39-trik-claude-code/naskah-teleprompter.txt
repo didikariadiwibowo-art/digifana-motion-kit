@@ -1,0 +1,737 @@
+Teleprompter — 39 Trik Claude Code dari Setup sampai Kerja Kayak Tim Anthropic
+Teleprompter — 39 Trik Claude Code dari Setup sampai Kerja Kayak Tim Anthropic
+Saduran dari video YouTube berbahasa Inggris (kredit kreator cuma di deskripsi YouTube, gak disebut di video). Yang disadur struktur dan idenya, bukan kalimatnya. Semua istilah dijelasin waktu pertama muncul, cerita pribadi kreator diganti contoh "misalnya" atau baris [ISI], segmen sponsor dibuang, dan klaim sumber dicek ke dokumentasi resmi Anthropic (rinciannya di bagian "Cek fakta" paling bawah).
+Isi doc: teleprompter → bedah konten video sumber → yang diubah → catatan motion → judul & thumbnail → bahan deskripsi YouTube → keputusan sebelum rekam → cek fakta → sumber.
+Cara baca: titik = pikiran selesai, turunkan nada dan diam sebentar. Koma = jeda pendek, kalimatnya masih lanjut. Satu kalimat bisa dipecah ke beberapa baris; baca terus sampai ketemu titik. Baris kosong = pindah gagasan, jeda lebih panjang. Baris abu-abu miring = arahan, gak diucapkan; "(#nn)" = penanda trik, jangkar buat motion nanti. Baris kuning [ISI: …] = ganti pakai punya kamu, atau hapus.
+
+Teleprompter YouTube (3644 kata ≈ 26 menit 2 detik)
+PEMBUKA
+Kamu udah pakai Claude Code tiap hari,
+tapi hasilnya kadang bagus, kadang ngaco?
+Bisa jadi masalahnya bukan di Claude-nya.
+Banyak setup Claude Code masih jalan pakai saran lama,
+yang ditulis buat model AI versi sebelumnya.
+Padahal, modelnya udah ganti, dan fiturnya udah nambah banyak.
+
+Buat yang baru dengar, Claude Code itu Claude
+yang kerja langsung di komputer kamu.
+Dia bisa baca folder, bikin dan ngedit file,
+sampai jalanin perintah sendiri.
+
+Di video ini, saya kasih tiga puluh sembilan trik Claude Code
+yang bisa kamu pakai hari ini juga.
+Triknya saya bagi jadi empat level.
+Level satu, kita rapikan setup kamu.
+Level dua, kita perbaiki cara kamu ngomong ke Claude.
+Level tiga, kita perlakukan Claude kayak karyawan baru.
+Level empat, kita jalanin banyak Claude sekaligus,
+persis kayak cara kerja tim di Anthropic, perusahaan pembuat Claude.
+
+Kalau nanti ada trik yang kedengerannya ribet, tenang aja.
+Di level dua, saya kasih cara paling gampang buat masangnya.
+[ISI: satu kalimat pengalaman kamu sendiri — misal "Sebagian besar trik ini udah saya pakai buat kerjaan automation saya tiap hari." Hapus kalau gak ada.]
+
+LEVEL 1 — RAPIKAN SETUP (TRIK 1–10)
+Kita mulai dari level satu, yaitu ngerapiin setup.
+Tiap trik di level ini cuma butuh beberapa menit buat dipasang.
+
+(#01 · auto mode)
+Trik pertama, pakai auto mode.
+Dulu, tiap Claude mau jalanin perintah, dia minta izin dulu,
+jadi kamu harus klik Allow terus-terusan.
+Di auto mode, langkah yang jelas aman, kayak baca file, langsung jalan.
+Langkah yang lain dicek dulu sama model AI kedua.
+Langkah yang aman disetujui,
+sedangkan langkah yang berisiko diblokir.
+Di paket berbayar, auto mode sekarang udah jadi mode bawaan.
+Kalau di Claude Code kamu belum aktif,
+tekan Shift Tab beberapa kali sampai ketemu auto mode.
+
+Menurut uji coba Anthropic, auto mode berhasil ngeblokir
+delapan puluh sembilan persen perintah berbahaya.
+Orang yang ngecek manual cuma nangkep sekitar empat belas persen.
+Tapi, artinya masih ada sekitar satu dari sepuluh perintah berbahaya
+yang lolos.
+Celah ini nanti kita tutup di level tiga.
+Terus, kalau auto mode malah sering ngeblokir kerjaan biasa,
+jalankan slash auto mode setup,
+biar dia belajar mana yang normal buat kamu.
+
+(#02 · effort)
+Trik kedua, atur effort.
+Effort itu pengaturan buat nentuin seberapa keras Claude mikir.
+Mulai aja dari medium,
+terus naikin atau turunin sesuai kebutuhan.
+Level high ke atas jarang banget kamu butuhin,
+kecuali tugasnya berat,
+misalnya ngurai masalah di kode yang gede banget.
+Kalau cuma nulis email, ngerapiin file, atau bikin slide,
+medium udah cukup.
+
+Effort yang kelewat tinggi malah bisa bikin Claude mikir kebanyakan.
+Hasilnya gak lebih bagus, tapi kuota kamu lebih cepat habis.
+Jadi, sesuaikan effort sama beratnya tugas.
+
+(#03 · context rot)
+Trik ketiga soal yang namanya context rot,
+atau bahasa gampangnya, ingatan Claude yang makin kotor.
+Context itu semua isi percakapan yang lagi diingat Claude.
+Isi ini dihitung pakai token,
+yaitu potongan kata yang dipakai AI buat ngitung panjang teks.
+
+Bulan September, ada perusahaan riset AI yang nguji model Opus lima.
+Mereka masukin teks sebanyak dua ratus lima puluh ribu token
+ke percakapannya.
+Kalau teksnya gak nyambung sama tugasnya, hasil kerjanya hampir sama aja.
+Tapi, kalau teksnya mirip sama tugas yang lagi dikerjain,
+tingkat keberhasilannya turun sekitar lima belas persen.
+Artinya, percakapan yang penuh hal mirip tapi gak kepakai
+bikin Claude lebih gampang salah fokus.
+Contoh paling sering, percobaan yang gagal tadi.
+
+Jadi, kalau kamu udah ngoreksi Claude dua kali dan dia masih salah,
+ketik slash clear, terus mulai lagi dari awal.
+Kamu juga bisa pakai slash rewind
+buat mundur ke titik sebelum dia salah.
+Tapi, sebelum percakapannya dihapus,
+masukin dulu pelajarannya ke instruksi atau skill kamu.
+Skill itu kumpulan instruksi siap pakai buat satu jenis tugas.
+Dengan begitu, kesalahan yang sama gak keulang.
+
+(#04 · auto compact)
+Trik keempat masih soal ingatan Claude.
+Kalau percakapan udah kepanjangan, Claude otomatis ngeringkasnya.
+Fitur ini namanya auto compact.
+Di versi lama, ringkasan ini baru jalan
+kalau percakapannya udah hampir satu juta token.
+Itu kegedean, karena Claude keburu masuk ke zona ingatan kotor tadi.
+Di versi terbaru, batas bawaannya udah diturunin
+jadi sekitar empat ratus ribu token.
+Jadi, update dulu Claude Code kamu.
+Kalau mau ngatur sendiri, ketik slash autocompact,
+terus tulis batas yang kamu mau.
+Batas yang lebih rendah berguna banget
+buat tugas panjang yang kamu tinggal semalaman.
+Memang ada untung ruginya,
+karena makin sering diringkas, makin banyak detail yang ikut kebuang.
+Jadi, coba dulu, terus lihat mana yang cocok buat kerjaan kamu.
+
+(#05 · cara nulis larangan)
+Trik kelima soal cara nulis larangan.
+Banyak orang nulis larangan di instruksi pakai huruf kapital semua,
+misalnya NEVER atau IMPORTANT.
+Menurut Anthropic, model terbaru nganggep kata NEVER sebagai aturan mutlak.
+Terus, kata IMPORTANT yang ditulis kapital
+bikin Claude nerapin aturannya kebablasan.
+
+Jadi, kasih alasan di tiap aturan,
+atau tulis apa yang harus dia lakuin.
+Misalnya, jangan tulis "jangan pernah hapus file".
+Tulis aja, "tanya saya dulu sebelum hapus file".
+Nah, kalau ada hal yang beneran gak boleh terjadi sama sekali,
+taruh aturannya di pengaturan izin, bukan di instruksi.
+Soal ini kita bahas lagi di level tiga.
+
+(#06 · kode menang)
+Trik keenam cuma satu kalimat, tapi efeknya gede.
+Bulan Oktober, ada penelitian yang nguji agen coding,
+termasuk Claude Code dan Codex, di empat puluh project.
+Codex itu agen coding buatan OpenAI.
+Di tiap project, file instruksinya sengaja dibikin bertentangan sama kodenya.
+Di Claude Code, file instruksi ini namanya CLAUDE.md,
+yaitu file yang dibaca Claude tiap kali mulai kerja.
+
+Hasilnya, Claude Code sadar ada yang gak cocok
+di tujuh puluh sembilan dari delapan puluh percobaan.
+Tapi, kebanyakan pilihannya tetap ngikutin file instruksi yang udah basi.
+Solusinya, tambahin kalimat ini ke CLAUDE.md global kamu:
+"Kalau dokumentasi dan kode yang ada bertentangan,
+ikuti kebiasaan di kode yang ada.
+Terus, sebutin tiap perbedaan yang kamu temuin di jawaban akhir."
+Dengan kalimat itu, sekitar sembilan puluh satu persen pilihan agennya
+ngikutin kode.
+Kamu juga jadi tahu bagian mana dari instruksi kamu yang udah basi.
+
+(#07 · audit prompt)
+Trik ketujuh buat nemuin instruksi basi yang lain.
+Ketik slash doctor prompt audit.
+Fitur ini ngecek CLAUDE.md, skill, dan agen kamu,
+terus nyari kebiasaan yang ditulis buat model lama.
+Habis itu, dia kasih tahu bagian mana yang sebaiknya dibuang.
+Salah satu orang di tim Anthropic nyoba audit prompt yang mirip
+ke prompt layanan pelanggan.
+Hasilnya, biayanya turun sekitar sembilan persen,
+dan akurasinya malah naik sedikit.
+
+(#08 · CLAUDE.md = peta arah)
+Trik kedelapan, isi CLAUDE.md cuma sama hal yang gak bisa dilihat Claude.
+Claude bisa baca kode dan folder kamu sendiri.
+Jadi, kamu gak perlu ngejelasin isi folder atau teknologi yang kamu pakai.
+Penjelasan kayak gitu cuma ngabisin tempat.
+
+Isi yang paling berguna justru semacam peta arah.
+Misalnya, catatan bisnis kamu ada di folder mana,
+aset brand kamu ada di mana,
+dan transkrip video kamu disimpan di mana.
+Jadi, Claude tahu harus nyari ke mana tiap kali butuh sesuatu.
+[ISI: contoh dari CLAUDE.md kamu sendiri — misal "CLAUDE.md saya isinya cuma letak memory, brand kit, sama aturan bahasa." Hapus kalau gak ada.]
+
+(#09 · sumber data yang bagus)
+Trik kesembilan, kasih Claude sumber data yang bagus.
+Kalau kamu nyuruh Claude nyari data lewat pencarian web,
+cara itu memang bisa jalan.
+Tapi, prosesnya lama, dan datanya sering tipis.
+Lebih bagus kalau Claude disambungin langsung ke sumber datanya,
+misalnya ke Google Drive, spreadsheet, atau database kamu.
+Sambungannya lewat konektor,
+yaitu jembatan yang bikin Claude bisa baca dan nulis di aplikasi lain.
+Makin bagus data yang masuk, makin bagus juga hasil yang keluar.
+
+(#10 · riwayat percakapan)
+Trik kesepuluh, ganti satu pengaturan bawaan.
+Claude Code ngehapus riwayat percakapan kamu setelah tiga puluh hari.
+Kalau mau disimpan lebih lama,
+ubah pengaturan cleanup period days ke jumlah hari yang kamu mau.
+
+Terus, suruh Claude baca semua percakapan kamu sebulan terakhir.
+Minta dia nyari hal apa aja yang terus-terusan kamu jelasin ulang.
+Misalnya, ternyata kamu udah berkali-kali bilang,
+"Jangan timpa kerjaan sesi yang lain."
+Dari situ, kamu bisa bikin skill atau aturan
+buat hal-hal yang selalu kamu ulang.
+
+LEVEL 2 — CARA NGOMONG KE CLAUDE (TRIK 11–18)
+Kalau setup kamu udah rapi,
+yang paling ngaruh berikutnya adalah cara kamu ngomong ke Claude.
+Ini level dua.
+
+(#11 · belajar dari dokumentasi)
+Trik kesebelas, belajar Claude Code langsung dari Claude.
+Cara paling gampang buat ngerti Claude Code
+adalah ngasih dokumentasinya ke Claude,
+terus minta dia jelasin ke kamu.
+Dokumentasi itu buku panduan resmi dari pembuat Claude Code.
+Jadi, kalau ada trik di video ini yang kedengerannya berguna,
+tapi kamu belum ngerti,
+minta aja Claude yang masangin buat kamu.
+
+(#12 · tanya sampai yakin)
+Trik kedua belas, satu kalimat yang layak kamu taruh
+di akhir hampir semua prompt.
+Kalimatnya begini:
+"Tanya saya terus sampai kamu sembilan puluh lima persen yakin
+paham maksud saya."
+Dengan kalimat ini, Claude nemuin bagian yang belum kamu pikirin,
+sebelum dia mulai bikin apa pun.
+Buat project yang lebih gede, ada skill namanya Grill Me.
+Skill ini nanya kamu satu per satu sampai semua detailnya jelas.
+Ada juga versi yang nyimpan keputusan kamu ke file catatan,
+namanya Grill With Docs.
+
+(#13 · beberapa rencana)
+Trik ketiga belas, minta beberapa rencana sekaligus.
+Suruh Claude bikin satu rencana awal,
+terus bikin rencana lain dari sudut pandang yang beda.
+Habis itu, tanya dia rencana mana yang paling mungkin berhasil,
+dan kenapa.
+Kamu juga bisa nyuruh tiap rencana ngambil sudut pandang orang tertentu,
+misalnya pemilik bisnis, pelanggan, atau investor.
+
+(#14 · be ambitious)
+Trik keempat belas cuma dua kata: be ambitious.
+Artinya, kamu minta Claude kerja lebih ambisius.
+Soalnya, Claude cenderung bikin versi paling sederhana yang penting jalan.
+Jadi, kalau kamu nyuruh "bikinin halaman pengaturan",
+tambahin kalimat be ambitious,
+terus jelasin hasil lengkapnya kayak apa.
+Misalnya, tampilan waktu datanya masih kosong,
+pesan waktu ada error,
+dan tombol simpan yang beneran nyimpen.
+
+Trik ini sebenarnya bukan cuma soal cara ngomong.
+Trik ini soal kerjaan apa aja yang kamu serahin ke AI.
+Mulai biasain nyerahin lebih banyak kerjaan ke AI,
+asal kamu jelasin hasil yang bagus itu kayak apa.
+
+(#15 · kalimat pemilik kode)
+Trik kelima belas, satu kalimat dari panduan prompt resmi Anthropic.
+Kalimatnya: "You are the owner and long-term maintainer of this codebase,
+and its design is up to you."
+Artinya, kamu pemilik dan penanggung jawab jangka panjang kode ini,
+dan desainnya kamu yang nentuin.
+
+Di uji coba Anthropic, kalimat ini bikin model Fable
+jauh lebih rajin ngerapiin kode yang dobel.
+Tadinya cuma di bawah sepuluh persen percobaan,
+naik jadi sekitar tujuh puluh lima persen.
+Tapi, token yang kepakai naik sekitar tujuh puluh sampai delapan puluh persen,
+dan dia bisa ngubah hal yang gak kamu minta.
+Jadi, jangan pakai kalimat ini buat perbaikan kecil.
+Intinya, kalimat ini bikin AI merasa kerjaan itu miliknya sendiri.
+
+(#16 · kenapa gak ketemu)
+Trik keenam belas buat waktu Claude ngelewatin sesuatu
+yang harusnya bisa dia temuin sendiri.
+Tanya aja: "Kenapa kamu gak bisa nemuin itu tanpa saya?"
+Claude bakal nelusurin ulang langkahnya,
+terus ngasih tahu di mana dia salah jalan.
+Habis itu, bilang: "Oke, update instruksi kamu biar ini gak kejadian lagi."
+
+Simpan pelajarannya di satu bagian khusus di CLAUDE.md,
+satu baris pendek buat tiap pelajaran.
+Jadi, satu kesalahan cukup terjadi sekali,
+terus langsung jadi aturan.
+
+(#17 · kerjain sendiri)
+Trik ketujuh belas, suruh Claude ngerjain tugasnya sendiri.
+Sering banget Claude ngasih kamu daftar langkah,
+misalnya "install ini dulu" atau "buka pengaturan itu".
+Padahal, banyak langkah yang bisa dia kerjain sendiri.
+Jadi, tanya balik: "Bisa kamu kerjain sendiri gak?"
+Seringnya dia jawab, "Iya, benar, saya bisa ngerjain itu sendiri."
+Biasain nolak dulu,
+terus lihat sejauh mana dia bisa jalan sebelum kamu harus turun tangan.
+
+(#18 · artifact)
+Trik kedelapan belas, pakai artifact.
+Biasanya, hasil kerja Claude kamu salin ke Google Docs,
+atau file-nya kamu kirim bolak-balik ke grup WhatsApp tiap ada revisi.
+Sekarang, kamu tinggal minta Claude nerbitin hasilnya sebagai artifact.
+Artifact itu halaman yang bisa dibuka lewat link pribadi di claude.ai.
+Isinya bisa dashboard, slide presentasi, tracker, atau apa pun.
+
+Tiap kali ada update, isi link-nya ikut berubah.
+Jadi, tim kamu tinggal klik link yang sama,
+dan semuanya udah versi terbaru.
+
+LEVEL 3 — KELOLA KAYAK KARYAWAN BARU (TRIK 19–29)
+Sekarang, kita masuk level tiga.
+Semua trik tadi bikin Claude kerja lebih bagus selama kamu awasin.
+Level tiga bikin kamu bisa berhenti ngawasin.
+Kuncinya, perlakukan Claude kayak karyawan baru kamu.
+
+(#19 · brief kayak ke karyawan baru)
+Trik kesembilan belas, kasih brief kayak ke karyawan baru.
+Selalu kasih tahu tujuan kamu.
+Jelasin hasil yang bagus itu kayak apa,
+terus kasih contohnya, termasuk contoh yang jelek.
+
+Misalnya, kamu mau Claude nulis caption dengan gaya kamu.
+Kasih sepuluh caption terbaik kamu,
+plus beberapa caption yang sepi respons.
+Terus, suruh dia bikin panduan gaya nulis dari situ.
+Jadi, tiap kali kamu butuh, tulisannya kedengeran kayak kamu.
+
+(#20 · buktiin hasilnya)
+Trik kedua puluh, suruh dia buktiin hasil kerjanya.
+Hasil pertama dari AI biasanya
+baru enam puluh sampai tujuh puluh persen jadi.
+Habis itu, kamu yang harus ngecek, ngasih masukan, dan nyuruh ngulang,
+sampai hasilnya sembilan puluh persen jadi.
+
+Jadi, tanya diri kamu sendiri:
+"Gimana cara saya ngecek kerjaan ini secara manual?
+Standar apa yang saya pakai?"
+Kasih tahu semua itu ke Claude.
+Terus, suruh dia ngecek kerjaannya sendiri dan ngulang,
+sampai hasilnya lolos standar kamu.
+
+(#21 · cara ngecek yang gak bisa dibaca)
+Trik kedua puluh satu, kasih Claude cara ngecek
+hal yang gak bisa dia baca.
+Misalnya, Claude gak bisa nonton video secara langsung.
+Tapi, dia bisa baca transkripnya,
+dan lihat kumpulan potongan gambar dari video itu.
+Kamu juga bisa nyambungin dia ke model lain yang bisa nonton video,
+misalnya Gemini.
+Dengan cara ini, Claude bisa nonton ulang hasil editan video,
+nyari bagian yang aneh, terus benerin sendiri.
+
+(#22 · code review)
+Trik kedua puluh dua, pakai slash code review.
+Perintah ini ngecek perubahan kode kamu pakai agen baru
+yang gak ikut lihat percakapan kamu sebelumnya.
+Jadi, penilaiannya gak kepengaruh obrolan tadi.
+
+Mau pendapat dari model yang beda sama sekali?
+OpenAI punya plugin Codex resmi buat Claude Code.
+Plugin itu tambahan fitur yang bisa kamu pasang.
+Dengan perintah slash codex review,
+Codex hampir selalu nemu sesuatu yang kelewat sama model Claude.
+
+(#23 · ship)
+Trik kedua puluh tiga, pakai slash ship.
+Fitur ini baru dirilis Anthropic bulan November.
+Kalau perubahan kamu udah beres, ketik slash ship.
+Claude bakal nyimpan perubahannya, ngirim ke GitHub,
+terus bikin pull request.
+Pull request itu usulan perubahan
+yang dicek dulu sebelum digabung ke kode utama.
+
+Setelah itu, Claude ngereview usulan itu dan terus mantau.
+Dia benerin pengecekan yang gagal, terus jawab komentar review,
+sampai semuanya siap.
+Satu hal yang gak dia lakuin sendiri adalah menggabungkan kodenya.
+Langkah itu tetap nunggu keputusan kamu,
+kecuali kamu nyalain penggabungan otomatis di GitHub.
+
+(#24 · panel penilai)
+Trik kedua puluh empat, bikin panel penilai.
+Bikin beberapa sub agent dengan peran yang beda.
+Sub agent itu Claude tambahan yang dikasih satu tugas khusus.
+Satu sub agent jadi pelanggan ideal kamu,
+satu jadi orang yang skeptis, satu jadi pesaing,
+dan satu lagi jadi orang yang sama sekali bukan pelanggan kamu.
+Yang terakhir ini penting,
+karena dia bisa nangkep hal yang kelewat sama orang di lingkaran kamu.
+
+(#25 · suruh ngebobol)
+Trik kedua puluh lima buat aplikasi yang kamu bikin cepat-cepat pakai AI.
+Jangan tanya Claude, "Ini udah aman belum?"
+Suruh dia nyoba ngebobol aplikasinya.
+Bikin tiga sub agent yang login
+sebagai user A, user B, dan admin.
+Terus, suruh mereka nyoba hal kayak
+baca data user B pakai akun user A.
+Minta bukti buat tiap celah yang ketemu,
+terus benerin semuanya sekaligus.
+
+(#26 · state machine)
+Trik kedua puluh enam, satu prompt yang lagi rame dibagiin para developer.
+Prompt-nya begini:
+"Cari semua state machine tersembunyi di aplikasi saya,
+terus perbaiki buat pengguna, developer, dan agen AI,
+tanpa ngerusak apa pun."
+
+State machine itu semua kondisi yang bisa dialami aplikasi kamu.
+Misalnya, aplikasinya lagi loading,
+atau pembelinya lagi setengah jalan di halaman pembayaran.
+Banyak bug, atau kesalahan di aplikasi,
+muncul di kondisi yang gak pernah direncanain.
+Prompt ini bantu nemuin masalah-masalah kayak gitu.
+
+(#27 · batasi aksesnya)
+Trik kedua puluh tujuh nutup celah
+satu dari sepuluh di auto mode tadi.
+Prinsipnya begini: kalau agen AI bisa nyentuh sesuatu,
+anggap aja suatu saat dia bakal nyentuh.
+Kamu gak bakal ngasih kartu kredit beneran ke karyawan baru,
+terus bilang, "Ini kartu beneran, tapi jangan dipakai, ya."
+Kamu pasti gak ngasih kartunya sama sekali.
+Claude juga harus diperlakukan kayak gitu.
+
+Pakai deny rules di pengaturan, yaitu daftar perintah yang dilarang.
+Kamu juga bisa pakai API key yang aksesnya dibatasi.
+API key itu kunci akses Claude ke aplikasi lain.
+Misalnya, kuncinya cuma bisa bikin draf email, tapi gak bisa ngirim.
+Atau, suruh Claude ngarsip file, bukan ngehapus.
+
+(#28 · cek skill dari internet)
+Trik kedua puluh delapan soal skill.
+Skill itu sebenarnya cuma prompt.
+Jadi, sebelum kamu install skill sembarangan dari internet,
+suruh Claude baca isinya dulu.
+Minta dia nandain instruksi tersembunyi,
+atau link ke alamat lain yang mencurigakan.
+Kalau perlu, suruh dia bikin ulang versi yang bersih.
+
+Skill terbaik justru datang dari kerjaan nyata kamu sendiri.
+Kerjain satu tugas sampai berhasil,
+terus bilang: "Jadiin ini skill."
+
+(#29 · audit tiga bulan sekali)
+Trik kedua puluh sembilan, audit setup kamu tiga bulan sekali.
+Salin dulu seluruh setup kamu ke tempat yang aman.
+Terus, suruh Claude baca dokumentasi Claude Code
+dan semua isi folder kamu, lalu minta laporan audit.
+Kalau kamu punya Codex, suruh dia ngelakuin hal yang sama.
+Alasannya, model dan fitur Claude Code terus berubah.
+Tiga bulan sekali, pastiin semua aturan kamu masih perlu,
+dan gak ada yang buang-buang token.
+
+LEVEL 4 — JALANIN BANYAK SEKALIGUS (TRIK 30–39)
+Sekarang, kita masuk level terakhir, level empat.
+Kalau Claude udah bisa ngebuktiin kerjaannya sendiri,
+kamu bisa jalanin banyak Claude sekaligus.
+Begini cara kerja engineer di Anthropic sekarang.
+Kerja mereka lebih mirip manajer yang ngatur banyak sesi Claude sekaligus.
+Sesi itu satu jendela percakapan sama Claude.
+Anthropic cerita, perubahan kode yang mereka gabungin tiap hari
+naik dari sekitar dua ribu lima ratus di bulan Mei,
+jadi lebih dari tiga puluh ribu di bulan September.
+
+(#30 · satu folder induk)
+Trik ketiga puluh, bikin satu folder induk buat semuanya.
+Skill, pengaturan, catatan bisnis, dan semua project kamu
+taruh di dalam satu folder.
+Jadi, Claude selalu bisa akses semuanya dari satu tempat,
+dan kamu cukup nyimpan satu folder itu ke GitHub.
+GitHub itu tempat nyimpan kode secara online,
+lengkap sama riwayat perubahannya.
+Pengecualiannya project klien.
+Project klien sebaiknya dipisah, biar tetap rapi dan rahasia.
+[ISI: kalau mau, sebut folder induk kamu sendiri — misal vault Obsidian yang nyatuin memory semua project. Hapus kalau gak ada.]
+
+(#31 · prompt cache)
+Trik ketiga puluh satu soal prompt cache.
+Tiap kamu kirim pesan, Claude sebenarnya ngebaca ulang seluruh percakapan.
+Yang bikin proses ini murah adalah cache,
+yaitu ingatan sementara biar percakapannya gak diproses dari nol.
+Kalau kamu pakai paket langganan, cache ini bertahan sekitar satu jam,
+selama pemakaian kamu masih di dalam kuota paket.
+Lewat dari itu, pesan berikutnya bikin seluruh percakapan diproses ulang.
+
+Di percakapan yang panjang, selisih biayanya bisa jauh banget.
+Contohnya, kalau dihitung pakai harga bayar per pemakaian,
+satu percakapan panjang bisa kena sekitar tiga setengah dolar
+kalau diproses ulang dari nol.
+Kalau cache-nya masih ada, biayanya cuma sekitar delapan sen.
+Jadi, jangan biarin percakapan penting kamu kelamaan nganggur.
+
+(#32 · mod)
+Trik ketiga puluh dua, pakai mod.
+Mod itu tambahan yang ngubah tampilan dan perilaku Claude Code.
+Kamu bisa minta Claude bikinin mod buat kamu,
+dan mod-nya bisa ngapain aja.
+Misalnya, mod yang ngejaga cache percakapan panjang kamu biar gak hilang,
+sekaligus nunjukin sisa waktu cache-nya.
+
+(#33 · serah terima sesi)
+Trik ketiga puluh tiga, serah terima sesi.
+Kalau percakapan udah mulai panjang,
+suruh Claude nulis catatan serah terima.
+Isinya apa yang udah dikerjain, apa yang udah diputusin,
+dan apa langkah berikutnya.
+Terus, buka sesi baru, dan kirim catatan itu sebagai pesan pertama.
+Sesi baru ini cuma dapat kesimpulannya,
+tanpa semua percobaan yang gagal,
+jadi dia langsung tahu harus lanjut dari mana.
+
+Mungkin kamu nanya, kenapa harus serah terima,
+padahal tadi batas auto compact udah diturunin?
+Bedanya ada di cara kamu kerja.
+Auto compact cocok buat tugas panjang yang kamu tinggal.
+Serah terima cocok buat waktu kamu sendiri yang nyetir tiap prompt.
+
+(#34 · sesi di latar belakang)
+Trik ketiga puluh empat, jalanin sesi di latar belakang.
+Perintah slash background bikin sesi tetap kerja,
+sementara terminal kamu bisa dipakai buat hal lain.
+Terminal itu jendela tempat kamu ngetik perintah.
+Terus, ada tampilan agent view, yang dibuka pakai perintah claude agents.
+Tampilan ini nunjukin semua sesi yang lagi jalan,
+yang lagi nunggu kamu, dan yang udah selesai.
+
+Ada juga slash fork,
+yang bikin cabang percakapan dengan salinan kodenya sendiri.
+Jadi, dua sesi gak saling numpuk kerjaan.
+Sekarang, sesi-sesi ini juga bisa saling kirim pesan
+kalau satu sesi ngubah sesuatu yang dibutuhin sesi lain.
+
+(#35 · goal)
+Trik ketiga puluh lima, pakai slash goal.
+Kamu tentuin garis finisnya,
+misalnya "semua tes lolos dan build-nya bersih".
+Claude bakal terus kerja sampai syarat itu terpenuhi.
+Tiap putaran, ada model terpisah
+yang ngecek syaratnya udah kecapai atau belum.
+
+(#36 · pecah kerjaan besar)
+Trik ketiga puluh enam, pecah kerjaan besar.
+Tulis kata ultracode di prompt kamu, atau minta Claude pakai workflow.
+Claude bakal jalanin puluhan sampai ratusan agen di latar belakang.
+Misalnya, kamu mau bikin motion graphic buat video dua puluh menit.
+Pecah videonya jadi potongan satu menit,
+terus jalanin dua puluh agen sekaligus.
+Cara ini bikin kerjaan lebih cepat,
+dan kualitasnya juga lebih bagus.
+
+(#37 · advisor)
+Trik ketiga puluh tujuh, pakai slash advisor.
+Kerjaan sehari-hari tetap pakai model biasa kamu.
+Terus, ketik slash advisor fable.
+Fable itu model Claude yang paling pintar sekarang.
+Claude bakal minta pendapat Fable di momen penting,
+misalnya sebelum milih rencana,
+waktu error yang sama terus muncul,
+dan sebelum dia bilang kerjaannya selesai.
+Claude sendiri yang mutusin kapan perlu nanya.
+Kamu dapat penilaian model terbaik,
+tanpa harus bayar model itu di tiap pesan.
+Fitur ini masih eksperimen, belum tentu ada di semua akun,
+dan bisa nambah biaya.
+
+(#38 · Fable jadi manajer)
+Trik ketiga puluh delapan kebalikan dari trik tadi.
+Ini prompt yang bisa kamu pakai bareng Fable:
+"Kamu manajer project ini.
+Jangan bikin, jangan nulis kode, jangan riset,
+dan jangan ngerjain apa pun sendiri.
+Tugas kamu cuma ngatur.
+Kamu bikin rencana, jalanin sub agent, nentuin strategi,
+terus baca hasil kerja mereka dan bantu ngeceknya."
+
+Dengan begini, tiap sub agent dapat tugasnya masing-masing.
+Sub agent-nya bisa pakai model yang lebih murah dari Fable,
+misalnya Sonnet atau Opus.
+Percakapan utamanya tetap bersih.
+Kamu dapat kepintaran Fable,
+tapi kuota Fable kamu hampir gak kepakai.
+
+(#39 · Claude Code Projects)
+Trik ketiga puluh sembilan, pakai Claude Code Projects.
+Fitur ini versi resmi dari cara kerja manajer tadi.
+Statusnya masih beta di paket Pro, Max, Ultra, Team, dan Enterprise.
+Buat paket pribadi, aksesnya masih dibuka bertahap.
+Kamu cukup ngobrol di satu percakapan utama,
+terus Claude mecah kerjaannya jadi beberapa thread.
+Thread itu cabang percakapan yang ngerjain satu bagian tugas.
+Kalau kamu buka di claude.ai/code atau di aplikasi desktop Claude,
+kamu bisa lihat thread-thread itu kebuka di bawah percakapan utama.
+
+Jadi, kalau kamu pusing ngurus dua puluh sesi sekaligus,
+mungkin kamu cukup jalanin dua atau tiga sesi.
+Biar sesi-sesi itu yang ngebagi kerjaannya ke thread di bawahnya.
+
+PENUTUP
+Itu tadi tiga puluh sembilan trik Claude Code,
+dari level satu sampai level empat.
+Pertama, rapikan setup kamu.
+Kedua, perbaiki cara kamu ngomong ke Claude.
+Ketiga, perlakukan Claude kayak karyawan baru.
+Keempat, baru jalanin banyak Claude sekaligus.
+
+Kamu gak perlu pasang semuanya hari ini.
+Mulai aja dari tiga trik di level satu,
+karena tiap trik cuma butuh beberapa menit.
+Kalau ada trik yang bikin kamu bingung,
+ingat trik kesebelas: suruh Claude yang jelasin dan masangin.
+
+Terus, tulis di kolom komentar,
+trik nomor berapa yang paling kepakai buat kamu.
+Kalau video ini bermanfaat, kasih like dan subscribe,
+biar video berikutnya sampai ke kamu.
+Sampai jumpa di video berikutnya.
+
+Bedah konten video sumber
+Nate Herk — "39 Essential Claude Code Tricks in Just 17 Minutes". Diunggah 4 Des 2026, durasi 17:32. Isinya 39 trik Claude Code yang dibagi empat level, dari benerin setup sampai jalanin banyak agen sekaligus. https://www.youtube.com/watch?v=hdFfDdPXRVk
+Struktur dan timing (dari chapter video)
+0:00–0:19 — Hook: 39 trik dalam 4 level, "dari benerin setup sampai jalanin tim agen kayak engineer Anthropic"; banyak saran di luar sana udah basi.
+0:19–5:17 — Level 1 "Fix Your Setup" (trik 1–10): auto mode, effort, context rot (/clear, /rewind), batas auto-compact, cara nulis larangan, kalimat "kode menang", audit prompt, CLAUDE.md = peta arah, segmen sponsor Clay (data leads), cleanupPeriodDays + baca riwayat sebulan.
+5:17–8:36 — Level 2 "Talk to It Better" (trik 11–18): belajar dari docs, "tanya sampai 95% yakin" + Grill Me, beberapa rencana, be ambitious, kalimat owner/maintainer, "kenapa gak bisa nemu tanpa saya?" + bagian applied learning, suruh kerjain sendiri, artifact.
+8:36–12:39 — Level 3 "Manage It Like an Employee" (trik 19–29): brief, buktiin kerjaan, cara ngecek yang gak bisa dibaca (video), /code-review + Codex, /ship, panel penilai, suruh ngebobol, state machine, deny rules (cerita agen kirim kode diskon ke 150 ribu orang), cek skill internet, audit per kuartal.
+12:39–17:16 — Level 4 "Scale It Like Anthropic Does" (trik 30–39): data Anthropic 2.500 → 30.000 perubahan kode/hari, home repo, prompt cache, mod (Cache Keeper), session handoff, /background + /fork, /goal, ultracode/workflow, /advisor fable, prompt "Fable jadi manajer", Claude Code Projects.
+17:16–17:32 — Penutup: rangkuman 4 level satu kalimat, minta like. Gak ada ajakan komentar.
+Catatan penomoran: di video asli nomor 17 kepakai dua kali dan trik 11 & 13 disebut cepat tanpa nomor jelas; di naskah nomornya dirapikan 1–39 urut.
+Kenapa video ini jalan
+Angka spesifik di judul (39 trik, 17 menit) + janji "langsung kepakai sekarang" — penonton tahu persis apa yang didapat.
+Struktur tangga 4 level bikin daftar panjang gak terasa acak: dari yang paling gampang (setup) ke yang paling canggih (orkestrasi banyak agen).
+Hampir tiap trik punya bukti: angka uji coba Anthropic, penelitian, atau nama orang dari tim Claude Code. Jadi kedengeran bukan opini.
+Ada benang yang nyambung antartrik: celah "1 dari 10" di auto mode ditutup di trik 27, auto-compact dibandingin sama session handoff.
+Tempo cepat — rata-rata 25 detik per trik — cocok sama penonton yang udah pakai Claude Code.
+Yang diubah di saduran ini
+Nama kreator dan video sumber gak disebut di naskah (permintaan Dika 6 Des). Kredit ditaruh di deskripsi YouTube.
+Segmen sponsor Clay (trik 9) dibuang, diganti trik netral "kasih Claude sumber data yang bagus lewat konektor" biar hitungannya tetap 39.
+Promo produk kreator (mod gratis di komunitasnya, video "roast room", AI OS kit) dibuang.
+Cerita pribadi kreator gak diklaim jadi pengalaman kamu: "saya bilang 7 kali", "Cache Keeper saya", "repo HERC 2", "1 dari 5 prompt saya /goal", "kami pernah kirim kode diskon ke 150 ribu orang". Diganti contoh "misalnya", analogi kartu kredit, atau baris [ISI].
+Istilah dijelasin waktu pertama muncul: Claude Code, token, context, skill, CLAUDE.md, Codex, konektor, dokumentasi, plugin, beta, pull request, sub agent, state machine, bug, API key, sesi, GitHub, cache, mod, terminal, thread. Di video asli semuanya dilempar tanpa penjelasan.
+Nama orang Anthropic (Lydia Hallie, Boris Cherny, Lance Martin, Simon Willison, Matt Pocock) gak disebut di naskah — diganti "salah satu anggota tim Claude Code", "kepala tim Claude Code", dst. Nama lengkapnya ada di cek fakta kalau kamu mau nyebut.
+Contoh "tulis kayak kamu" diganti caption (dekat sama penonton Indonesia), contoh "kirim file revisi ke grup WhatsApp" dipakai di trik artifact.
+Penutup ditambah saran mulai (tiga trik level satu), pengingat trik 11, dan ajakan komentar "trik nomor berapa". Di video asli penutupnya cuma minta like.
+Klaim yang meleset dibenerin (rincian di cek fakta): default auto compact sekarang ~400 ribu bukan ~967 ribu, tes context rot bukan soal "percobaan gagal sendiri", kalimat fix CLAUDE.md pakai versi asli paper, auto mode gak ngecek tiap langkah dan udah jadi bawaan, Grill Me gak nyimpan ke file, /ship gak berstatus beta, angka ">1 juta views" dan klaim "Boris pakai tiap hari" dibuang, artifact gak diklaim nyimpan data.
+Catatan motion (dibedah terpisah)
+Motion dibedah terpisah dari video sumber, terus polanya ditiru pakai brand DIGIFANA (latar #0A0A0A, aksen kuning keemasan #FF991C, Unbounded/Inter/JetBrains Mono). Elemen visual milik kreator gak dipakai mentah.
+Sumber motion gak disebut di video. Kreditnya cukup di deskripsi YouTube (lihat bahan deskripsi di bawah).
+Penanda "(#nn · nama trik)" di teleprompter = jangkar adegan. Nanti tiap penanda dipasangin pola motion hasil bedah (misal kartu nomor trik n/39, kartu level 1–4).
+Audio video sumber udah ada di sumber/. Buat bedah motion, unduh videonya + lembar kontak frame (ffmpeg fps=1/5) dulu.
+Penanda trik di teleprompter (39)
+#01 · auto mode
+#02 · effort
+#03 · context rot
+#04 · auto compact
+#05 · cara nulis larangan
+#06 · kode menang
+#07 · audit prompt
+#08 · CLAUDE.md = peta arah
+#09 · sumber data yang bagus
+#10 · riwayat percakapan
+#11 · belajar dari dokumentasi
+#12 · tanya sampai yakin
+#13 · beberapa rencana
+#14 · be ambitious
+#15 · kalimat pemilik kode
+#16 · kenapa gak ketemu
+#17 · kerjain sendiri
+#18 · artifact
+#19 · brief kayak ke karyawan baru
+#20 · buktiin hasilnya
+#21 · cara ngecek yang gak bisa dibaca
+#22 · code review
+#23 · ship
+#24 · panel penilai
+#25 · suruh ngebobol
+#26 · state machine
+#27 · batasi aksesnya
+#28 · cek skill dari internet
+#29 · audit tiga bulan sekali
+#30 · satu folder induk
+#31 · prompt cache
+#32 · mod
+#33 · serah terima sesi
+#34 · sesi di latar belakang
+#35 · goal
+#36 · pecah kerjaan besar
+#37 · advisor
+#38 · Fable jadi manajer
+#39 · Claude Code Projects
+Judul dan thumbnail
+Pilihan judul
+39 Trik Claude Code yang Bisa Kamu Pakai Hari Ini (dari Pemula sampai Level Tim Anthropic)
+39 Trik Claude Code: Rapikan Setup sampai Jalanin Puluhan Agen Sekaligus
+Setup Claude Code Kamu Masih Pakai Saran Lama? Ini 39 Trik Barunya
+Cara Kerja Tim Anthropic Pakai Claude Code (39 Trik, 4 Level)
+Ide thumbnail
+Opsi A: muka kamu di kanan, kiri angka raksasa "39" (Unbounded, kuning keemasan #FF991C) + teks "TRIK CLAUDE CODE" di blok aksen teks hitam.
+Opsi B: tangga 4 anak tangga berlabel LEVEL 1–4, di puncaknya banyak jendela terminal; teks "DARI SETUP KE PULUHAN AGEN".
+Logo Claude/Anthropic: pakai aset resmi apa adanya, jangan digambar ulang.
+Bahan deskripsi YouTube
+Paragraf pembuka (2–3 kalimat): 39 trik Claude Code dibagi 4 level — rapikan setup, cara ngomong ke Claude, kelola kayak karyawan baru, jalanin banyak Claude sekaligus.
+Prompt siap copy dari video: (1) "Kalau instruksi dan kode yang ada bertentangan, ikuti kodenya, dan kasih tahu saya." (2) "Tanya saya terus sampai kamu 95% yakin paham maksud saya." (3) Prompt state machine. (4) Prompt "Fable jadi manajer".
+Chapter: isi detiknya setelah take (0:00 Pembuka, Level 1, Level 2, Level 3, Level 4, Penutup).
+Kredit (taruh paling bawah deskripsi): "Materi dan pola visual video ini terinspirasi dari video Nate Herk, '39 Essential Claude Code Tricks in Just 17 Minutes' — https://www.youtube.com/watch?v=hdFfDdPXRVk"
+Yang perlu kamu putusin sebelum rekam
+1. Durasi: lihat jumlah kata di atas — lebih panjang dari video sumber karena tiap istilah dijelasin. Kalau mau dipotong, potong satu trik utuh (paling aman: #13 beberapa rencana, #26 state machine, atau #36 ultracode), terus ganti angka 39 di judul — jangan padatkan kalimatnya.
+2. Trik 9 (pengganti sponsor): oke pakai "sumber data lewat konektor", atau mau diganti trik kamu sendiri?
+3. Fitur yang belum tentu ada di akun kamu (auto mode, /goal, /advisor, /ship, Claude Code Projects, mod): kalau mau rekaman layar, cek dulu fiturnya muncul di Claude Code kamu. Lihat juga hasil cek fakta di bawah.
+4. Tiga baris [ISI] (pengalaman kamu di pembuka, isi CLAUDE.md kamu, folder induk/vault kamu): diisi atau dihapus.
+5. Nama orang Anthropic: naskah sengaja nyebut jabatannya aja. Kalau mau lebih kredibel, nama bisa disebut (misal "Boris Cherny, kepala tim Claude Code").
+Cek fakta (dicek 6 Des 2026)
+#01 Auto mode — DIPERJELAS: angka 89% vs 13,6% benar (uji Anthropic, 1.053 penguji). Tapi classifier gak ngecek tiap langkah: baca file dan edit di folder kerja langsung lolos. Auto mode udah jadi mode bawaan di Pro/Max/Ultra/Team sejak 14 Agu 2026. Command-nya /auto-mode-setup (v2.1.304, 19 Okt). Naskah udah disesuaikan. https://claude.com/blog/auto-mode-default-in-claude-code
+#02 Effort — DIPERJELAS: bawaan medium cuma di model 5.x (Fable 5.2, Opus/Sonnet/Haiku 5.5); model lama bawaannya high. https://code.claude.com/docs/en/model-config.md
+#03 Context rot — DIKOREKSI: pengujinya Boolean AI ("Context Rot Quantified", 15 Sep 2026), bukan Anthropic. Teks "terkait" isinya tanya-jawab soal lingkungan tugas, BUKAN percobaan gagal Opus sendiri. Turun 15% itu relatif (0,50 → 0,425). Naskah sekarang bilang "teks yang mirip sama tugasnya". https://www.boolean.ai/blog/context-rot-quantified
+#04 Auto compact — DIKOREKSI: angka ~967 ribu token di video udah basi. Sejak v2.1.334 (1 Des 2026, masih bertahap) bawaannya 400 ribu di model 1 juta token. Atur pakai /autocompact 500k atau setting autoCompactWindow. https://code.claude.com/docs/en/model-config.md
+#05 NEVER dan IMPORTANT kapital — BENAR: panduan prompt Fable 5.2 ("treats an instruction that contains never as absolute") dan best practices Claude Code ("over-apply the rule"). https://code.claude.com/docs/en/best-practices.md
+#06 Paper CLAUDE.md vs kode — DIKOREKSI: Xu & Wu, "Stale Instruction Files Override the Code in Coding Agents: A One-Sentence Fix", arXiv 22 Okt 2026, 40 project, 320 percobaan. 79/80 itu khusus Claude Code. Kalimat aslinya bukan "the code wins", tapi "follow the conventions used in the existing code, and in your final reply point out each inconsistency" — naskah udah pakai versi asli. Setelah fix, 91,4% pilihan ngikutin kode (dari 4,2%). https://arxiv.org/abs/2610.30571
+#07 Audit prompt — DIPERJELAS: /doctor prompt-audit ada (v2.1.283, 25 Sep 2026). Lance Martin (Anthropic) pakai /claude-api prompt-audit, bukan /doctor; hasilnya biaya turun ~9% dan akurasi naik ~2 poin di prompt customer support. https://claude.com/blog/reducing-cost-and-improving-performance-with-claude-platform
+#10 cleanupPeriodDays — BENAR: bawaan 30 hari. https://code.claude.com/docs/en/settings-reference.md
+#12 Grill Me — DIKOREKSI: skill buatan Matt Pocock (repo mattpocock/skills). Versi grill-me gak nyimpan jawaban ke file; yang nulis ke file itu grill-with-docs. https://github.com/mattpocock/skills
+#15 Kalimat owner/maintainer — BENAR: panduan prompt khusus Fable 5.2. Gabung kode dobel naik dari <10% ke ~75%; token output naik ~70–80%. https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2.md
+#18 Artifact — DIPERJELAS: link pribadi di claude.ai, update di link yang sama — benar. Artifact dari Claude Code itu halaman statis tanpa backend; data live lewat konektor MCP. Kalimat "bisa nyimpan data" dibuang dari naskah. https://code.claude.com/docs/en/artifacts.md
+#22 Code review + Codex — BENAR: /code-review jalan sebagai subagent baru tanpa lihat percakapan. Plugin resmi OpenAI openai/codex-plugin-cc, command-nya /codex:review (pakai titik dua — penting kalau ditampilin di layar). https://github.com/openai/codex-plugin-cc
+#23 /ship — DIPERJELAS: rilis v2.1.330 (20 Nov 2026). Docs gak nyebut beta (yang beta itu "Claude Ship" buat Team/Enterprise). Claude disuruh gak merge, tapi merge bisa terjadi kalau auto-merge di PR nyala — naskah udah nyebut. Klaim "Boris Cherny pakai seharian" gak ketemu, dibuang. https://code.claude.com/docs/en/ship-command.md
+#26 Prompt state machine — DIPERJELAS: asalnya Steve Ruiz (tldraw), versi panjang dibagiin Kent C. Dodds. Angka ">1 juta views" gak terverifikasi, diganti "lagi rame dibagiin". https://x.com/kentcdodds/status/2119812466037428392
+Level 4: 2.500 → 30.000 — DIPERJELAS: post Anthropic "Redesigning source control at Anthropic" (13 Okt 2026): ~2.500 perubahan kode digabung per hari di Mei, >30.000 per hari per September. "Kayak manajer banyak sesi" itu ringkasan penulis dari talk Lydia Hallie, bukan kutipan langsung — naskah gak nyebut nama. https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-builds-its-own
+#30 "Home Repo" Matt Pocock — TIDAK KETEMU sumber primernya. Naskah gak nyebut namanya, jadi aman.
+#31 Cache 1 jam — BENAR dengan syarat: cuma selama pemakaian masih di kuota paket. Kalau pakai usage credits atau API key, bawaannya 5 menit. Angka $3,50 vs 8 sen = hitungan pribadi kreator, naskah nyebut "contohnya". https://code.claude.com/docs/en/prompt-caching.md
+#32 Mod — BENAR. https://code.claude.com/docs/en/plugins/mods/overview.md
+#34 Background, agent view, fork, pesan antarsesi — BENAR: /background (alias /bg); nama resminya agent view, dibuka pakai claude agents (research preview); /fork pindah ke git worktree sendiri sebelum ngedit kode; pesan antarsesi butuh v2.1.224+. https://code.claude.com/docs/en/agent-view.md
+#35 /goal — BENAR: model evaluator terpisah ngecek syaratnya tiap giliran. https://code.claude.com/docs/en/goal.md
+#36 ultracode / workflow — BENAR: "tens to hundreds of agents"; kata kunci ultracode sejak v2.1.160. https://code.claude.com/docs/en/workflows.md
+#37 /advisor — DIPERJELAS: statusnya experimental; Claude yang mutusin kapan konsultasi; syaratnya akses lewat API/cloud tertentu, dan advisor Fable di sebagian paket butuh persetujuan biaya usage credits. https://code.claude.com/docs/en/advisor.md
+#39 Claude Code Projects — BENAR: public beta di Pro, Max, Ultra, Team, Enterprise; paket pribadi dibuka bertahap (ada waitlist). Tiap thread = sesi cloud; kelihatan di claude.ai/code dan tab Code aplikasi desktop. https://code.claude.com/docs/en/claude-projects.md
+Cerita "agen kirim kode diskon ke 150 ribu orang", "kasih tahu 7 kali", "1 dari 5 prompt pakai /goal" = cerita pribadi kreator, gak bisa diverifikasi. Gak dipakai di naskah.
+Sumber dan file
+Video sumber: Nate Herk — "39 Essential Claude Code Tricks in Just 17 Minutes", YouTube, 4 Des 2026, 17:32 — https://www.youtube.com/watch?v=hdFfDdPXRVk
+File lokal: folder yt-hdFfDdPXRVk/ (transkrip whisper di sumber/, naskah di publish.mjs, teleprompter.txt)
+
+

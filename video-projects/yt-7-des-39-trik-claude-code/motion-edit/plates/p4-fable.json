@@ -1,0 +1,94 @@
+{
+ "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2",
+ "title": "Prompting Claude Fable 5.2 - Claude Platform Docs",
+ "w": 1280,
+ "h": 900,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "Say who owns the code##2": [
+   [
+    296,
+    112.8,
+    224.3,
+    25
+   ]
+  ],
+  "You are the owner and long-term maintainer of this codebase, and its design is up to you.": [
+   [
+    313,
+    322.6,
+    171.6,
+    16
+   ],
+   [
+    484.6,
+    322.6,
+    70.2,
+    16
+   ],
+   [
+    484.6,
+    322.6,
+    70.2,
+    16
+   ],
+   [
+    554.8,
+    322.6,
+    413.4,
+    16
+   ],
+   [
+    968.2,
+    322.6,
+    7.8,
+    16
+   ],
+   [
+    313,
+    341.6,
+    31.2,
+    16
+   ]
+  ],
+  "in under 10 percent of runs without the sentence": [
+   [
+    334,
+    434.6,
+    339.5,
+    19
+   ]
+  ],
+  "in about 75 percent of runs with it": [
+   [
+    705.9,
+    434.6,
+    234.1,
+    19
+   ]
+  ],
+  "output tokens rose by about 70 to 80 percent": [
+   [
+    421.3,
+    470.6,
+    315.4,
+    19
+   ]
+  ],
+  "the model made changes nobody had asked for": [
+   [
+    769.2,
+    470.6,
+    174.8,
+    19
+   ],
+   [
+    296,
+    491.6,
+    149.1,
+    19
+   ]
+  ]
+ }
+}

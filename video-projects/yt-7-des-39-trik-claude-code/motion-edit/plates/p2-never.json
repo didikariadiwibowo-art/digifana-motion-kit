@@ -1,0 +1,56 @@
+{
+ "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2",
+ "title": "Prompting Claude Fable 5.2 - Claude Platform Docs",
+ "w": 1100,
+ "h": 900,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "Be explicit about exceptions.": [
+   [
+    293.5,
+    259.5,
+    204,
+    19
+   ]
+  ],
+  "The model treats an instruction that contains": [
+   [
+    500.7,
+    259.5,
+    313,
+    19
+   ]
+  ],
+  "as absolute": [
+   [
+    348.2,
+    280.5,
+    79.1,
+    19
+   ]
+  ],
+  "ask for approval before deleting files": [
+   [
+    569.7,
+    280.5,
+    221.5,
+    19
+   ],
+   [
+    293.5,
+    301.5,
+    29.6,
+    19
+   ]
+  ],
+  "never delete files": [
+   [
+    410.7,
+    301.5,
+    120.3,
+    19
+   ]
+  ]
+ }
+}

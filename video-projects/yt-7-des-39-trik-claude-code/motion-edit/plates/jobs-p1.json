@@ -1,0 +1,37 @@
+[
+ {
+  "name": "p1-auto89",
+  "url": "https://claude.com/blog/auto-mode-default-in-claude-code",
+  "w": 1280,
+  "h": 900,
+  "scheme": "light",
+  "scroll": "Auto mode outperforms manual permissions on safety",
+  "off": 250,
+  "marks": [
+   "Auto mode outperforms manual permissions on safety",
+   "1,053 paid professional testers",
+   "human review caught just 13.6% of dangerous commands",
+   "auto mode caught 89%",
+   "The testers caught the dangerous command just 13.6% of the time",
+   "auto mode blocked 89% of the same commands"
+  ]
+ },
+ {
+  "name": "p1-effort",
+  "url": "https://code.claude.com/docs/en/model-config",
+  "w": 1280,
+  "h": 900,
+  "scheme": "dark",
+  "scroll": "Each level trades token spend against capability.",
+  "off": 200,
+  "marks": [
+   "Each level trades token spend against capability.",
+   "The default on the Fable 5.2, Opus 5.5, Sonnet 5.5, and Haiku 5.5 models",
+   "max may show diminishing returns and is prone to overthinking",
+   "Hard problems you want Claude to work through without you",
+   "Work where verification matters or edge cases are likely"
+  ],
+  "wait": 5000,
+  "css": "html,body,*{scroll-behavior:auto !important}"
+ }
+]

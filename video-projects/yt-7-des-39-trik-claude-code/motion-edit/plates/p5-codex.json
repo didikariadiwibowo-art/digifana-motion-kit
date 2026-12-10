@@ -1,0 +1,51 @@
+{
+ "url": "https://github.com/openai/codex-plugin-cc",
+ "title": "GitHub - openai/codex-plugin-cc: Use Codex from Claude Code to review code or delegate tasks. · GitHub",
+ "w": 898,
+ "h": 900,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "Codex plugin for Claude Code": [
+   [
+    30,
+    120,
+    432.2,
+    38
+   ]
+  ],
+  "Use Codex from inside Claude Code for code reviews": [
+   [
+    30,
+    188.6,
+    385.3,
+    18
+   ]
+  ],
+  "/codex:review": [
+   [
+    67.4,
+    356.8,
+    106.5,
+    16
+   ]
+  ],
+  "for a normal read-only Codex review": [
+   [
+    183.5,
+    354.8,
+    262.9,
+    18
+   ]
+  ],
+  "/plugin install codex@openai-codex": [
+   [
+    46,
+    853.2,
+    278.4,
+    16
+   ]
+  ]
+ },
+ "clipx": 35
+}

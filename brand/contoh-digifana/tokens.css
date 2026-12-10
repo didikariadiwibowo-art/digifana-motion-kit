@@ -1,0 +1,31 @@
+/* DIGIFANA brand tokens — dikonfirmasi Dika 4 Okt 2026, ditegaskan 5 Okt 2026.
+   Oranye lama #E8430A + Poppins = PENSIUN.
+   Font ada di assets/fonts/ tiap rig; sesuaikan path url() di bawah.
+   Logo sejak 31 Okt 2026 = file digifana-logo.svg (D-mark + wordmark digifana), bukan tile huruf. */
+@font-face { font-family: "Unbounded"; src: url("fonts/Unbounded-600.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Unbounded"; src: url("fonts/Unbounded-700.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "Inter"; src: url("fonts/Inter-400-latin.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Inter"; src: url("fonts/Inter-700-latin.woff2") format("woff2"); font-weight: 700; }
+
+:root {
+  --dg-bg: #0a0a0a;          /* latar */
+  --dg-acc: #ff991c;         /* aksen kuning keemasan: highlight, angka, kata kunci */
+  --dg-btn: #ff991c;         /* tombol / pill CTA (sejak 31 Okt 2026; #f0953c pensiun) */
+  --dg-btn-hover: #ffb24d;
+  --dg-ink-on-acc: #0a0a0a;  /* teks di atas aksen = hitam */
+  --dg-txt: #ffffff;
+  --dg-mut: rgba(255, 255, 255, 0.62);
+  --dg-panel: rgba(255, 255, 255, 0.05);
+  --dg-line: rgba(255, 255, 255, 0.09);
+  --dg-radius-card: 28px;
+  --dg-radius-hl: 6px;
+  --dg-display: "Unbounded", "Inter", system-ui, sans-serif; /* judul & angka: 600/700 */
+  --dg-body: "Inter", system-ui, -apple-system, sans-serif;   /* isi, label, caption: 400/700 */
+}
+
+/* blok highlight ala hero digifana.id: "Walau kamu lagi tidur." */
+.dg-hl { background: var(--dg-acc); color: var(--dg-ink-on-acc); border-radius: var(--dg-radius-hl);
+  padding: 0 .12em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+/* .dg-tile = tile huruf lama, sisa untuk monogram kecil; logo brand pakai digifana-logo.svg */
+.dg-tile { display: inline-flex; align-items: center; justify-content: center; border-radius: 22%;
+  background: var(--dg-acc); color: var(--dg-ink-on-acc); font: 700 1em var(--dg-display); }

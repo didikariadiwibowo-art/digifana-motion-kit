@@ -1,0 +1,46 @@
+{
+ "url": "https://www.boolean.ai/blog/context-rot-quantified",
+ "title": "Context Rot Quantified - Boolean",
+ "w": 1100,
+ "h": 900,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "There is a quantifiable degradation in task performance": [
+   [
+    230,
+    375.8,
+    400.4,
+    18
+   ]
+  ],
+  "Claude Opus 5 is very good at ignoring unrelated context": [
+   [
+    748.9,
+    479.8,
+    107.3,
+    18
+   ],
+   [
+    230,
+    505.8,
+    301,
+    18
+   ]
+  ],
+  "loses 15% of solved tasks at 250k tokens of context relevant to the task at hand": [
+   [
+    563.4,
+    505.8,
+    298,
+    18
+   ],
+   [
+    230,
+    531.8,
+    274.7,
+    18
+   ]
+  ]
+ }
+}

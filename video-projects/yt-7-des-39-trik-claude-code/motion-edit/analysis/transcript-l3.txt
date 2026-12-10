@@ -1,0 +1,431 @@
+[   0.00] Kamu udah pake cloud code setiap hari, tapi hasilnya kadang bagus kadang ngaco
+[   4.18] Bisa jadi masalahnya itu bukan dari cloud code kamu
+[   6.48] Banyak setup cloud code itu masih jalan pake saran yang lama
+[   9.44] Yang ditulis buat model AI versi sebelumnya
+[  11.90] Padahal modelnya itu udah ganti dan fiturnya udah nambah banyak
+[  15.10] Buat yang baru dengar, cloud code itu adalah cloud yang kerja langsung di komputer kamu
+[  18.80] Dia bisa baca folder, bikin, dan ngedit file sampai jalanin perintah sendiri
+[  23.12] Di video ini, gue bakal kasih 39 trik cloud code terbaru
+[  27.08] triknya gue bagi jadi 4 level dan bisa kamu pakai hari ini juga ya
+[  30.98] level pertama itu kita rapikan setup kamu terlebih dahulu
+[  34.22] kemudian level kedua kita perbaiki cara kamu ngomong ke Cloudy
+[  37.62] level ketiga kita perlakukan Cloudy kayak karyawan baru
+[  40.66] level keempat kita jalanin banyak Cloudy sekaligus
+[  44.20] persis kayak cara kerja tim di antropik, perusahaan pembuat si cloud ini
+[  48.52] kalau misalkan nanti ada trik yang kedengarannya ribet
+[  51.16] di level kedua, gua bakal kasih cara paling gampang buat masangnya
+[  55.02] nah, sebagian besar trik ini udah gua pakai buat pekerjaan automation gua setiap hari
+[  59.76] kita mulai dari level 1 terlebih dahulu, yaitu ngerapiin setupnya
+[  63.34] tiap trik di level ini cuma butuh beberapa menit buat dipasang
+[  67.18] trik pertama yaitu adalah pakai auto mode
+[  69.36] dulu tiap cloud mau jalan perintah
+[  71.72] dia minta izin dulu ke kamu
+[  73.22] jadi kamu harus klik allow terus-terusan
+[  75.52] di auto mode langkah ini jelas aman
+[  77.84] kayak baca file kemudian langsung jalan
+[  79.92] langkah yang lain dicek terlebih dahulu sama model AI kedua
+[  83.40] Langkah yang aman disetujui, sedangkan langkah yang berisiko kita blokir
+[  87.20] Di paket berbayar, auto mode sekarang udah jadi mode bawaan
+[  90.56] Kalau di cloud kamu belum aktif, tekan shift-nya beberapa kali sampai ketemu auto mode
+[  95.28] Menurut uji cobaan tropik sendiri, auto mode berhasil ngeblokir 89% perintah berbahaya
+[ 101.34] Orang yang ngecek manual cuma nangkep sekitar 14%
+[ 104.64] Tapi artinya masih ada sekitar 1 dari 10 perintah berbahaya yang lolos
+[ 109.64] Nah, celah ini nanti kita tutup di level ketiga.
+[ 112.18] Terus, kalau auto mood malah sering ngeblokir kerjaan biasa,
+[ 115.54] jalankan slash auto mood setup,
+[ 117.42] biar dia belajar mana yang normal buat kamu.
+[ 119.68] Trick yang kedua, atur effort.
+[ 121.38] Effort itu pengaturan buat nentuin seberapa keras cloud mikir.
+[ 124.94] Mulai aja dari medium, terus naikin atau turunin sesuai kebutuhan kamu aja.
+[ 129.18] Level high ke atas jarang banget kamu butuhkan.
+[ 131.58] Kecuali tugasnya memang benar-benar kompleks dan berat.
+[ 134.50] Misalnya mengurai masalah di kode yang gede banget.
+[ 137.24] Kalau cuma nulis email, ngerapiin file, atau bikin slide, medium itu udah cukup.
+[ 141.46] Kemudian, effort yang kelewat tinggi malah bisa bikin cloud mikir kebanyakan.
+[ 145.18] Hasilnya nggak lebih bagus, tapi kuotamu malah lebih cepat abis.
+[ 148.64] Jadi, sesuaikan saja effort sama tugasnya.
+[ 151.08] Kemudian, trik yang ketiga, itu ada yang namanya context root.
+[ 153.96] atau bahasa gampangnya itu ingatan cloud yang makin kotor
+[ 157.54] konteks itu semua isi percakapan yang lagi diingat cloud
+[ 161.34] isi ini dihitung pakai token
+[ 162.82] yaitu potongan kata yang dipakai AI buat ngitung panjang teks
+[ 166.76] bulan September ada perusahaan riset AI yang menguji model opus 5 ini
+[ 170.72] mereka memasukkan teks banyak 250 ribu token ke percakapan
+[ 174.96] kalau teksnya nggak nyambung sama tugasnya hasil kerjanya hampir sama aja tapi kalau teksnya mirip
+[ 181.06] sama tugas yang lagi dikerjain tingkat keberhasilannya turun sekitar 15 persen
+[ 185.82] artinya percakapan yang penuh hal mirip tapi nggak kepake bikin kloider lebih gampang salah
+[ 191.26] fokus contoh yang paling sering percobaan yang gagal tadi Jadi kalau kamu udah ngoreksi kalau
+[ 196.24] D2 kali dan masih salah ketik slash clear terus mulai dari awal kamu juga bisa pakai slash rewind
+[ 201.58] buat mundur ke titik sebelum dia salah tapi sebelum percakapannya dihapus masukin dulu pelajarannya ke
+[ 207.04] instruksi atau skill kamu skill itu adalah kumpulan instruksi yang siap pakai buat satu jenis tugas dengan begitu
+[ 214.18] kesalahan yang sama nggak akan terulang lagi
+[ 216.96] trik keempat masih soal ingatan cloud ini
+[ 219.20] kalau percakapan udah kepanjangan cloud otomatis meringkasnya
+[ 222.80] fitur ini namanya adalah auto compact
+[ 224.80] di versi lama ringkasan ini baru jalan kalau percakapannya udah hampir 1 juta token
+[ 229.16] itu kegedean karena cloud keburu masuk ke zona ingatan kotor tadi
+[ 232.94] di versi terbaru batas bawaan udah diturunin jadi sekitar 400 ribu token
+[ 237.70] jadi update dulu cloud health kamu kemudian kalau mau ngatur sendiri
+[ 241.70] ketik slash auto compact terus tulis batas yang kamu mau batas yang lebih rendah berguna banget
+[ 246.62] buat tugas panjang yang kamu tinggal semalaman memang ada untuk ruginya karena makin sering
+[ 251.72] diringkas makin banyak detail yang ikut kebuang jadi coba dulu terus lihat mana yang cocok buat
+[ 257.24] kerjaan kamu trik kelima ini adalah cara nulis larangannya atau yang nggak boleh dilakukan ya
+[ 262.14] Banyak orang nulis larangan di instruksi pakai huruf kapital semua
+[ 265.26] Misalnya never atau important
+[ 267.32] Menurut Antopic, model terbaru menganggap kata never sebagai aturan mutlak
+[ 272.10] Terus kata important itu yang ditulis kapital bikin kloje nerapin aturan kebablasan
+[ 277.50] Jadi kasih alasan di tiap aturannya
+[ 279.80] Kalau tulis apa yang harus dilakukan
+[ 281.86] Misalnya, jangan tulis jangan pernah hapus file
+[ 284.52] Tulis aja tanya dulu sebelum kamu hapus file
+[ 287.42] Kalau ada yang beneran nggak boleh terjadi sama sekali, taruh aturannya di pengaturan izin, bukan di instruksi
+[ 292.82] Persoalan ini nanti kita akan bahas ke level ketiga
+[ 295.16] Trick 6, cuma satu kalimat, tapi efeknya besar
+[ 298.14] Bulan Oktober, ada penelitian yang nguji agent coding, termasuk Cloud Code dan Codec, di 40 projek
+[ 303.68] Codec itu agent coding buatan OpenAI
+[ 305.40] Di tiap projek, file instruksinya sengaja dibikin bertentangan sama kodenya
+[ 309.28] Di Cloud Code, file instruksi ini namanya raqcloud.md, yaitu file yang dibaca Cloud-D tiap kali mulai kena
+[ 314.66] bekerja hasilnya cloud code sadar ada yang nggak cocok di 79 dari 80 percobaan tapi
+[ 320.78] kebanyakan pilihannya tetap mengikuti file instruksi yang udah basi dan solusinya adalah
+[ 325.34] tambahkan kalimat ini ke cloud.md global kamu kalau dokumentasinya dan kode yang ada
+[ 330.72] bertentangan itu adalah kebiasaan di kode yang ada terus sebutin tiap perbedaan yang kamu
+[ 335.16] temuin di jawaban akhir nah dengan kalimat itu sekitar 91% pilihan agenya itu mengikuti
+[ 340.80] kodenya kamu juga jadi tahu bagaimana dari instruksi kamu yang udah basi ketujuh adalah buat menemukan
+[ 346.80] instruksi basi yang lain ketika slash dr.rom audit fitur ini ngecek cloud.md skill dan agen kamu terus
+[ 353.04] nyari kebiasaan yang ditulis buat model lama habis itu dia kasih tahu bagaimana yang sebaiknya dibuang
+[ 358.30] Salah satu orang tim antropik pernah nyoba audit prom yang mirip
+[ 361.60] Ke prom pelayanan pelanggan
+[ 362.90] Hasilnya, biayanya turun sekitar 9%
+[ 365.34] Dan akurasinya itu malah naik sedikit
+[ 367.52] Trik ke delapan, isi cloud.md cuma sama hal yang nggak bisa dilihat oleh Cloudy
+[ 371.70] Cloud bisa baca kode dan folder kamu sendiri
+[ 374.08] Jadi, kamu nggak perlu menjelaskan isi folder atau teknologi yang kamu pakai
+[ 378.24] Penjelasan kayak gitu cuma ngabisin tempat.
+[ 380.14] Isi yang paling berguna justru semacam peta arah.
+[ 382.68] Misalkan, catatan bisnis kamu ada di folder mana.
+[ 385.42] Aset brand kamu itu ada di mana.
+[ 387.20] Dan tantri video kamu itu disimpan di mana.
+[ 389.60] Jadi, cloud itu tahu harus nyari kemana tiap kali ngebutuhin sesuatu.
+[ 393.06] Jadi, cloud tahu harus...
+[ 394.20] nyari atau
+[ 395.08] ambil source bahannya itu
+[ 396.96] dari folder yang mana
+[ 397.94] kemudian trik yang ke sembilan
+[ 399.08] kasih cloud sumber data yang bagus
+[ 400.72] kalau kamu nyuruh cloud
+[ 401.74] nyari data lewat pencarian web
+[ 403.18] secara itu memang bisa jalan
+[ 404.40] tapi prosesnya lama
+[ 405.70] dan datanya sering tipis
+[ 407.04] lebih bagus kalau cloud
+[ 408.26] disambungin langsung
+[ 409.16] ke sumber datanya
+[ 410.10] misalkan ke google drives
+[ 411.54] spreadsheet atau database kamu semuanya lewat konektor yaitu jembatan yang bikin cloud bisa
+[ 416.40] baca dan nulis di aplikasi lain makin bagus data yang masuk makin bagus juga hasil yang keluar
+[ 421.38] trik ke-10 ganti satu pengaturan bawaan menghapus riwayat percakapan kamu setelah 30 hari kalau mau
+[ 427.44] disimpan lebih lama ubah pengaturan ke jumlah hari yang kamu mau terus lu cloud baca semua percakapan
+[ 434.16] kamu sebulan terakhir minta dia nyari hal apa aja yang terus-terusan kamu jelasin ulang misalnya
+[ 438.78] ternyata kamu udah berkali-kali bilang jangan timpa kerjaan sesi yang lain Nah dari situ kamu bisa
+[ 443.88] bikin skill atau aturan buat hal-hal yang kamu ulang kalau setup kamu udah rapi yang paling
+[ 449.10] berikutnya adalah cara kamu ngomong ke cloud ini yang level kedua trik 11 belajar cloud langsung
+[ 454.20] dari cloud cara paling gampang buat ngerti cloud adalah ngasih dokumentasinya ke cloud terus minta
+[ 459.16] dia jelasin ke kamu dokumentasi itu buku panduan resmi dari pembuat cloud jadi kalau ada
+[ 464.32] trik di video ini yang kedengarannya berguna tapi kamu belum ngerti minta aja cloud yang masangin
+[ 469.24] buat kamu trik 12 itu adalah satu kalimat yang perlu kamu taruh di akhir semua prom kalimatnya
+[ 474.82] itu begini tanya gua terus sampai kamu 95% yakin dan paham dengan konteks yang gua maksudkan
+[ 481.48] Dengan kalimat ini, cloud nemuin bagian yang belum kamu pikirkan, sebelum dia memulai bikin apapun
+[ 487.44] Buat project yang lebih gede, ada skill namanya Grill Me
+[ 490.28] Skill ini nanya kamu satu persatu sampai semuanya detailnya itu jelas
+[ 494.44] Ada juga versi yang nyimpen keputusan kamu di file catatan, namanya adalah Grill with Doc
+[ 499.24] Kemudian trik ke 13, minta beberapa rencana sekaligus
+[ 502.60] Suruh Claude bikin satu rencana awal
+[ 504.70] Terus bikin rencana lain dari sudut pandang yang berbeda
+[ 507.64] Habis itu, tanya dia rencana mana yang paling mungkin berhasil
+[ 511.08] Dan kenapa
+[ 511.78] Kamu juga bisa nyuruh tiap rencana
+[ 513.92] Sengambil sudut pandang orang tertentu
+[ 515.94] Misalnya pemilik bisnis, pelanggan, ataupun investor
+[ 518.92] Ini trik ke-14
+[ 519.86] Cuma 2 kata
+[ 520.72] Yaitu be ambitious
+[ 521.88] Artinya kamu minta cloud kerja lebih ambisius
+[ 524.66] Soalnya cloud sendiri bikin versi paling sederhana
+[ 527.34] Yang penting itu jalan
+[ 528.90] Jadi kalau kamu nyuruh bikinin halaman pengaturan
+[ 531.74] Tambahin kalimat be ambitious
+[ 533.82] Terus jalanin hasil lengkapnya seperti apa
+[ 536.22] Misalnya, tampilan waktu datanya masih kosong, pesan waktu ada error, dan tombol simpan yang beneran nyimpan
+[ 542.24] Trik ini sebenarnya bukan cuma soal cara ngomong
+[ 544.86] Trik ini soal kerjaan apa aja yang kamu serahkan ke AI
+[ 547.90] Mulai biasain nyerahin lebih banyak kerjaan ke AI asal kamu jelasin hasil yang bagus itu seperti apa
+[ 554.30] Kemudian, trik ke lima belas
+[ 555.92] Satu kalimat dari panduan prom resmi Antropik
+[ 558.12] Kalimatnya itu seperti ini
+[ 559.14] You are the owner and long term maintainer of this code base
+[ 563.00] And its design is up to you
+[ 565.30] Artinya, kamu pemilik dan penanggung jawab jangka panjang kode ini
+[ 569.10] Dan desainnya kamu yang nentuin
+[ 571.14] Di uji coba Antropik, kalimat ini bikin model Fable jauh lebih rajin kerapiin kode yang double
+[ 576.30] Tadinya cuma di bawah 10% percobaan, naik jadi sekitar 75%
+[ 581.54] Tapi token yang kepakai naik sekitar 70-80%.
+[ 585.42] Dan dia bisa ngubah hal yang nggak kamu minta.
+[ 588.48] Jadi, jangan pakai kalimat ini buat perbaikan kecil.
+[ 591.66] Intinya adalah kalimat ini bikin AI merasa kerjaan itu miliknya sendiri.
+[ 595.92] Kita masuk ke trik 16.
+[ 597.08] Buat waktu cloud.
+[ 598.34] ngelewatin sesuatu yang harusnya dia bisa temuin sendiri.
+[ 601.84] Tanya aja seperti ini, kenapa kamu nggak bisa nemuin itu tanpa saya?
+[ 605.42] Cloud bakal nelusurin ulang langkahnya, terus ngasih tau di mana dia salah jalan.
+[ 609.64] Nah, kemudian habis itu bilang, oke update instruksi kamu biar ini nggak kejadian lagi.
+[ 614.66] Simpan pelajarannya di satu bagian khusus di cloud.md.
+[ 617.56] Satu baris pendek buat tiap pelajaran.
+[ 619.42] Jadi, satu kesalahan cukup terjadi sekali, terus langsung jadi aturan.
+[ 623.74] Kita masuk ke trik 17
+[ 624.98] Suruh cloud ngerjain tugasnya sendiri
+[ 627.24] Sering banget cloud itu ngasih kamu daftar lengkap
+[ 629.86] Misalnya install ini dulu atau buka pengaturan itu
+[ 632.58] Padahal banyak langkah yang bisa dia kerjakan sendiri
+[ 635.14] Jadi tanya balik, bisa kamu ngerjain sendiri nggak?
+[ 637.58] Misalkan seperti itu ya
+[ 638.46] Dan seringnya pasti akan dia jawab seperti ini
+[ 640.40] Iya benar, saya bisa ngerjain itu sendiri
+[ 642.20] Biasain nolak dulu
+[ 643.22] Lihat sejauh mana dia bisa jalan sebelum kamu harus turun tangan
+[ 647.06] Trik ke 18 itu adalah pakai artifact
+[ 649.30] temen-temen ya biasanya hasil kerja Cloud kamu salin ke Google Docs atau file-nya kamu kirim
+[ 654.20] bolak-balik ke grup WhatsApp tiap ada revisi sekarang kamu tinggal minta Cloud nerbitin
+[ 658.76] hasilnya sampai ke Artifact Artifact itu adalah halaman yang bisa dibuka lewat link pribadi di
+[ 664.12] Cloud AI isinya bisa dashboard slide presentasi tracker atau apapun tiap kali ada update isi
+[ 669.10] linknya itu ikut berubah jadi tim kamu itu tinggal klik link yang sama dan semuanya udah
+[ 673.64] versi yang terbaru. Sekarang kita masuk ke level yang ketiga. Nah semua trik tadi bikin cloud
+[ 678.74] kerja lebih bagus selama kamu awasin. Level ketiga bikin kamu bisa berhenti untuk mengawasi.
+[ 683.48] Kuncinya perlakukan cloud kayak karyawan baru kamu. Nah kemudian trik ke-19 kasih brief kayak
+[ 688.82] ke karyawan baru. Selalu kasih tahu tujuan kamu, jelasin hasil yang bagus itu seperti apa.
+[ 693.82] Kemudian kasih contohnya termasuk contoh yang jelek
+[ 696.18] Misalnya kamu mau nulis caption gaya kamu gitu ya
+[ 699.50] Kasih 10 caption terbaik kamu
+[ 700.96] Terus beberapa caption yang sepi respon misalkan ya
+[ 703.68] Kemudian suruh dia bikin panduan gaya nulis dari situ
+[ 706.32] Nah jadi tiap kali kamu butuh tulisannya kedengeran itu seperti kamu
+[ 710.14] Kita masuk ke trik 20
+[ 711.46] Suruh dia bikin hasil kerjanya
+[ 713.34] Hasil pertama dari EA itu biasanya baru 60% sampai 70% itu jadi
+[ 718.10] Nah kemudian habis itu kamu yang harus ngecek dan ngasih masukan dan nyuruh ulang
+[ 722.34] Sampai hasilnya 90% itu jadi
+[ 724.40] Jadi tanya ke diri kamu sendiri
+[ 725.96] Gimana cara gue ngecek kerjaan ini secara manual?
+[ 728.88] Standar apa yang akan gue pakai?
+[ 730.62] Kasih tau semua itu
+[ 731.76] cloud. Terus suruh dia ngecek kerjaannya
+[ 733.68] sendiri dan ulang sampai hasilnya
+[ 735.72] lolos standar kamu. Trik ke-21
+[ 737.60] yaitu kasih cloud cara ngecek hal yang
+[ 739.62] nggak bisa dia baca. Misalnya, cloud itu
+[ 741.66] nggak bisa nonton video secara langsung
+[ 743.56] tapi dia bisa baca transkripnya.
+[ 745.82] Lihat kumpulan potongan gambar dari video itu.
+[ 748.18] Dengan cara ini, kamu juga bisa nyembongin ke model lain yang bisa nonton video, misalnya seperti Gemini.
+[ 753.10] Dengan cara ini, klub bisa nonton ulang hasil editan video, nyari bagian yang aneh, terus benerin sendiri.
+[ 758.42] Kita masuk ke trik 22, pakai slash code review.
+[ 761.74] Nah, perintah ini tuh ngecek perubahan kode kamu pakai agent baru yang nggak ikut lihat percakapan kamu sebelumnya.
+[ 768.36] Jadi penelianya itu nggak kepengaruh obrolan yang tadi.
+[ 770.88] Kalau misalkan mau dengan pendapat model yang berbeda, bisa kamu pakai kodec,
+[ 775.06] Untuk ngecek kode reviewnya ya
+[ 776.78] Jadi berbeda agent untuk mereview kode AI satu sama lainnya
+[ 780.96] Login itu bisa tambahkan fitur yang bisa kamu pasang juga ya
+[ 784.34] Dengan perintah slash kode kodec review misalkan
+[ 787.04] Contoh disini gue pakai kodec ya teman-teman
+[ 788.76] Buat mereview hasil kerjaan cloud
+[ 790.22] Begitu pun sebaliknya
+[ 791.26] Kadang cloud suruh mereview hasil kerjaannya si kodec
+[ 794.60] Kita contohkan dari yang kodec dulu ya
+[ 796.14] Dengan perintah slash kodec review
+[ 797.90] Kodec hampir selalu nemu sesuatu yang kelewat sama model cloud itu
+[ 801.22] Nah itu contohnya seperti itu ya teman-teman ya
+[ 802.96] Trick ke 23, pakai slice ship
+[ 805.34] Nah, fitur ini baru dirilis Anthropic di bulan November ya
+[ 808.40] Kalau perubahan kamu udah beres, ketik slice ship
+[ 811.00] Cloud bakal nyimpan perubahannya, ngirim ke GitHub, terus bikin pull request
+[ 815.00] Nah, pull request itu usulan perubahan yang dicek dulu sebelum digabung ke kode utama
+[ 819.76] Nah, setelah itu, Cloud nge-review usulan itu dan terus memantau
+[ 823.60] Dia benerin pengecekan yang gagal, terus jawab komentar review sampai semuanya siap
+[ 828.20] Satu hal yang tidak dia lakukan sendiri adalah menggabungkan kodenya.
+[ 831.76] Langkah itu tetap menunggu keputusan kamu kecuali kamu menyalakan penggabungan otomatis di GitHub.
+[ 836.66] Kemudian kita masuk ke trik 24.
+[ 839.58] Bikin Panel Penilai
+[ 841.04] Bikin beberapa sub-agent dengan peran yang berbeda.
+[ 843.56] Sub-agent itu adalah cloud tambahan yang dikasih satu tugas khusus.
+[ 846.92] Satu sub-agent itu jadi pelanggan ideal kamu.
+[ 849.52] Satu jadi orang yang skeptis.
+[ 851.26] Satu jadi pesaing dan satu lagi jadi orang yang sama sekali bukan pelanggan kamu
+[ 855.22] Dan yang terakhir ini penting karena dia bisa nangkep hal yang kelewat sama orang di lingkaran kamu
+[ 860.10] Trik ke 25 buat aplikasi yang kamu bikin cepat-cepat pakai AI
+[ 863.82] Jangan tanya cloud ini udah aman apa belum
+[ 866.18] Tapi suruh dia coba ngebo-bo aplikasinya
+[ 868.50] bikin 3 sub-agent yang login sebagai user A, user B, dan admin
+[ 872.50] terus suruh mereka nyoba hal kayak baca data user B
+[ 875.46] pakai akun user A, minta bukti buat tiap celah yang ketemu
+[ 878.74] terus benerin semuanya sekaligus
+[ 880.44] triket 26
+[ 881.32] satu prom yang lagi rame dibagiin para developer
+[ 884.02] promnya itu begini
+[ 885.18] cari semua state mesin tersembunyi di aplikasi gua terus perbaiki buat pengguna developer dan
+[ 889.98] agent AI tanpa merusak apapun state mesin itu adalah semua kondisi yang bisa dialami
+[ 895.92] di aplikasi kamu misalnya aplikasi lagi loading atau pembeliannya lagi setengah
+[ 900.54] jalan di halaman pembayaran banyak bug atau kesalahan di aplikasi muncul di
+[ 905.22] kondisi yang nggak pernah kita rencanakan rom ini bantu menemukan masalah-masalah seperti
+[ 909.64] seperti itu trik ke-27 untuk nutup celah satu dari 10 di auto-mode tadi prinsipnya seperti ini
+[ 916.52] teman-teman kalau ijinei bisa nyentuh sesuatu Anggap aja suatu saat dia bakal nyentuh lah ya
+[ 921.64] kamu nggak bakal ngasih tahu kartu kredit beneran ke karyawan kamu terus bilang ini kartu beneran
+[ 926.92] tapi jangan dipakai ya Nah kan konyol ya seperti itu ya
+[ 930.08] kamu pasti nggak ngasih kartunya sama sekali
+[ 931.98] cloud juga harus diperlakukan seperti itu
+[ 933.88] pakai deny rules di pengaturan
+[ 935.82] yaitu daftar perintah yang dilarang
+[ 937.84] kamu juga bisa pakai APK
+[ 939.48] yang aksesnya dibatasi
+[ 941.28] APK itu adalah kunci akses cloud ke aplikasi lain
+[ 944.22] misalnya kuncinya cuma bikin draft email
+[ 946.30] tapi nggak ngirim
+[ 947.26] atau suruh cloud ngarsip file bukan menghapus
+[ 950.70] Oke teman-teman, kita masuk ke trik 28 soal skill
+[ 954.28] Nah, skill itu sebenarnya cuma prompt ya teman-teman ya
+[ 956.72] Sebelum kamu install skill sembarangan dari internet atau dari GitHub
+[ 960.18] Suruh cloud baca dulu isinya
+[ 962.08] Minta dia nandain instruksi tersembunyi atau link ke alamat lain yang mencurigakan
+[ 966.32] Kalau perlu, suruh dia bikin ulang versi yang lebih bersih
+[ 969.24] Skill terbaik justru datang dari kerjaan nyata kamu sendiri
+[ 972.48] Kerjain satu tugas sampai berhasil terus bilang jadikan ini skill
+[ 976.38] Terus kita masuk trik ke 29 ya.
+[ 978.96] Audit setup kamu 3 bulan sekali.
+[ 981.50] Salin dulu seluruh setup kamu ke tempat yang aman.
+[ 984.38] Terus suruh cloud baca dokumentasi cloud code dan semua isi folder kamu.
+[ 988.28] Lalu minta laporan auditnya.
+[ 989.88] Kalau kamu punya kodek, suruh dia melakukan hal yang sama.
+[ 992.58] Alasannya, model dan fitur cloud code terus berubah.
+[ 995.42] 3 bulan sekali, pastikan semua aturan kamu itu masih perlu dan nggak ada yang ngebuang-buang token.
+[1000.90] Nah sekarang kita masuk ke level terakhir yaitu level keempat.
+[1003.22] Kalau cloud udah bisa ngebuktikan cara kerjanya sendiri, kamu bisa jalanin banyak cloud sekaligus
+[1008.94] Begini cara kerja engineer di Anthropic sekarang
+[1011.30] Kerjaan mereka itu lebih mirip manajer yang ngatur banyak sesi cloud sekaligus
+[1015.30] Sesi itu adalah jendela percakapan sama cloud
+[1017.42] Anthropic cerita, perubahan kode yang mereka gabungin tiap hari naik dari sekitar 2.500 di bulan Mei
+[1024.16] Jadi lebih dari 30.000 di bulan September
+[1027.44] Trik 30, bikin satu folder induk untuk semuanya
+[1030.60] Skill, pengaturan, catatan bisnis, dan semua projek kamu taruh di dalam satu folder
+[1035.60] Kode selalu bisa akses semua itu dari satu tempat
+[1038.92] Dan kamu bisa cukup nyimpan satu folder itu ke GitHub
+[1042.20] GitHub itu adalah tempat nyimpan kode secara online ya teman-teman ya
+[1045.58] Lengkap sama riwayat perubahannya
+[1047.30] Pengecualiannya, projek klien
+[1049.18] Projek klien sebaiknya dipisah biar tetap rapi dan rahasia
+[1052.94] trik ke 30 adalah soal prom chace ya teman-teman
+[1055.68] tiap kamu kirim pesan
+[1056.82] claudia sebenarnya ngebaca ulang seluruh percakapan
+[1059.28] yang bikin proses ini murah adalah chacenya
+[1061.68] yaitu ingatan sementara biar percakapannya nggak diproses dari nol
+[1065.52] kalau kamu pakai paket langganan
+[1067.50] chace ini bertahan sekitar satu jam selama pemakaian kamu itu masih dalam kota paket
+[1071.46] lewat dari itu pesan berikutnya bikin seluruh percakapan diproses ulang
+[1075.22] di percakapan yang panjang selisih biayanya
+[1077.76] itu bisa jauh banget
+[1078.62] contohnya nih
+[1079.44] kalau dihitung pakai harga bayar per pemakaian
+[1081.86] satu percakapan panjang bisa kena sekitar 3,5 dolar
+[1084.92] kalau diproses ulang dari 0
+[1086.64] nah kalau saatnya masih ada
+[1088.36] biayanya cuma sekitar 8 cent
+[1090.36] jadi jangan biarin percakapan penting kamu kelamaan nganggur
+[1094.22] trik ke 32 adalah pakai mood
+[1096.80] mood itu tambahan yang mengubah tampilan dan perilaku cloud code
+[1100.20] kamu bisa meminta cloud bikin mood buat kamu
+[1102.44] dan moodnya bisa ngapain aja
+[1104.22] misalnya nih mood yang menjaga charge pemakaian panjang kamu itu biar gak hilang
+[1109.18] sekaligus buat nunjukin sisa waktu charge-nya kamu ya
+[1112.18] nah trik ke 33 serah terima sesi
+[1114.74] kalau percakapan udah mulai panjang
+[1116.60] suruh Claude nulis catatan serah terima
+[1118.60] isinya apa yang udah dikerjakan
+[1120.60] apa yang udah diputuskan dan apa langkah berikutnya
+[1123.44] terus buka sesi baru dan kirim catatan itu sebagai pesan pertama
+[1126.82] nah sesi baru ini cuma dapat kesimpulannya
+[1129.44] tanpa semua percobaan yang gagal
+[1131.44] jadi dia langsung tahu harus lanjut dari mana
+[1133.94] Mungkin kamu nanya, kenapa kok harus serah terima
+[1136.04] Padahal tadi batas auto-compact udah diturunin
+[1138.72] Bedanya ada di cara kerja kamu
+[1140.60] Auto-compact itu cocok buat tugas panjang yang kamu tinggal
+[1143.96] Nah, serah terima itu cocok buat waktu kamu sendiri yang nyetir tiap prom
+[1148.40] Nah, sekarang kita masuk trik ke 34
+[1150.28] Jalanin sesi di latar belakang
+[1152.22] Perintah slash background bikin sesi tetap kerja
+[1154.68] Sementara terminal kamu bisa dipakai buat hal yang lain
+[1158.06] Terminal itu adalah jendela tempat kamu ngetik perintah
+[1160.64] Terus ada tampilan agent view yang dibuka pakai perintah cloud agent
+[1164.98] Tampilan ini nunjukin semua sesi yang lagi jalan
+[1167.88] Yang lagi nunggu kamu dan yang udah selesai
+[1170.42] Ada juga slash fork yang bikin cabang percakapan dengan salinan kodenya sendiri
+[1174.44] Jadi dua sesi nggak saling numpuk kerjaan
+[1176.64] Sekarang sesi-sesi
+[1177.88] ini juga bisa saling kirim pesan
+[1179.88] kalau satu sesi ngubah sesuatu yang dibutuhkan
+[1182.10] sesi lain, nah trik ke 35
+[1184.02] adalah pakai slash goal
+[1185.80] kamu tentuin garis finishnya, misalkan
+[1188.24] semua tes lolos dan buildnya bersih
+[1190.46] Claude bakal terus kerja sampai
+[1192.06] syarat itu terpenuhi, tiap putaran
+[1193.90] dan model terpisah yang ngecek syaratnya
+[1196.00] udah kecapai atau belum, trik ke 36
+[1198.16] adalah pecah kerjaan besar
+[1200.38] atau kita Chang ya tulis kata ultaco di from kamu atau minta cloud pakai workflow cloud
+[1206.44] bakal jalanin puluhan sampai ratusan agent di latar belakang misalnya kamu mau bikin
+[1210.58] motion graphic buat video 20 menit pecah videonya jadi potongan satu menit terus
+[1214.84] jalanin 20 agent sekaligus cara ini bikin kerjaan lebih cepat dan kualitasnya juga lebih bagus trik
+[1220.72] ke 37 adalah pakai slash advisor kerjaan sehari-hari tetap pakai model biasa kamu terus
+[1226.78] Ketik Slice Advisor Fable.
+[1228.64] Fable itu adalah model cloud yang paling pintar sekarang.
+[1231.36] Cloud bakal minta pendapat Fable di momen penting.
+[1234.02] Misalnya sebelum milih rencana,
+[1235.90] waktu error yang sama terus muncul,
+[1238.06] dan sebelum dia bilang kerjaan selesai.
+[1240.28] Cloud sendiri itu yang mutusin kapan perlu nanya.
+[1243.42] Kamu dapat penilaian model terbaik,
+[1245.16] tanpa harus bayar model itu di tiap pesan.
+[1247.96] Fitur ini jujur masih eksperimen ya
+[1249.76] Belum tentu ada di semua akun
+[1251.66] Dan mungkin bisa nambah biaya ya
+[1253.48] Trick ke 38, kebalikan dari trick tadi
+[1256.06] Ini prompt yang bisa kamu pakai bareng Fible
+[1258.92] Jadi ini contoh promptnya ya
+[1260.20] Kamu manajer proyek ini
+[1261.54] Jangan bikin, jangan nulis code, jangan reset, dan jangan ngerjain apapun sendiri
+[1266.06] Tugas kamu itu cuma ngatur
+[1267.68] Kamu bikin rencana, jalanin sub-agent, nentuin strategi, terus baca hasil kerja mereka, dan bantu nge-check
+[1273.98] tracknya nah dengan begini tiap sub-agent dapat tugasnya masing-masing sub-agent nya bisa pakai
+[1279.62] model yang lebih murah dari Fable misalnya sonet ataupun opus nah percakapan utamanya tetap bersih
+[1285.54] kamu dapat kepintaran Fable tapi kuota Fable kamu hampir enggak terpakai kita masuk ke trik 39 ya
+[1292.26] pakai cloud code project fitur ini versi resmi dari cara kerja manajer tadi statusnya masih beta di
+[1298.42] Pro, Max, Ultra, dan Team
+[1300.24] Dan satu lagi itu yang Enterprise
+[1301.84] Nah, buat paket pribadi, aksesnya masih dibuka bertahap
+[1305.28] Kamu cukup mengobrol di satu percakapan utama
+[1307.74] Terus cloud mecah kerjaannya jadi beberapa thread
+[1310.94] Thread itu cabang percakapan yang ngerjain satu bagian tugas
+[1314.50] kalau kamu buka di cloud.ai/code atau di aplikasi desktop cloud kamu bisa lihat
+[1319.18] thread itu kebuka di bawah percakapan utama jadi kalau kamu pusing ngurus 20 versi sesi
+[1324.70] sekaligus mungkin kamu cukup jalanin 2 atau 3 sesi biar sesi-sesi itu yang ngebagi kerjaannya
+[1330.22] ke thread di bawahnya Oke teman-teman jadi itu tadi 39 trick cloud code dari level 1 sampai level
+[1336.44] Pertama, kamu rapikan setup kamu
+[1338.84] Kedua, perbagi cara kamu ngomong ke cloud
+[1340.90] Kemudian ketiga, perlakukan cloud kayak karyawan baru
+[1343.80] Terus keempat, jalanin banyak cloud sekaligus
+[1346.86] Kamu nggak perlu pasang semuanya hari ini
+[1348.72] Mulai aja dari 3 trik di level 1 bisa
+[1351.04] Kalau ada trik yang bikin kamu bingung, ingat trik ke-11
+[1353.90] Suruh cloud yang jelasin dan pasangin
+[1356.72] Terus tulis di kolom komentar, trik nomor berapa yang paling kepakai buat kerjaan kamu
+[1361.06] Kalau video ini bermanfaat, kasih like dan subscribe
+[1363.52] Biar video berikutnya sampai ke kamu
+[1365.42] Sampai jumpa di video berikutnya

@@ -1,0 +1,126 @@
+{
+ "url": "https://code.claude.com/docs/en/settings-reference",
+ "title": "All settings - Claude Code Docs",
+ "w": 1280,
+ "h": 900,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "Set how many days Claude Code keeps session transcripts and other application data before deleting them": [
+   [
+    363.2,
+    200.5,
+    296,
+    20
+   ],
+   [
+    659.2,
+    200.5,
+    353.1,
+    21
+   ],
+   [
+    659.2,
+    200.5,
+    353.1,
+    20
+   ],
+   [
+    1012.3,
+    200.5,
+    161,
+    20
+   ]
+  ],
+  "Default: 30": [
+   [
+    395.2,
+    508.5,
+    57.5,
+    20
+   ],
+   [
+    452.7,
+    508.5,
+    7.2,
+    20
+   ],
+   [
+    467.8,
+    511.5,
+    17,
+    16
+   ]
+  ],
+  "\"cleanupPeriodDays\": 20": [
+   [
+    399.1,
+    631.5,
+    161.2,
+    16
+   ],
+   [
+    560.4,
+    631.5,
+    17,
+    16
+   ],
+   [
+    560.4,
+    631.5,
+    17,
+    16
+   ],
+   [
+    577.3,
+    631.5,
+    17,
+    16
+   ]
+  ],
+  "Setting 0 fails validation, so pick a large value such as 3650 for long retention": [
+   [
+    363.2,
+    728.5,
+    57.5,
+    20
+   ],
+   [
+    420.7,
+    729.5,
+    24.5,
+    20
+   ],
+   [
+    428.7,
+    731.5,
+    8.5,
+    16
+   ],
+   [
+    445.1,
+    728.5,
+    330.2,
+    20
+   ],
+   [
+    775.4,
+    729.5,
+    49.9,
+    20
+   ],
+   [
+    783.4,
+    731.5,
+    33.9,
+    16
+   ],
+   [
+    825.3,
+    728.5,
+    134,
+    20
+   ]
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "url": "https://mekari.com/announcement/",
+ "title": "Announcement",
+ "marks": {
+  "Waspada penipuan!": [
+   [
+    704,
+    430,
+    135.578125,
+    17
+   ]
+  ],
+  "Jangan bagikan kode OTP kepada siapapun.": [
+   [
+    817.9375,
+    474,
+    292.90625,
+    17
+   ]
+  ]
+ },
+ "w": 1920,
+ "h": 1080,
+ "dpr": 2,
+ "full": false
+}

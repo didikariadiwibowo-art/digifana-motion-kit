@@ -1,0 +1,36 @@
+CATATAN — YT 7 DES 26 · 39 Trik Claude Code
+=============================================
+
+ISI FOLDER
+- yt-39-trik-claude-code-7des26.mp4 → video final. Spesifikasinya: 3840×2160, 30 fps, HEVC (H.265), durasi 22:51, ukuran 695 MB. Subtitle sudah tertanam di videonya. Audionya −14,3 LUFS, puncaknya −1,4 dBFS.
+- subtitle-id.srt → subtitle terpisah (597 baris). Kalau mau, upload juga ke YouTube sebagai subtitle Indonesia.
+- judul-youtube.txt → judul utama + 3 alternatif.
+- deskripsi-youtube.txt → deskripsi siap tempel: 42 chapter, 4 kalimat perintah siap copy, 21 link sumber, kredit Nate Herk di baris paling bawah.
+- thumbnail-A (angka "39 TRIK CLAUDE CODE") dan thumbnail-B (tangga level 1–4). Masing-masing ada PNG dan JPG. JPG-nya di bawah 2 MB, jadi aman buat diupload ke YouTube.
+- broadcast-telegram.txt dan broadcast-discord.txt → link videonya masih [ISI]. Isi setelah video tayang.
+
+YANG ASLI DAN YANG ILUSTRASI
+- Semua tangkapan layar dokumentasi diambil langsung dari halaman sumber dan diberi label SUMBER: code.claude.com/docs, platform.claude.com, x.com/kentcdodds, dan GitHub.
+- Diagram cara kerja (auto mode, sub agent ngebobol, panel penilai, peta arah CLAUDE.md, dan sejenisnya) diberi label ILUSTRASI.
+- Angka hitungan (biaya $3,5 lawan 8 sen, timeline video 20 menit) diberi label CONTOH HITUNGAN atau CONTOH.
+- "60–70% → 90%" adalah perkiraan kamu sendiri, jadi di layar diberi label PERKIRAAN.
+
+CEK SEBELUM TAYANG
+1. Kamu bilang "sekitar 14%", sedangkan angka di sumbernya 13,6%. Di layar tertulis 13,6%.
+2. "Turun 15%" itu turun relatif, bukan turun 15 poin persen. Kalau ada yang nanya di komentar, jawabannya itu.
+3. Di blog Anthropic perintahnya ditulis /claude-api prompt-audit, sedangkan di layar kita pakai /doctor prompt-audit. Dua-duanya ada.
+4. Whisper nangkep "trik ke 30" padahal maksudnya trik 31. Di layar tertulis TRIK 31.
+5. Dokumentasi workflows bilang "puluhan sampai ratusan" agen ("dozens to hundreds"). Kalimat di layar ngikutin sumber itu.
+6. Kartu "Jadiin ini skill" cuma muncul ±1,4 detik karena ngikutin omongan kamu.
+7. Tangkapan layar postingan X Kent C. Dodds ikut memuat balasan dari akun lain ("David K"). Itu bagian dari postingan aslinya.
+8. /advisor masih eksperimen dan belum tentu ada di semua akun. Hal ini disebut di video dan di deskripsi.
+
+PERBAIKAN SAAT QA (8 Des)
+- Kartu trik 13, trik 24, dan level 4 sempat menampilkan tulisan "<br>" di judulnya. Sudah diperbaiki dan dirender ulang.
+- File pertama 2,0 GB (H.264 CRF 20), jadi dikompres ulang ke HEVC 5 Mbps supaya di bawah 1 GB. Resolusinya tetap 4K.
+
+TEKNIS
+- Rig: HyperFrames + GSAP, 169 beat (21% muka + overlay, 79% grafis penuh), 142 efek suara. Dikerjakan 8 agen paralel per bagian, lalu digabung koordinator.
+- Take aslinya 60 fps, outputnya 30 fps (standar rig). Kalau mau versi 60 fps, bilang aja.
+- File perantara (seg, parts, versi H.264 2,0 GB) sudah dipindah ke Trash. Audio final tetap disimpan di motion-edit/renders/audio-final.m4a.
+- Tidak diupload ke Drive (sesuai permintaan kamu).

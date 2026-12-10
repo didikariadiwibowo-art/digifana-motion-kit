@@ -1,0 +1,73 @@
+{
+ "url": "https://code.claude.com/docs/en/permissions",
+ "title": "Configure permissions - Claude Code Docs",
+ "w": 628,
+ "h": 900,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "Allow rules let Claude Code use the specified tool without manual approval.": [
+   [
+    125.2,
+    140.4,
+    43.4,
+    20
+   ],
+   [
+    168.6,
+    140.4,
+    450.5,
+    20
+   ],
+   [
+    125.2,
+    168.4,
+    69.1,
+    20
+   ]
+  ],
+  "Ask rules prompt for confirmation when Claude tries to use the specified tool.": [
+   [
+    125.2,
+    204.4,
+    29.8,
+    20
+   ],
+   [
+    155,
+    204.4,
+    443.9,
+    20
+   ],
+   [
+    125.2,
+    232.4,
+    106.6,
+    20
+   ]
+  ],
+  "Deny rules prevent Claude Code from using the specified tool.": [
+   [
+    125.2,
+    268.4,
+    40.5,
+    20
+   ],
+   [
+    165.6,
+    268.4,
+    426.8,
+    20
+   ]
+  ],
+  "Rules are evaluated in order: deny, then ask, then allow.": [
+   [
+    93.2,
+    316.4,
+    410.8,
+    20
+   ]
+  ]
+ },
+ "clipx": 270
+}

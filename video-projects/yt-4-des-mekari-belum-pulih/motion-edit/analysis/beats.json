@@ -1,0 +1,776 @@
+[
+ {
+  "id": "a01-hr",
+  "mode": "A",
+  "f0": 0,
+  "f1": 140,
+  "t0": 0.0,
+  "dur": 4.6667,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": true,
+  "fx": [
+   {
+    "kind": "punch",
+    "f": 0
+   }
+  ]
+ },
+ {
+  "id": "g02-gagal",
+  "mode": "G",
+  "f0": 140,
+  "f1": 315,
+  "t0": 4.6667,
+  "dur": 5.8333,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": [
+   {
+    "kind": "glitch",
+    "f": 158
+   }
+  ]
+ },
+ {
+  "id": "g03-cs",
+  "mode": "G",
+  "f0": 315,
+  "f1": 558,
+  "t0": 10.5,
+  "dur": 8.1,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "a04-maint",
+  "mode": "A",
+  "f0": 558,
+  "f1": 649,
+  "t0": 18.6,
+  "dur": 3.0333,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": true,
+  "fx": [
+   {
+    "kind": "punch",
+    "f": 0
+   }
+  ]
+ },
+ {
+  "id": "g05-judul",
+  "mode": "G",
+  "f0": 649,
+  "f1": 799,
+  "t0": 21.6333,
+  "dur": 5.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "g06-mekari",
+  "mode": "G",
+  "f0": 799,
+  "f1": 1116,
+  "t0": 26.6333,
+  "dur": 10.5667,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "g09-babak1",
+  "mode": "G",
+  "f0": 1455,
+  "f1": 1558,
+  "t0": 48.5,
+  "dur": 3.4333,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "g14-babak2",
+  "mode": "G",
+  "f0": 2382,
+  "f1": 2505,
+  "t0": 79.4,
+  "dur": 4.1,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "g53-end",
+  "mode": "G",
+  "f0": 11984,
+  "f1": 12132,
+  "t0": 399.4667,
+  "dur": 4.9333,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "a07-serangan",
+  "mode": "A",
+  "f0": 1116,
+  "f1": 1298,
+  "t0": 37.2,
+  "dur": 6.0667,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": true,
+  "fx": [
+   {
+    "kind": "punch",
+    "f": 0
+   },
+   {
+    "kind": "glitch",
+    "f": 161
+   },
+   {
+    "kind": "sil",
+    "f": 170
+   },
+   {
+    "kind": "sil",
+    "f": 176
+   }
+  ]
+ },
+ {
+  "id": "g08-status",
+  "mode": "G",
+  "f0": 1298,
+  "f1": 1455,
+  "t0": 43.2667,
+  "dur": 5.2333,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "g10-email",
+  "mode": "G",
+  "f0": 1558,
+  "f1": 1843,
+  "t0": 51.9333,
+  "dur": 9.5,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "a11-tgl25",
+  "mode": "A",
+  "f0": 1843,
+  "f1": 2035,
+  "t0": 61.4333,
+  "dur": 6.4,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": true,
+  "fx": [
+   {
+    "kind": "punch",
+    "f": 0
+   }
+  ]
+ },
+ {
+  "id": "g12-jadwal",
+  "mode": "G",
+  "f0": 2035,
+  "f1": 2272,
+  "t0": 67.8333,
+  "dur": 7.9,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "a13-biasa",
+  "mode": "A",
+  "f0": 2272,
+  "f1": 2382,
+  "t0": 75.7333,
+  "dur": 3.6667,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": true,
+  "fx": [
+   {
+    "kind": "punch",
+    "f": 0
+   }
+  ]
+ },
+ {
+  "id": "g15-keluhan",
+  "mode": "G",
+  "f0": 2505,
+  "f1": 2659,
+  "t0": 83.5,
+  "dur": 5.1333,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "g16-surat",
+  "mode": "G",
+  "f0": 2659,
+  "f1": 3039,
+  "t0": 88.6333,
+  "dur": 12.6667,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "g17-pihak3",
+  "mode": "G",
+  "f0": 3039,
+  "f1": 3250,
+  "t0": 101.3,
+  "dur": 7.0333,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "a18-ig",
+  "mode": "A",
+  "f0": 3250,
+  "f1": 3442,
+  "t0": 108.3333,
+  "dur": 6.4,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": true,
+  "fx": [
+   {
+    "kind": "punch",
+    "f": 0
+   }
+  ]
+ },
+ {
+  "id": "g19-lima",
+  "mode": "G",
+  "f0": 3442,
+  "f1": 3743,
+  "t0": 114.7333,
+  "dur": 10.0333,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": [
+   {
+    "kind": "glitch",
+    "f": 296
+   }
+  ]
+ },
+ {
+  "id": "a20-berubah",
+  "mode": "A",
+  "f0": 3743,
+  "f1": 3932,
+  "t0": 124.7667,
+  "dur": 6.3,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": true,
+  "fx": [
+   {
+    "kind": "punch",
+    "f": 0
+   },
+   {
+    "kind": "sil",
+    "f": 161
+   },
+   {
+    "kind": "sil",
+    "f": 167
+   }
+  ]
+ },
+ {
+  "id": "g21-malware",
+  "mode": "G",
+  "f0": 3932,
+  "f1": 4174,
+  "t0": 131.0667,
+  "dur": 8.0667,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": [
+   {
+    "kind": "glitch",
+    "f": 129
+   }
+  ]
+ },
+ {
+  "id": "g22-matikan",
+  "mode": "G",
+  "f0": 4174,
+  "f1": 4353,
+  "t0": 139.1333,
+  "dur": 5.9667,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "a23-keputusan",
+  "mode": "A",
+  "f0": 4353,
+  "f1": 4515,
+  "t0": 145.1,
+  "dur": 5.4,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": true,
+  "fx": [
+   {
+    "kind": "punch",
+    "f": 0
+   }
+  ]
+ },
+ {
+  "id": "g24-infra",
+  "mode": "G",
+  "f0": 4515,
+  "f1": 4646,
+  "t0": 150.5,
+  "dur": 4.3667,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "g25-rumah",
+  "mode": "G",
+  "f0": 4646,
+  "f1": 5119,
+  "t0": 154.8667,
+  "dur": 15.7667,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "a26-lambat",
+  "mode": "A",
+  "f0": 5119,
+  "f1": 5181,
+  "t0": 170.6333,
+  "dur": 2.0667,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": true,
+  "fx": [
+   {
+    "kind": "punch",
+    "f": 0
+   }
+  ]
+ },
+ {
+  "id": "g27-bssn",
+  "mode": "G",
+  "f0": 5181,
+  "f1": 5356,
+  "t0": 172.7,
+  "dur": 5.8333,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "g28-senin",
+  "mode": "G",
+  "f0": 5356,
+  "f1": 5560,
+  "t0": 178.5333,
+  "dur": 6.8,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "a29-hariini",
+  "mode": "A",
+  "f0": 5560,
+  "f1": 5620,
+  "t0": 185.3333,
+  "dur": 2.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": true,
+  "fx": [
+   {
+    "kind": "punch",
+    "f": 0
+   }
+  ]
+ },
+ {
+  "id": "g30-status",
+  "mode": "G",
+  "f0": 5620,
+  "f1": 5960,
+  "t0": 187.3333,
+  "dur": 11.3333,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "g31-qontak",
+  "mode": "G",
+  "f0": 5960,
+  "f1": 6205,
+  "t0": 198.6667,
+  "dur": 8.1667,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "a32-lama",
+  "mode": "A",
+  "f0": 6205,
+  "f1": 6328,
+  "t0": 206.8333,
+  "dur": 4.1,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": true,
+  "fx": [
+   {
+    "kind": "punch",
+    "f": 0
+   }
+  ]
+ },
+ {
+  "id": "g33-alasan1",
+  "mode": "G",
+  "f0": 6328,
+  "f1": 6656,
+  "t0": 210.9333,
+  "dur": 10.9333,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "g34-alasan2",
+  "mode": "G",
+  "f0": 6656,
+  "f1": 7083,
+  "t0": 221.8667,
+  "dur": 14.2333,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "g35-alasan3",
+  "mode": "G",
+  "f0": 7083,
+  "f1": 7628,
+  "t0": 236.1,
+  "dur": 18.1667,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "g36-tanya",
+  "mode": "G",
+  "f0": 7628,
+  "f1": 7936,
+  "t0": 254.2667,
+  "dur": 10.2667,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "a37-hoaks",
+  "mode": "A",
+  "f0": 7936,
+  "f1": 8082,
+  "t0": 264.5333,
+  "dur": 4.8667,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": true,
+  "fx": [
+   {
+    "kind": "punch",
+    "f": 0
+   }
+  ]
+ },
+ {
+  "id": "g38-3hal",
+  "mode": "G",
+  "f0": 8082,
+  "f1": 8207,
+  "t0": 269.4,
+  "dur": 4.1667,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "g39-langkah1",
+  "mode": "G",
+  "f0": 8207,
+  "f1": 8489,
+  "t0": 273.5667,
+  "dur": 9.4,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "g40-langkah2",
+  "mode": "G",
+  "f0": 8489,
+  "f1": 8775,
+  "t0": 282.9667,
+  "dur": 9.5333,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": [
+   {
+    "kind": "glitch",
+    "f": 281
+   }
+  ]
+ },
+ {
+  "id": "a41-penipuan",
+  "mode": "A",
+  "f0": 8775,
+  "f1": 8984,
+  "t0": 292.5,
+  "dur": 6.9667,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": true,
+  "fx": [
+   {
+    "kind": "punch",
+    "f": 0
+   },
+   {
+    "kind": "sil",
+    "f": 106
+   },
+   {
+    "kind": "sil",
+    "f": 112
+   }
+  ]
+ },
+ {
+  "id": "g42-panduan",
+  "mode": "G",
+  "f0": 8984,
+  "f1": 9245,
+  "t0": 299.4667,
+  "dur": 8.7,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "g43-pelajaran",
+  "mode": "G",
+  "f0": 9245,
+  "f1": 9374,
+  "t0": 308.1667,
+  "dur": 4.3,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "a44-satujalan",
+  "mode": "A",
+  "f0": 9374,
+  "f1": 9798,
+  "t0": 312.4667,
+  "dur": 14.1333,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": true,
+  "fx": [
+   {
+    "kind": "punch",
+    "f": 0
+   }
+  ]
+ },
+ {
+  "id": "g45-numpuk",
+  "mode": "G",
+  "f0": 9798,
+  "f1": 9996,
+  "t0": 326.6,
+  "dur": 6.6,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": [
+   {
+    "kind": "glitch",
+    "f": 113
+   }
+  ]
+ },
+ {
+  "id": "g46-cadangan",
+  "mode": "G",
+  "f0": 9996,
+  "f1": 10412,
+  "t0": 333.2,
+  "dur": 13.8667,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "a47-kabari",
+  "mode": "A",
+  "f0": 10412,
+  "f1": 10535,
+  "t0": 347.0667,
+  "dur": 4.1,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": true,
+  "fx": [
+   {
+    "kind": "punch",
+    "f": 0
+   }
+  ]
+ },
+ {
+  "id": "g48-hari1",
+  "mode": "G",
+  "f0": 10535,
+  "f1": 11026,
+  "t0": 351.1667,
+  "dur": 16.3667,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "a49-terbuka",
+  "mode": "A",
+  "f0": 11026,
+  "f1": 11281,
+  "t0": 367.5333,
+  "dur": 8.5,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": true,
+  "fx": [
+   {
+    "kind": "punch",
+    "f": 0
+   }
+  ]
+ },
+ {
+  "id": "g50-balik",
+  "mode": "G",
+  "f0": 11281,
+  "f1": 11640,
+  "t0": 376.0333,
+  "dur": 11.9667,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ },
+ {
+  "id": "a51-tanya",
+  "mode": "A",
+  "f0": 11640,
+  "f1": 11856,
+  "t0": 388.0,
+  "dur": 7.2,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": true,
+  "fx": [
+   {
+    "kind": "punch",
+    "f": 0
+   }
+  ]
+ },
+ {
+  "id": "g52-komen",
+  "mode": "G",
+  "f0": 11856,
+  "f1": 11984,
+  "t0": 395.2,
+  "dur": 4.2667,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "lm": false,
+  "fx": []
+ }
+]

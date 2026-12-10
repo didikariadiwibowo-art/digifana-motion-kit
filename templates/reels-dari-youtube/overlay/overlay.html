@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><title>Overlay reel Artifact</title>
+<style>
+@font-face{font-family:Unbounded;src:url(../../motion-edit/assets/fonts/Unbounded-700.woff2);font-weight:700}
+@font-face{font-family:Inter;src:url(../../motion-edit/assets/fonts/Inter-400-latin.woff2);font-weight:400}
+@font-face{font-family:Inter;src:url(../../motion-edit/assets/fonts/Inter-700-latin.woff2);font-weight:700}
+@font-face{font-family:Outfit;src:url(../../motion-edit/assets/fonts/Outfit-500.woff2);font-weight:500}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:transparent;overflow:hidden}
+#root{position:relative;overflow:hidden;color:#fff;font-family:Inter,sans-serif}
+.hl{background:#FF991C;color:#0A0A0A;border-radius:12px;padding:0 .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.brand{display:flex;align-items:center;gap:18px;font:500 60px/1 Outfit;letter-spacing:-.035em;color:#fff}
+.eyebrow{display:inline-flex;align-items:center;gap:14px;font:700 28px Inter;letter-spacing:.14em;color:#FF991C;border:2px solid rgba(255,153,28,.55);
+  border-radius:999px;padding:12px 28px 12px 24px;background:rgba(10,10,10,.55)}
+.eyebrow i{width:12px;height:12px;border-radius:50%;background:#FF991C;box-shadow:0 0 14px #FF991C}
+
+/* HOOK 1440×2560 (di atas mode F) */
+.hook #root{width:1440px;height:2560px}
+.hook .shade{position:absolute;left:0;top:0;width:1440px;height:760px;background:linear-gradient(rgba(10,10,10,.82),rgba(10,10,10,.55) 52%,rgba(10,10,10,0))}
+.hook .hk{position:absolute;left:90px;width:1260px;top:140px;display:flex;flex-direction:column;align-items:center;gap:20px;text-align:center}
+.hook h1{font:700 72px/1.18 Unbounded;letter-spacing:-.035em;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.hook .sub{font:700 32px/1.3 Inter;color:rgba(255,255,255,.86);text-shadow:0 3px 18px rgba(0,0,0,.8)}
+.hook h1 .hl{text-shadow:none}
+
+/* CTA 1440×2560 (di atas frame terakhir yang ditahan) */
+.cta #root{width:1440px;height:2560px;background:rgba(10,10,10,.74)}
+.cta .card{position:absolute;left:100px;width:1240px;top:760px;border-radius:40px;padding:70px 76px 80px;
+  background:linear-gradient(165deg,rgba(28,28,28,.97),rgba(12,12,12,.97));border:1.5px solid rgba(255,255,255,.14);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 50px 120px rgba(0,0,0,.75)}
+.cta .k{margin-top:56px;font:700 30px Inter;letter-spacing:.16em;color:#FF991C}
+.cta h2{margin-top:22px;font:700 84px/1.1 Unbounded;letter-spacing:-.04em}
+.cta p{margin-top:28px;font:400 40px/1.35 Inter;color:rgba(255,255,255,.72)}
+.cta .btn{margin-top:56px;display:inline-flex;align-items:center;gap:22px;height:116px;padding:0 54px 0 44px;border-radius:999px;background:#FF991C;
+  color:#0A0A0A;font:700 44px Inter;box-shadow:0 0 80px rgba(255,153,28,.35)}
+.cta .btn svg{flex:none}
+
+/* COVER 1080×1920 */
+.cover #root{width:1080px;height:1920px;background:#0A0A0A}
+.cover .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,153,28,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,153,28,.07) 1px,transparent 1px);
+  background-size:90px 90px;-webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 35%,#000 25%,transparent 78%)}
+.cover .glow{position:absolute;left:-60px;top:820px;width:1200px;height:1200px;background:radial-gradient(circle at 50% 45%,rgba(255,153,28,.40),rgba(255,153,28,.10) 45%,rgba(255,153,28,0) 68%)}
+.cover .brand{position:absolute;left:0;width:1080px;justify-content:center;top:150px;font-size:52px}
+.cover .eb{position:absolute;left:0;width:1080px;top:250px;text-align:center}
+.cover .eyebrow{font-size:25px}
+.cover h1{position:absolute;left:60px;width:960px;top:340px;text-align:center;font:700 96px/1.1 Unbounded;letter-spacing:-.045em;text-transform:uppercase}
+.cover .dika{position:absolute;left:50%;transform:translateX(-50%);bottom:-40px;height:1240px;width:auto;filter:drop-shadow(0 0 40px rgba(255,153,28,.25));
+  -webkit-mask-image:linear-gradient(#000 70%,transparent 96%);mask-image:linear-gradient(#000 70%,transparent 96%)}
+</style></head><body>
+<div id="root"></div>
+<script>
+const DMARK = s => `<svg viewBox="0 0 64 64" width="${s}" height="${s}"><rect width="64" height="64" rx="14" fill="#FF991C"/><g transform="translate(8 8) scale(.75)"><path d="M26 12H16V52H28A20 20 0 0 0 46.79 25.16" fill="none" stroke="#0A0A0A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="41.19" cy="13.16" r="5.5" fill="#FFF"/></g></svg>`;
+const q = new URLSearchParams(location.search);
+const type = q.get('type'), root = document.getElementById('root');
+const hl = s => s.replace(/\[(.+?)\]/g, '<span class="hl">$1</span>');
+document.body.className = type;
+if (type === 'hook') {
+  root.innerHTML = `<div class="shade"></div><div class="hk"><span class="eyebrow"><i></i>${q.get('eb')}</span><h1>${hl(q.get('t'))}</h1><div class="sub">${q.get('sub') || ''}</div></div>`;
+} else if (type === 'cta') {
+  root.innerHTML = `<div class="card"><div class="brand">${DMARK(76)}digifana</div>
+    <div class="k">VIDEO LENGKAPNYA DI YOUTUBE</div>
+    <h2>AI Itu Musuh atau Pengungkit?</h2>
+    <p>Prinsip dari tahun 2018 yang masih berlaku, plus cara pakai AI biar nyambung ke penghasilan kamu.</p>
+    <div class="btn"><svg width="40" height="44" viewBox="0 0 40 44"><path d="M4 3 L37 22 L4 41 Z" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="5" stroke-linejoin="round"/></svg>Tonton di YouTube DIGIFANA</div></div>`;
+} else if (type === 'cover') {
+  root.innerHTML = `<div class="grid"></div><div class="glow"></div><div class="brand">${DMARK(64)}digifana</div>
+    <div class="eb"><span class="eyebrow"><i></i>${q.get('eb')}</span></div>
+    <h1 style="font-size:${q.get('fs')||96}px">${hl(q.get('t'))}</h1><img class="dika" src="face-k05.png" alt="Dika">`;
+}
+</script>
+</body></html>

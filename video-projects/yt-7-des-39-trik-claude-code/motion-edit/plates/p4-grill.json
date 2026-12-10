@@ -1,0 +1,64 @@
+{
+ "url": "https://github.com/mattpocock/skills",
+ "title": "GitHub - mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory. · GitHub",
+ "w": 1280,
+ "h": 900,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "getting the agent to ask you detailed questions about what you're building": [
+   [
+    194.1,
+    290,
+    536,
+    18
+   ]
+  ],
+  "/grill-me - for non-code uses": [
+   [
+    102.4,
+    372,
+    73.7,
+    16
+   ],
+   [
+    181.6,
+    370,
+    148.6,
+    18
+   ]
+  ],
+  "/grill-with-docs - same as /grill-me, but adds more goodies (see below)": [
+   [
+    102.4,
+    400,
+    131,
+    16
+   ],
+   [
+    238.9,
+    398,
+    79.6,
+    18
+   ],
+   [
+    318.5,
+    398,
+    84.6,
+    18
+   ],
+   [
+    323.9,
+    400,
+    73.7,
+    16
+   ],
+   [
+    403,
+    398,
+    264.4,
+    18
+   ]
+  ]
+ }
+}

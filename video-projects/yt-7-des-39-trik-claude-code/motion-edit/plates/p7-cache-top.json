@@ -1,0 +1,32 @@
+{
+ "url": "https://code.claude.com/docs/en/prompt-caching",
+ "title": "How Claude Code uses prompt caching - Claude Code Docs",
+ "w": 1280,
+ "h": 860,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "Without caching, the API would reprocess your full history on every turn.": [
+   [
+    363.2,
+    388.8,
+    502.9,
+    20
+   ],
+   [
+    363.2,
+    416.8,
+    35.9,
+    20
+   ]
+  ],
+  "With caching, it reuses what it already processed": [
+   [
+    402.5,
+    416.8,
+    367.7,
+    20
+   ]
+  ]
+ }
+}

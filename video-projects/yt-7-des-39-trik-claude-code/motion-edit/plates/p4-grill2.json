@@ -1,0 +1,44 @@
+{
+ "url": "https://github.com/mattpocock/skills",
+ "title": "GitHub - mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory. · GitHub",
+ "w": 1280,
+ "h": 900,
+ "dpr": 3,
+ "full": false,
+ "marks": {
+  "This is built into /grill-with-docs.": [
+   [
+    65,
+    300,
+    117.7,
+    18
+   ],
+   [
+    182.7,
+    300,
+    141.9,
+    18
+   ],
+   [
+    188.1,
+    302,
+    131,
+    16
+   ],
+   [
+    324.6,
+    300,
+    4.4,
+    18
+   ]
+  ],
+  "document hard-to-explain decisions in ADR's": [
+   [
+    96.2,
+    324,
+    328,
+    18
+   ]
+  ]
+ }
+}

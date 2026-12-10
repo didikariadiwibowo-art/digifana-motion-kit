@@ -1,0 +1,67 @@
+{
+ "url": "https://code.claude.com/docs/en/claude-projects",
+ "title": "Let Claude coordinate ongoing work with Projects - Claude Code Docs",
+ "w": 672,
+ "h": 2200,
+ "dpr": 3,
+ "full": true,
+ "marks": {
+  "Projects are in public beta on Pro, Max, Ultra, Team, and Enterprise plans.": [
+   [
+    164.2,
+    457.2,
+    432.8,
+    18
+   ],
+   [
+    164.2,
+    477.2,
+    38.7,
+    18
+   ]
+  ],
+  "Projects are rolling out gradually.": [
+   [
+    325.9,
+    554.7,
+    213.7,
+    18
+   ]
+  ],
+  "it starts a thread for each task": [
+   [
+    588.9,
+    874.2,
+    10.8,
+    20
+   ],
+   [
+    115.2,
+    902.2,
+    211.3,
+    20
+   ]
+  ],
+  "Let Claude coordinate ongoing work with Projects": [
+   [
+    115.2,
+    181,
+    185.4,
+    45
+   ],
+   [
+    115.2,
+    221,
+    327.1,
+    45
+   ],
+   [
+    115.2,
+    261,
+    312.4,
+    45
+   ]
+  ]
+ },
+ "clipx": 248
+}

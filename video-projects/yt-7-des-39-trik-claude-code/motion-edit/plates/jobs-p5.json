@@ -1,0 +1,48 @@
+[
+ {
+  "name": "p5-artifacts",
+  "url": "https://code.claude.com/docs/en/artifacts",
+  "w": 1280,
+  "h": 900,
+  "dpr": 3,
+  "scheme": "dark",
+  "wait": 5000,
+  "full": true,
+  "maxh": 4320,
+  "clipSel": "#content-area",
+  "clipPad": 36,
+  "marks": [
+   "live, interactive web page",
+   "private URL on claude.ai",
+   "it updates in place as the session continues",
+   "Claude publishes again to the same URL.",
+   "Render a dashboard from data the session already pulled",
+   "Share it from the page header when you want someone else to see it too."
+  ],
+  "hide": [
+   "header#navbar",
+   "#sidebar",
+   ".sticky.bottom-0"
+  ]
+ },
+ {
+  "name": "p5-codex",
+  "url": "https://github.com/openai/codex-plugin-cc",
+  "w": 1280,
+  "h": 900,
+  "dpr": 3,
+  "scheme": "dark",
+  "wait": 5000,
+  "scroll": "Codex plugin for Claude Code",
+  "off": 120,
+  "clipSel": "article.markdown-body",
+  "clipPad": 30,
+  "marks": [
+   "Codex plugin for Claude Code",
+   "Use Codex from inside Claude Code for code reviews",
+   "/codex:review",
+   "for a normal read-only Codex review",
+   "/plugin install codex@openai-codex"
+  ]
+ }
+]
