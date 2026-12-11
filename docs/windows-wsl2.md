@@ -88,6 +88,17 @@ Ganti `NamaKamu` dan nama file sesuai punya kamu. Cara lain, buka `\\wsl$\Ubuntu
 
 Begitu juga hasil akhirnya. Video final yang jadi di Ubuntu bisa kamu salin balik ke `/mnt/c/Users/NamaKamu/Videos/` buat diunggah.
 
+## Seberapa cepat?
+
+Angka ini dari uji otomatis yang sama (render beat `g02-gagal`, 5,8 detik, resolusi 4K):
+
+| Mesin | Render 1 beat | Matte 1 detik video kecil (640×360) |
+|---|---|---|
+| Mac M1 Pro | 28 detik | 13 detik (CoreML) |
+| Windows + WSL2, 4 inti CPU, tanpa kartu grafis | 123 detik | 35 detik (CPU) |
+
+Jadi di laptop Windows tanpa kartu grafis NVIDIA, render kira-kira 4 kali lebih lama dibanding Mac M1 Pro. Matte paling kerasa lambatnya, karena take asli kamu resolusinya jauh lebih besar dari video uji. Kalau laptop kamu gak punya kartu NVIDIA, pakai beat muka (beat A dengan kata raksasa di belakang kepala) seperlunya aja, dan render pas laptop lagi gak dipakai.
+
 ## Bedanya sama di Mac
 
 | Bagian | Mac | Windows (WSL2) |
