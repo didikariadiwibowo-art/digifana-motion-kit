@@ -2,7 +2,7 @@
 import { chromium } from 'playwright';
 import fs from 'fs';
 const jobs = JSON.parse(process.argv[2]);
-const b = await chromium.launch({ channel: 'chrome' });
+const b = await chromium.launch({ channel: process.env.PW_CHANNEL === 'chromium' ? undefined : 'chrome' });
 for (const [name, url] of jobs) {
   const ctx = await b.newContext({ viewport: { width: 1280, height: 900 }, locale: 'en-US' });
   const p = await ctx.newPage();

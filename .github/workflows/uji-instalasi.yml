@@ -1,0 +1,66 @@
+# Uji instalasi dari nol, persis langkah murid:
+#   clone repo → bash scripts/pasang-ubuntu.sh → bash scripts/uji-instalasi.sh --lengkap
+# Dijalanin di Ubuntu biasa dan di Windows (Ubuntu di dalam WSL2).
+name: Uji instalasi
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  ubuntu:
+    name: Ubuntu 24.04
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pasang (scripts/pasang-ubuntu.sh)
+        run: MODEL_WHISPER=small bash scripts/pasang-ubuntu.sh
+      - name: Uji (scripts/uji-instalasi.sh --lengkap)
+        run: |
+          export PATH="$HOME/.local/bin:$PATH"
+          WHISPER_MODEL=$HOME/.cache/hyperframes/whisper/models/ggml-small.bin bash scripts/uji-instalasi.sh --lengkap
+      - name: Simpan hasil render
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hasil-ubuntu
+          path: .uji/rig/motion-edit/renders/
+          if-no-files-found: ignore
+
+  windows-wsl2:
+    name: Windows (WSL2 + Ubuntu 24.04)
+    runs-on: windows-2022
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: wsl-bash {0}
+    steps:
+      - uses: Vampire/setup-wsl@v7
+        with:
+          distribution: Ubuntu-24.04
+          wsl-version: 2
+          additional-packages: git sudo
+      - name: Bikin user biasa (murid), bukan root
+        run: |
+          useradd -m -s /bin/bash murid
+          echo 'murid ALL=(ALL) NOPASSWD:ALL' > /etc/sudoers.d/murid
+          uname -a; cat /proc/version
+      - name: Clone repo di home Linux (bukan /mnt/c)
+        run: |
+          sudo -iu murid git clone -q "https://github.com/${{ github.repository }}" kit
+          sudo -iu murid git -C kit checkout -q "${{ github.sha }}"
+      - name: Pasang (scripts/pasang-ubuntu.sh)
+        run: sudo -iu murid bash -lc 'cd kit && MODEL_WHISPER=small bash scripts/pasang-ubuntu.sh'
+      - name: Uji (scripts/uji-instalasi.sh --lengkap)
+        run: sudo -iu murid bash -lc 'cd kit && export PATH="$HOME/.local/bin:$PATH" && WHISPER_MODEL=$HOME/.cache/hyperframes/whisper/models/ggml-small.bin bash scripts/uji-instalasi.sh --lengkap'
+      - name: Salin hasil ke sisi Windows
+        if: always()
+        run: mkdir -p /mnt/c/hasil-uji && cp -r /home/murid/kit/.uji/rig/motion-edit/renders/. /mnt/c/hasil-uji/ 2>/dev/null || true
+      - name: Simpan hasil render
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hasil-windows-wsl2
+          path: C:\hasil-uji
+          if-no-files-found: ignore

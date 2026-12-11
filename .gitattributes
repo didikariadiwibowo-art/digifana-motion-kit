@@ -1,0 +1,8 @@
+# Skrip wajib akhir baris LF, biar tetap jalan walau repo di-clone dari Windows.
+* text=auto eol=lf
+*.wav binary
+*.mp3 binary
+*.png binary
+*.jpg binary
+*.woff2 binary
+*.bin binary

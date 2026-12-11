@@ -12,7 +12,7 @@ const COVER = {
   'r4-bahasa-inggris': 'Ngoding cukup [pakai bahasa biasa]',
   'r5-bukan-cv': 'Bawa solusi, [bukan CV]',
 };
-const b = await chromium.launch({ channel: 'chrome', headless: true });   // headless shell playwright gak kepasang → Chrome sistem
+const b = await chromium.launch({ channel: process.env.PW_CHANNEL === 'chromium' ? undefined : 'chrome', headless: true });   // headless shell playwright gak kepasang → Chrome sistem
 async function shot(params, w, h, out, transparent = true) {
   const p = await b.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: 1 });
   await p.goto('file://' + path.join(here, 'overlay.html') + '?' + new URLSearchParams(params));

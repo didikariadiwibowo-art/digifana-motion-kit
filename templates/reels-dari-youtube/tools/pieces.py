@@ -9,7 +9,7 @@ R = Path(__file__).resolve().parents[1]
 RAW = R.parent / "RAW YT 10 DES.mp4"
 PANEL = R.parent / "YT 10 DES FINAL 2026-12-10_2122/yt-ai-musuh-atau-pengungkit-10des26.mp4"
 W, H, FPS = 1440, 2560, 30
-FF = "/opt/homebrew/bin/ffmpeg"
+FF = "ffmpeg"
 CUTS = json.loads((R / "analysis/cuts.json").read_text())
 
 # geometri (px keluaran 1440×2560; crop di px take/video final 3840×2160)

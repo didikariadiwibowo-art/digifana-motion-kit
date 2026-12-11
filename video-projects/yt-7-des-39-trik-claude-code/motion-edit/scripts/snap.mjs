@@ -4,7 +4,7 @@ import path from 'path'; import fs from 'fs'; import { fileURLToPath } from 'url
 const P = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const [comp, ...ts] = process.argv.slice(2);
 const out = path.join(P, 'renders/snap'); fs.mkdirSync(out, { recursive: true });
-const b = await chromium.launch({ channel: 'chrome', args: ['--allow-file-access-from-files', '--disable-web-security'] });
+const b = await chromium.launch({ channel: process.env.PW_CHANNEL === 'chromium' ? undefined : 'chrome', args: ['--allow-file-access-from-files', '--disable-web-security'] });
 const pg = await b.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1 });
 pg.on('pageerror', e => console.log('PAGEERROR', e.message));
 pg.on('console', m => { if (m.type() === 'error') console.log('CONSOLE', m.text()); });

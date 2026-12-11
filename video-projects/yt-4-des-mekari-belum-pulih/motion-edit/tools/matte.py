@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Matte Dika per beat muka (A) -> assets/matte/<id>.mkv (ffv1 gray 1920x1080 30 fps, frame 0 = frame pertama beat).
-Sumber diekstrak PERSIS kayak render_final (ss t0, fps=30, trim n) biar sejajar frame. Model: hyperframes remove-background (CoreML).
+Sumber diekstrak PERSIS kayak render_final (ss t0, fps=30, trim n) biar sejajar frame. Model: hyperframes remove-background (--device auto: CoreML di Mac, CUDA di NVIDIA, CPU kalau gak ada; paksa pakai MATTE_DEVICE=cpu|coreml|cuda).
 Pakai: tools/matte.py [id ...]   (tanpa argumen = semua beat A; yang udah ada dilewati)"""
-import subprocess, sys
+import os, subprocess, sys
 from pathlib import Path
 P = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(P / 'scripts'))
@@ -24,7 +24,7 @@ for bid, (t0, t1, m) in TL.items():
                     '-vf', f'fps=30{pad},trim=end_frame={n},setpts=PTS-STARTPTS,scale=1920:1080:flags=lanczos', '-c:v', 'libx264', '-crf', '12',
                     '-preset', 'fast', '-pix_fmt', 'yuv420p', str(src)], check=True)
     mov = P / f'work/matte/{bid}.mov'
-    subprocess.run(['npx', '-y', 'hyperframes@0.8.159', 'remove-background', str(src), '-o', str(mov), '--device', 'coreml'],
+    subprocess.run(['npx', '-y', 'hyperframes@0.8.159', 'remove-background', str(src), '-o', str(mov), '--device', os.environ.get('MATTE_DEVICE', 'auto')],
                    cwd=KIT, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(mov), '-vf', 'alphaextract,format=gray', '-c:v', 'ffv1', str(out)], check=True)
     mov.unlink()

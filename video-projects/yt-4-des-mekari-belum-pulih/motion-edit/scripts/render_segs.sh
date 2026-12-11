@@ -3,11 +3,12 @@
 # Lewati yang tanda tangannya (md5 index.html + klip video) sama dengan render terakhir. W=worker (default 6).
 cd "$(dirname "$0")/.."
 mkdir -p renders/seg analysis/rlog
+hash() { if command -v md5 >/dev/null 2>&1; then md5; else md5sum | cut -d" " -f1; fi; }   # Mac: md5 · Linux/WSL: md5sum
 for id in "$@"; do
   d=comps/$id
   [ -f "$d/index.html" ] || { echo "tidak ada: $id"; continue; }
   if [[ $id == a* ]]; then o=renders/seg/$id/frame_000001.png; else o=renders/seg/$id.mp4; fi
-  sig=$(cat "$d/index.html" "$d"/assets/media/clips/*.mp4 2>/dev/null | md5)
+  sig=$(cat "$d/index.html" "$d"/assets/media/clips/*.mp4 2>/dev/null | hash)
   if [ -f "$o" ] && [ "$(cat renders/seg/$id.sig 2>/dev/null)" == "$sig" ]; then echo "skip $id"; continue; fi
   t0=$(date +%s)
   if [[ $id == a* ]]; then
