@@ -16,6 +16,7 @@ Hasil yang benar: `brew --version` nampilin `Homebrew 4.x` atau lebih baru.
 
 ## 2. Pasang program pendukung
 
+<!-- uji-ci -->
 ```bash
 brew install node python@3.13 ffmpeg whisper-cpp git
 ```
@@ -29,7 +30,9 @@ Hasil yang benar: `node --version` minimal `v20`, `python3.13 --version` jalan, 
 
 ## 3. Download repo dan pasang paketnya
 
+<!-- uji-ci -->
 ```bash
+cd ~
 git clone https://github.com/didikariadiwibowo-art/digifana-motion-kit.git
 cd digifana-motion-kit
 npm install
@@ -46,23 +49,41 @@ Hasil yang benar: `.venv/bin/python -c "import numpy, scipy, PIL, cv2; print('ok
 
 Model `large-v3` ukurannya ±3 GB. Model inilah yang bikin transkrip bahasa Indonesia cukup akurat buat nempelin teks ke kata yang diucapkan.
 
+<!-- uji-ci -->
 ```bash
 mkdir -p ~/.cache/hyperframes/whisper/models
-curl -L -o ~/.cache/hyperframes/whisper/models/ggml-large-v3.bin \
-  https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3.bin
+cd ~/.cache/hyperframes/whisper/models
+curl -fL -o ggml-large-v3.bin.part https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3.bin
+mv ggml-large-v3.bin.part ggml-large-v3.bin
 ```
+
+Download-nya disimpan dulu sebagai `.part`, baru diganti namanya kalau udah selesai. Jadi kalau internet putus di tengah jalan, gak ada file setengah jadi yang kelihatan kayak model beneran. Jalankan ulang aja perintahnya.
 
 Hasil yang benar: `ls -lh ~/.cache/hyperframes/whisper/models/` nampilin file sekitar 2,9 GB.
 
 ## 5. Cek HyperFrames
 
+<!-- uji-ci -->
 ```bash
-npx hyperframes doctor
+cd ~/digifana-motion-kit
+npx -y hyperframes@0.8.159 doctor
 ```
 
 Perintah ini ngecek Chrome, FFmpeg, dan lain-lain. Kalau ada yang merah, ikutin saran yang dia tulis.
 
-## 6. Pasang dan buka Claude Code
+## 6. Uji instalasinya
+
+<!-- uji-ci -->
+```bash
+cd ~/digifana-motion-kit
+bash scripts/uji-instalasi.sh --lengkap
+```
+
+Skrip ini benar-benar ngerjain satu beat dari video Mekari: build kode beat, ambil snapshot, render jadi mp4, motong latar (matte), dan transkrip 5 detik suara pakai whisper. Hasil render dicocokkan dengan gambar acuan, jadi kalau font, elemen, atau animasinya gak muncul, skrip ini bakal bilang gagal.
+
+Hasil yang benar: baris terakhir nampilin `0 gagal`. Kalau ada yang gagal, baca baris ❌-nya. Tiap baris nyebut apa yang salah dan cara benerinnya.
+
+## 7. Pasang dan buka Claude Code
 
 Ikutin cara pasang resmi di [claude.com/claude-code](https://claude.com/claude-code), lalu login. Setelah itu jalankan dari folder repo:
 
@@ -72,7 +93,7 @@ claude
 
 Ketik `/skills` buat ngecek. Harusnya ada `gaya-edit-premium`, `gaya-thumbnail-youtube`, `hyperframes`, dan `hyperframes-*`.
 
-## 7. Uji coba pertama
+## 8. Uji coba pertama
 
 Sebelum ngerjain video beneran, coba minta Claude bikin satu klip pendek supaya kamu tahu semuanya jalan:
 

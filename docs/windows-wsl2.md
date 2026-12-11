@@ -4,13 +4,13 @@ Kit ini jalan di Windows lewat **WSL2**. WSL2 itu fitur bawaan Windows buat menj
 
 Kenapa gak langsung di Windows biasa? Skrip rig ditulis buat bash (Mac/Linux), dan alamat foldernya pakai format Linux (`.venv/bin/python`). Daripada nulis ulang semuanya, lebih aman kamu pakai Ubuntu yang udah disediain Windows sendiri.
 
-Jalur ini dites otomatis tiap ada perubahan di repo: Windows Server 2022 + WSL2 + Ubuntu 24.04, mulai dari clone repo sampai render satu beat asli. Hasilnya bisa kamu lihat di tab **Actions** repo ini (workflow "Uji instalasi").
+Jalur ini dites otomatis tiap ada perubahan di repo dan tiap Senin: Windows Server 2022 + WSL2 + Ubuntu 24.04. Yang dijalankan adalah perintah di langkah 2–4 panduan ini apa adanya, mulai dari clone repo, pasang, sampai uji `--lengkap` dengan model `large-v3`. Hasilnya bisa kamu lihat di tab **Actions** repo ini (workflow "Uji instalasi").
 
 ## Yang perlu kamu siapin
 
 | Kebutuhan | Keterangan |
 |---|---|
-| Windows 10 versi 22H2 atau Windows 11 | Cek di **Settings → System → About**. |
+| Windows 10 versi 22H2 atau Windows 11, prosesor Intel atau AMD (x64) | Cek di **Settings → System → About**. Laptop Windows berprosesor ARM (Snapdragon) belum pernah dites. |
 | Virtualisasi aktif di BIOS | Biasanya udah aktif. Cek di **Task Manager → Performance → CPU**, tulisan "Virtualization: Enabled". |
 | RAM minimal 16 GB | Render pakai Chrome di dalam Ubuntu. Dengan 8 GB masih bisa, tapi pakai `W=1` (lihat bagian "Kalau ada yang macet"). |
 | Ruang kosong di drive C ±60 GB | Ubuntu, model whisper, dan file take kamu semuanya disimpan di drive C. |
@@ -32,6 +32,7 @@ Mulai sekarang, semua perintah di panduan ini diketik di jendela **Ubuntu** (car
 
 ## 2. Clone repo di folder home Ubuntu
 
+<!-- uji-ci -->
 ```bash
 cd ~
 git clone https://github.com/didikariadiwibowo-art/digifana-motion-kit.git
@@ -45,7 +46,9 @@ Penting: clone repo-nya **dari dalam Ubuntu**, ke folder home (`~`). Jangan taru
 
 ## 3. Pasang semuanya pakai satu perintah
 
+<!-- uji-ci -->
 ```bash
+cd ~/digifana-motion-kit
 bash scripts/pasang-ubuntu.sh
 ```
 
@@ -53,11 +56,13 @@ Skrip ini masang ffmpeg, Python, Node.js 22, Google Chrome, whisper.cpp, model w
 
 Skrip ini aman dijalankan ulang. Kalau di tengah jalan internet putus, jalankan lagi perintah yang sama, dan yang udah terpasang bakal dilewati.
 
-Setelah selesai, tutup jendela Ubuntu lalu buka lagi, supaya perintah `whisper-cli` kebaca.
+Setelah selesai, tutup jendela Ubuntu lalu buka lagi, supaya perintah `whisper-cli` kebaca. Jendela baru selalu mulai dari folder home, makanya perintah di langkah berikutnya diawali `cd ~/digifana-motion-kit`.
 
 ## 4. Uji instalasinya
 
+<!-- uji-ci -->
 ```bash
+cd ~/digifana-motion-kit
 bash scripts/uji-instalasi.sh --lengkap
 ```
 

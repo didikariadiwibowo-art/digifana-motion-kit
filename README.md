@@ -35,7 +35,7 @@ Karena semuanya kode, hasilnya bisa diulang persis. Kalau ada satu kata yang tel
 
 | Kebutuhan | Kenapa | Cek |
 |---|---|---|
-| Mac Apple Silicon (M1 ke atas), **atau** Windows 10/11 lewat WSL2 | Rig ini saya kerjain di Mac. Di Windows, kit ini jalan di Ubuntu bawaan Windows (WSL2), panduannya di [`docs/windows-wsl2.md`](docs/windows-wsl2.md). Jalur Windows dites otomatis tiap ada perubahan (tab **Actions**), jalur Mac saya tes langsung di Mac saya. | `bash scripts/uji-instalasi.sh` |
+| Mac Apple Silicon (M1 ke atas), **atau** Windows 10/11 lewat WSL2 | Rig ini saya kerjain di Mac. Di Windows, kit ini jalan di Ubuntu bawaan Windows (WSL2), panduannya di [`docs/windows-wsl2.md`](docs/windows-wsl2.md). Jalur Mac dan Windows dites otomatis tiap ada perubahan dan tiap Senin (tab **Actions**). Yang dites adalah perintah di panduan ini apa adanya, mulai dari clone sampai uji. | `bash scripts/uji-instalasi.sh --lengkap` |
 | [Claude Code](https://claude.com/claude-code) dengan paket berbayar | Claude Code yang nulis kode tiap beat. Video 7 menit butuh ±50 beat, jadi kuotanya kepakai lumayan. | `claude --version` |
 | Node.js 20 ke atas | Buat HyperFrames dan Playwright. | `node --version` |
 | Python 3.13 | Buat skrip rig (`numpy`, `scipy`, `pillow`). | `python3.13 --version` |
@@ -48,23 +48,27 @@ Karena semuanya kode, hasilnya bisa diulang persis. Kalau ada satu kata yang tel
 
 **Pakai Windows?** Ikutin [`docs/windows-wsl2.md`](docs/windows-wsl2.md). Di sana semuanya dipasang pakai satu perintah (`bash scripts/pasang-ubuntu.sh`). Bagian di bawah ini khusus Mac.
 
-Langkah lengkap dengan penjelasan tiap perintah ada di [`docs/mulai-dari-nol.md`](docs/mulai-dari-nol.md). Versi singkatnya begini:
+Langkah lengkap dengan penjelasan tiap perintah ada di [`docs/mulai-dari-nol.md`](docs/mulai-dari-nol.md). Versi singkatnya di bawah ini, dengan syarat [Homebrew](https://brew.sh) udah terpasang:
 
+<!-- uji-ci -->
 ```bash
+brew install node python@3.13 ffmpeg whisper-cpp git
+cd ~
 git clone https://github.com/didikariadiwibowo-art/digifana-motion-kit.git
 cd digifana-motion-kit
 npm install
 python3.13 -m venv .venv && .venv/bin/pip install -r requirements.txt
-brew install ffmpeg whisper-cpp
 mkdir -p ~/.cache/hyperframes/whisper/models
-curl -L -o ~/.cache/hyperframes/whisper/models/ggml-large-v3.bin \
-  https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3.bin
-npx hyperframes doctor
+cd ~/.cache/hyperframes/whisper/models
+curl -fL -o ggml-large-v3.bin.part https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3.bin
+mv ggml-large-v3.bin.part ggml-large-v3.bin
 ```
 
 Setelah itu, uji instalasinya:
 
+<!-- uji-ci -->
 ```bash
+cd ~/digifana-motion-kit
 bash scripts/uji-instalasi.sh --lengkap
 ```
 
