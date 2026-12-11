@@ -1,5 +1,7 @@
 # Mulai dari nol: install sampai bisa render
 
+> Panduan ini khusus Mac. Pakai Windows? Ikutin [`windows-wsl2.md`](windows-wsl2.md).
+
 Panduan ini ditulis buat Mac Apple Silicon (M1 ke atas). Ikutin urutannya. Tiap langkah ada hasil yang harus kelihatan, jadi kamu tahu langkahnya udah benar sebelum lanjut.
 
 ## 1. Pasang Homebrew

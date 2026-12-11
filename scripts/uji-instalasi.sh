@@ -94,7 +94,9 @@ if [ "$LENGKAP" = 1 ]; then
   if command -v whisper-cli >/dev/null && [ -s "$MODEL" ]; then
     TXT=$(whisper-cli -m "$MODEL" -l id -nt -f "$ROOT/assets/uji/suara-5-detik.wav" 2>/dev/null | tr -s ' \n' ' ')
     echo "  → \"$TXT\""
-    echo "$TXT" | grep -qi "admin" && ok "whisper nangkep kata \"admin\"" || gagal "hasil transkrip gak sesuai (harusnya ada kata \"admin HR\")"
+    # Kalimat aslinya: "Bayangin kamu adalah admin HR di sebuah perusahaan. Hari ini adalah tepat tanggal gajian."
+    if echo "$TXT" | grep -qi "HR" && echo "$TXT" | grep -qi "gajian"; then ok "whisper nangkep kalimatnya (ada \"HR\" dan \"gajian\")"
+    else gagal "hasil transkrip gak sesuai (harusnya mirip: \"admin HR ... tanggal gajian\")"; fi
   else warn "dilewati: whisper-cli atau model belum ada"; fi
 fi
 

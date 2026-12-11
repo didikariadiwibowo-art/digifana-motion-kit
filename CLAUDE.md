@@ -44,6 +44,15 @@ di `assets/img/` dengan isi `brand/DESIGN.md`. Panduannya di `docs/ganti-brand.m
 8. Cek tiap beat pakai `scripts/sheetsnap.py` (G) / `scripts/facesnap.py` (A), **buka gambarnya dan lihat sendiri**.
 9. Render: `bash scripts/pipeline_final.sh`, lalu `scripts/qa_final.py` dan cek frame di tiap titik potong.
 
+## Mesin murid: Mac atau Windows (WSL2)
+
+- Cek dulu: `grep -qi microsoft /proc/version && echo WSL`. Di WSL2 semua perintah rig sama persis kayak di Mac.
+- Repo wajib di home Linux (`~/...`), bukan `/mnt/c/...`. File take murid biasanya di `/mnt/c/Users/<nama>/Videos/`, salin ke rig dulu.
+- Matte pakai `--device auto` (CoreML di Mac, CUDA di NVIDIA, CPU kalau gak ada). Kalau matte gagal di WSL, ulangi dengan `MATTE_DEVICE=cpu`.
+- RAM kecil atau render macet: `W=1 bash scripts/render_segs.sh <id>`.
+- Linux ARM tanpa Google Chrome: `export PW_CHANNEL=chromium`.
+- Kalau murid ragu instalasinya beres: `bash scripts/uji-instalasi.sh --lengkap` (harus `0 gagal`).
+
 ## Aturan yang gak boleh dilanggar
 
 - **Ucapan di take = otoritas**, bukan naskah. Elemen muncul pas (atau 0,1–0,3 dtk sebelum) katanya diucap. `at('frasa', after)` selalu pakai `after`.

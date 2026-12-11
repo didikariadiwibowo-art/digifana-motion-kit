@@ -35,7 +35,7 @@ Karena semuanya kode, hasilnya bisa diulang persis. Kalau ada satu kata yang tel
 
 | Kebutuhan | Kenapa | Cek |
 |---|---|---|
-| Mac Apple Silicon (M1 ke atas) | Rig ini saya kerjain di Mac. Pemotong latar badan (matte) pakai CoreML. Di Windows atau Linux sebagian besar jalan, tapi belum saya tes. | — |
+| Mac Apple Silicon (M1 ke atas), **atau** Windows 10/11 lewat WSL2 | Rig ini saya kerjain di Mac. Di Windows, kit ini jalan di Ubuntu bawaan Windows (WSL2), panduannya di [`docs/windows-wsl2.md`](docs/windows-wsl2.md). Jalur Windows dites otomatis tiap ada perubahan (tab **Actions**), jalur Mac saya tes langsung di Mac saya. | `bash scripts/uji-instalasi.sh` |
 | [Claude Code](https://claude.com/claude-code) dengan paket berbayar | Claude Code yang nulis kode tiap beat. Video 7 menit butuh ±50 beat, jadi kuotanya kepakai lumayan. | `claude --version` |
 | Node.js 20 ke atas | Buat HyperFrames dan Playwright. | `node --version` |
 | Python 3.13 | Buat skrip rig (`numpy`, `scipy`, `pillow`). | `python3.13 --version` |
@@ -45,6 +45,8 @@ Karena semuanya kode, hasilnya bisa diulang persis. Kalau ada satu kata yang tel
 | Ruang disk ±50 GB | Take 4K satu video aja bisa 2–5 GB, belum hasil render sementara. | — |
 
 ## Install dari nol
+
+**Pakai Windows?** Ikutin [`docs/windows-wsl2.md`](docs/windows-wsl2.md). Di sana semuanya dipasang pakai satu perintah (`bash scripts/pasang-ubuntu.sh`). Bagian di bawah ini khusus Mac.
 
 Langkah lengkap dengan penjelasan tiap perintah ada di [`docs/mulai-dari-nol.md`](docs/mulai-dari-nol.md). Versi singkatnya begini:
 
@@ -60,7 +62,13 @@ curl -L -o ~/.cache/hyperframes/whisper/models/ggml-large-v3.bin \
 npx hyperframes doctor
 ```
 
-Kalau `npx hyperframes doctor` udah gak nampilin tanda merah, kamu siap. Buka Claude Code di folder repo ini (`claude`). Skill di `.claude/skills/` langsung kebaca sendiri, kamu gak perlu install apa-apa lagi.
+Setelah itu, uji instalasinya:
+
+```bash
+bash scripts/uji-instalasi.sh --lengkap
+```
+
+Skrip ini benar-benar ngerjain satu beat dari video Mekari, mulai dari build, snapshot, render, matte, sampai transkrip. Kalau baris terakhirnya nampilin `0 gagal`, kamu siap. Buka Claude Code di folder repo ini (`claude`). Skill di `.claude/skills/` langsung kebaca sendiri, kamu gak perlu install apa-apa lagi.
 
 ## Alur bikin video pertama kamu
 
