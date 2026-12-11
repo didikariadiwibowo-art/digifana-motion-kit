@@ -12,7 +12,7 @@ on:
 jobs:
   mac:
     name: Mac (Apple Silicon) · ${{ matrix.panduan }}
-    runs-on: macos-14
+    runs-on: macos-latest   # macos-14 udah dicabut GitHub (Des 2026)
     timeout-minutes: 90
     strategy:
       fail-fast: false
@@ -27,7 +27,7 @@ jobs:
         run: bash scripts/ci/jalankan-panduan.sh "${{ matrix.panduan }}"
       - name: Salin hasil uji ke workspace
         if: always()
-        run: mkdir -p hasil && cp -R ~/digifana-motion-kit/.uji/. hasil/ 2>/dev/null || true
+        run: mkdir -p hasil && cp -R ~/digifana-motion-kit/.uji/log ~/digifana-motion-kit/.uji/rig/motion-edit/renders hasil/ 2>/dev/null || true
       - name: Simpan hasil uji
         if: always()
         uses: actions/upload-artifact@v4
@@ -49,7 +49,7 @@ jobs:
         run: bash scripts/ci/jalankan-panduan.sh docs/windows-wsl2.md
       - name: Salin hasil uji ke workspace
         if: always()
-        run: mkdir -p hasil && cp -R ~/digifana-motion-kit/.uji/. hasil/ 2>/dev/null || true
+        run: mkdir -p hasil && cp -R ~/digifana-motion-kit/.uji/log ~/digifana-motion-kit/.uji/rig/motion-edit/renders hasil/ 2>/dev/null || true
       - name: Simpan hasil uji
         if: always()
         uses: actions/upload-artifact@v4
@@ -84,7 +84,7 @@ jobs:
         run: sudo -iu murid env KIT_REPO="${{ github.repository }}" KIT_SHA="${{ github.sha }}" bash /opt/ci-kit/scripts/ci/jalankan-panduan.sh /opt/ci-kit/docs/windows-wsl2.md
       - name: Salin hasil ke sisi Windows
         if: always()
-        run: mkdir -p /mnt/c/hasil-uji && cp -r /home/murid/digifana-motion-kit/.uji/. /mnt/c/hasil-uji/ 2>/dev/null || true
+        run: mkdir -p /mnt/c/hasil-uji && cp -r /home/murid/digifana-motion-kit/.uji/log /home/murid/digifana-motion-kit/.uji/rig/motion-edit/renders /mnt/c/hasil-uji/ 2>/dev/null || true
       - name: Simpan hasil uji
         if: always()
         uses: actions/upload-artifact@v4
